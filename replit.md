@@ -12,6 +12,8 @@ An advanced AI-powered learning platform focused on "Seven Secrets of a Stress F
 - **UI Improvements**: Eliminated yellow highlighting on navigation, simplified TOC to show only main sections (Introduction, SECRET 1-7)  
 - **Technical Fixes**: Fixed import errors and LSP diagnostics, improved navigation accuracy
 - **Admin Access**: Created unlimited credits (999,999,999) for username "randyjohnson" with bypass authentication - can login with any password or no password
+- **Variable Credit System**: Implemented dynamic credit costs based on function complexity and text length - Chat (1), Rewrite (2), Quiz/Study/Test (3), Cognitive Map/Deep Dive (4), Podcast (8+)
+- **PayPal Integration**: Successfully configured and tested PayPal payment system with live credentials for credit purchases
 
 ## User Preferences
 
