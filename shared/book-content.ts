@@ -738,11 +738,7 @@ As each person within a community loves themselves more, stronger connections ar
 
 CONCLUSION
 
-he Seven Secrets were distilled through my struggle to survive six of the darkest, most difficult years of my life. At first, I worked on fixing whatever problem was the most pressing at the moment. This would rotate between keeping my marriage together, paying my bills, and restoring my physical health. However, this approach was like the Whack-A-Mole game; as soon as I focused on one problem, the others just returned. This left me in
-
-T
-
-a state of constant stress.
+The Seven Secrets were distilled through my struggle to survive six of the darkest, most difficult years of my life. At first, I worked on fixing whatever problem was the most pressing at the moment. This would rotate between keeping my marriage together, paying my bills, and restoring my physical health. However, this approach was like the Whack-A-Mole game; as soon as I focused on one problem, the others just returned. This left me in a state of constant stress.
 
 I finally got smart. Instead of chasing these problems, I started looking directly at why I was stressed out. In shifting my focus from external problems to dealing directly with my stress, my life changed. I realized that the true source of my stress was internal. As I started researching and trying out various strategies to alter my internal mindset, I discovered some core principles which eventually coalesced into the Seven Secrets.
 
@@ -751,7 +747,6 @@ Internalizing these principles helped me completely eliminate stress and develop
 Does this mean you won't face any challenges once you are living a stress free life? Yes and no. You will still face many of the same situations that stressed you out in the past; however, you will now see them as curious, interesting problems to be solved. Life becomes a puzzle-the fun is in solving the challenge. With your new clarity of mind, you will harness strength and creativity to discover solutions that would have eluded you in the past.
 
 Remember, you might face some internal resistance because many of
-
 these secrets are new and unfamiliar. That's to be expected. The key is to stay open minded as you get used to these ideas, and most importantly, to go easy on yourself. If you get frustrated or discouraged, step back and take a break. As I discussed earlier, the Effortless Stress Elimination Formula will go easier, move faster, and be more fun if you make it into a game. Be creative. Put on your gamer's headset and go win the Stress Elimination Game!
 
 As you journey down this path, you will build hope and confidence that a stress free life is possible, in fact, even inevitable. Your greater self- awareness will allow you to see your life with a whole new perspective. With a mind free of stress, the Seven Secrets will open the door for you to discover your true self-a self you love and want to be.
@@ -760,11 +755,7 @@ I've written this book because I love people and want there to be more connectio
 
 OPTIONAL TOOLS
 
-hroughout this book, I've emphasized that you don't need to do anything besides thinking to eliminate your stress. However, there are some situations when taking action might be helpful. In my coaching, for example, I've found when people get stuck and aren't making progress, there are some tools that can help them get going again. Some just want to accelerate the
-
-T
-
-process. Others I've worked with simply go crazy if they can't take action!
+Throughout this book, I've emphasized that you don't need to do anything besides thinking to eliminate your stress. However, there are some situations when taking action might be helpful. In my coaching, for example, I've found when people get stuck and aren't making progress, there are some tools that can help them get going again. Some just want to accelerate theprocess. Others I've worked with simply go crazy if they can't take action!
 
 If you fall into any of these categories, keep on reading. This chapter contains three action-oriented tools you might find helpful. As I mentioned in the introduction, I tried dozens of programs to solve my stress problem in my earlier days. The three tools listed below are among the few that I have found to be helpful. They're also the ones I've found most beneficial for people I've worked with. Note that I receive no remuneration from these products.`
     },
@@ -779,9 +770,7 @@ The Holosync Program by Centerpointe Research (www.centerpointe.com)
 
 In 1990, Bill Harris pioneered the use of binaural audio frequencies to accelerate the positive effects of meditation. Simply put, you wear some earbuds and listen to the audio. The effect is to progressively overstimulate the brain's nervous system to increase its capacity to handle complex sensory information.
 
-I've been using the Holosync program since 1993. This program helped me to make the mental paradigm shift I've described in this book. I still use it today. Do I "need" to use it? No. I do it because it's enjoyable, easy to do,
-
-and continues to raise my level of conscious awareness. Go to the website link above for more information and a demo track. Bill Harris also wrote the definitive book on self-awareness, The New Science of Super Awareness. Highly recommended.
+I've been using the Holosync program since 1993. This program helped me to make the mental paradigm shift I've described in this book. I still use it today. Do I "need" to use it? No. I do it because it's enjoyable, easy to do, and continues to raise my level of conscious awareness. Go to the website link above for more information and a demo track. Bill Harris also wrote the definitive book on self-awareness, The New Science of Super Awareness. Highly recommended.
 
 Tapping (http://www.thetappingsolution.com/)
 
@@ -822,10 +811,7 @@ Randal Johnson accepts a limited number of speaking, coaching, and training enga
 ABOUT THE AUTHOR
 
 andal "RJ" Johnson is currently a student at Claremont Graduate University, working toward a Ph.D. in philosophy of religion and theology. His academic research interests include the intersection of human
-
 consciousness with neuroscience and quantum physics.
-
-R
 
 For RJ, stress free living is not just a theory. These principles were developed out of his need to overcome stress in his own life. After receiving an MBA in finance from UCLA in the early 80's, he found success on Wall Street, developing quantitative models for trading derivatives, eventually becoming Chief Investment Officer and head trader of a $15 billion dollar derivatives portfolio. Unfortunately, under incredible pressure and stress, he turned first to prescriptions, and then to more serious drugs to cope. He ultimately succumbed to a massive drug addiction and lost everything- millions of dollars, his health, and was even arrested and spent a month in jail. Worst of all, he was separated from his wife and three young daughters for almost two years.
 

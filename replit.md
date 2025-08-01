@@ -2,7 +2,15 @@
 
 ## Overview
 
-An advanced philosophical learning platform leveraging cutting-edge AI technologies to create an engaging, personalized educational experience. The platform is designed to integrate with any philosophical text or book content, providing tools for deep analysis, personalized learning, and interactive engagement with complex ideas. It aims to revolutionize philosophical education by making profound texts accessible and interactive.
+An advanced AI-powered learning platform focused on "Seven Secrets of a Stress Free Life" by Randal Johnson. The platform leverages cutting-edge AI technologies to create an engaging, personalized educational experience for stress management and personal development. It provides tools for deep analysis, personalized learning, and interactive engagement with stress elimination concepts and practical applications.
+
+## Recent Changes (January 2025)
+
+- **Content Migration**: Successfully replaced philosophical content with "Seven Secrets of a Stress Free Life" by Randal Johnson
+- **AI System Updates**: Updated all AI model prompts to focus on stress management instead of philosophy
+- **Navigation Rebuild**: Completely rebuilt table of contents with precise text-based navigation using TreeWalker API
+- **UI Improvements**: Eliminated yellow highlighting on navigation, simplified TOC to show only main sections (Introduction, SECRET 1-7)
+- **Technical Fixes**: Fixed import errors and LSP diagnostics, improved navigation accuracy
 
 ## User Preferences
 
@@ -12,6 +20,9 @@ An advanced philosophical learning platform leveraging cutting-edge AI technolog
 - Email functionality should only appear when user clicks on a specific response, not as a persistent input field
 - AI responses should be very short (3-4 sentences maximum) unless user specifically asks for elaboration
 - Enter key should send messages (Shift+Enter for new lines)
+- Table of contents must have precise navigation - each link goes exactly to where that text begins
+- No yellow highlighting when using TOC navigation
+- Keep TOC simple: Introduction, SECRET 1, SECRET 2, etc. (no sub-headings)
 
 ## System Architecture
 
@@ -30,7 +41,7 @@ An advanced philosophical learning platform leveraging cutting-edge AI technolog
 - **Build System**: Vite for frontend, esbuild for backend bundling
 
 ### Key Features
-- **Document Processing**: Pre-loaded academic content, structured sections, auto-generated navigation, KaTeX rendering, responsive viewer. Supports HTML content formatting including headings, paragraphs, tables, and code blocks.
+- **Document Processing**: Pre-loaded stress management content, structured sections, precise navigation using TreeWalker for exact text matching, KaTeX rendering, responsive viewer. Supports HTML content formatting including headings, paragraphs, tables, and code blocks.
 - **AI Integration**: Multi-model support (DeepSeek, OpenAI GPT-4, Claude 3, Perplexity) with context-aware processing. Offers chat interface for Q&A and instruction interface for content modification and analysis. AI responses are generated as plain text, free of markdown.
 - **User Interface**: Navigation sidebar with auto-linked document sections, runtime AI model selector, conversational chat interface, command-based instruction box.
 - **Content Manipulation & Analysis**:
