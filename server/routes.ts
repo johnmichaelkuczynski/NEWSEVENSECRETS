@@ -14,7 +14,7 @@ import { getFullDocumentContent } from "./services/document-processor";
 
 import { generatePDF } from "./services/pdf-generator";
 import { transcribeAudio } from "./services/speech-service";
-import { register, login, createSession, getUserFromSession, canAccessFeature, getPreviewResponse, isAdmin, hashPassword } from "./auth";
+import { register, login, createSession, getUserFromSession, canAccessFeature, getPreviewResponse, isAdmin, hashPassword, calculateCreditCost } from "./auth";
 import { createPaypalOrder, capturePaypalOrder, loadPaypalDefault, verifyPaypalTransaction } from "./safe-paypal";
 import { chatRequestSchema, instructionRequestSchema, rewriteRequestSchema, quizRequestSchema, studyGuideRequestSchema, studentTestRequestSchema, submitTestRequestSchema, generateCognitiveMapRequestSchema, summaryWithThesisRequestSchema, thesisDeepDiveRequestSchema, insertSuggestedReadingsSchema, registerRequestSchema, loginRequestSchema, purchaseRequestSchema, type AIModel } from "@shared/schema";
 import { podcastRequestSchema } from "../shared/podcast-schema";
@@ -349,9 +349,10 @@ export async function registerRoutes(app: Express): Promise<Server> {
         response = getPreviewResponse(fullResponse, !user);
         isPreview = true;
       } else {
-        // Deduct 1 credit for full response (skip for admin)
+        // Deduct credits based on function complexity (skip for admin)
         if (!isAdmin(user)) {
-          await storage.updateUserCredits(user!.id, user!.credits - 1);
+          const creditCost = calculateCreditCost('chat', message.length);
+          await storage.updateUserCredits(user!.id, user!.credits - creditCost);
         }
       }
       
@@ -388,9 +389,10 @@ export async function registerRoutes(app: Express): Promise<Server> {
         response = getPreviewResponse(fullResponse, !user);
         isPreview = true;
       } else {
-        // Deduct 1 credit for full response (skip for admin)
+        // Deduct credits based on function complexity (skip for admin)
         if (!isAdmin(user)) {
-          await storage.updateUserCredits(user!.id, user!.credits - 1);
+          const creditCost = calculateCreditCost('instruction', instruction.length);
+          await storage.updateUserCredits(user!.id, user!.credits - creditCost);
         }
       }
       
@@ -449,9 +451,10 @@ export async function registerRoutes(app: Express): Promise<Server> {
         rewrittenText = getPreviewResponse(fullRewrittenText, !user);
         isPreview = true;
       } else {
-        // Deduct 1 credit for full response (skip for admin)
+        // Deduct credits based on function complexity (skip for admin)
         if (!isAdmin(user)) {
-          await storage.updateUserCredits(user!.id, user!.credits - 1);
+          const creditCost = calculateCreditCost('rewrite', originalText.length);
+          await storage.updateUserCredits(user!.id, user!.credits - creditCost);
         }
       }
       
@@ -551,8 +554,11 @@ export async function registerRoutes(app: Express): Promise<Server> {
         explanation = getPreviewResponse(fullExplanation, !user);
         isPreview = true;
       } else {
-        // Deduct 1 credit for full response
-        await storage.updateUserCredits(user!.id, user!.credits - 1);
+        // Deduct credits based on function complexity
+        if (!isAdmin(user)) {
+          const creditCost = calculateCreditCost('passage-discussion', passage.length);
+          await storage.updateUserCredits(user!.id, user!.credits - creditCost);
+        }
       }
       
       res.json({ explanation, isPreview });
@@ -581,9 +587,10 @@ export async function registerRoutes(app: Express): Promise<Server> {
         response = getPreviewResponse(fullResponse, !user);
         isPreview = true;
       } else {
-        // Deduct 1 credit for full response (skip for admin)
+        // Deduct credits based on function complexity (skip for admin)
         if (!isAdmin(user)) {
-          await storage.updateUserCredits(user!.id, user!.credits - 1);
+          const creditCost = calculateCreditCost('passage-discussion', passage.length);
+          await storage.updateUserCredits(user!.id, user!.credits - creditCost);
         }
       }
       
@@ -613,9 +620,10 @@ export async function registerRoutes(app: Express): Promise<Server> {
         };
         isPreview = true;
       } else {
-        // Deduct 1 credit for full response (skip for admin)
+        // Deduct credits based on function complexity (skip for admin)
         if (!isAdmin(user)) {
-          await storage.updateUserCredits(user!.id, user!.credits - 1);
+          const creditCost = calculateCreditCost('quiz', sourceText.length);
+          await storage.updateUserCredits(user!.id, user!.credits - creditCost);
         }
       }
       
@@ -670,9 +678,10 @@ export async function registerRoutes(app: Express): Promise<Server> {
         isPreview = true;
       } else {
         studyGuide = fullStudyGuide.guideContent;
-        // Deduct 1 credit for full response (skip for admin)
+        // Deduct credits based on function complexity (skip for admin)
         if (!isAdmin(user)) {
-          await storage.updateUserCredits(user!.id, user!.credits - 1);
+          const creditCost = calculateCreditCost('study-guide', sourceText.length);
+          await storage.updateUserCredits(user!.id, user!.credits - creditCost);
         }
       }
       
@@ -728,9 +737,10 @@ export async function registerRoutes(app: Express): Promise<Server> {
         cognitiveMapContent = getPreviewResponse(mapContent, !user);
         isPreview = true;
       } else {
-        // Deduct 1 credit for full response (skip for admin)
+        // Deduct credits based on function complexity (skip for admin)
         if (!isAdmin(user)) {
-          await storage.updateUserCredits(user!.id, user!.credits - 1);
+          const creditCost = calculateCreditCost('cognitive-map', sourceText.length);
+          await storage.updateUserCredits(user!.id, user!.credits - creditCost);
         }
       }
       
@@ -787,9 +797,10 @@ export async function registerRoutes(app: Express): Promise<Server> {
         summaryContent = getPreviewResponse(summary, !user);
         isPreview = true;
       } else {
-        // Deduct 1 credit for full response (skip for admin)
+        // Deduct credits based on function complexity (skip for admin)
         if (!isAdmin(user)) {
-          await storage.updateUserCredits(user!.id, user!.credits - 1);
+          const creditCost = calculateCreditCost('summary-thesis', sourceText.length);
+          await storage.updateUserCredits(user!.id, user!.credits - creditCost);
         }
       }
       
@@ -842,9 +853,10 @@ export async function registerRoutes(app: Express): Promise<Server> {
         crossComparisonContent = getPreviewResponse(crossComparison, !user);
         isPreview = true;
       } else {
-        // Deduct 1 credit for full response (skip for admin)
+        // Deduct credits based on function complexity (skip for admin)
         if (!isAdmin(user)) {
-          await storage.updateUserCredits(user!.id, user!.credits - 1);
+          const creditCost = calculateCreditCost('thesis-deep-dive', sourceText.length);
+          await storage.updateUserCredits(user!.id, user!.credits - creditCost);
         }
       }
       
@@ -897,9 +909,10 @@ export async function registerRoutes(app: Express): Promise<Server> {
         isPreview = true;
       } else {
         studentTest = fullStudentTest.testContent;
-        // Deduct 1 credit for full response (skip for admin)
+        // Deduct credits based on function complexity (skip for admin)
         if (!isAdmin(user)) {
-          await storage.updateUserCredits(user!.id, user!.credits - 1);
+          const creditCost = calculateCreditCost('student-test', sourceText.length);
+          await storage.updateUserCredits(user!.id, user!.credits - creditCost);
         }
       }
       
@@ -1455,9 +1468,20 @@ FEEDBACK: [explanation focusing on content accuracy]`;
         chunkIndex
       });
 
-      // Determine if this should be a preview based on user access
-      const isPreview = !hasAccess && !isAdmin(user);
-      const readingsList = isPreview ? getPreviewResponse(result.readingsList, 200) : result.readingsList;
+      // Check if user has access to full features
+      let readingsList = result.readingsList;
+      let isPreview = false;
+      
+      if (!canAccessFeature(user)) {
+        readingsList = getPreviewResponse(result.readingsList, !user);
+        isPreview = true;
+      } else {
+        // Deduct credits based on function complexity (skip for admin)
+        if (!isAdmin(user)) {
+          const creditCost = calculateCreditCost('suggested-readings', sourceText.length);
+          await storage.updateUserCredits(user!.id, user!.credits - creditCost);
+        }
+      }
 
       // Save to database
       const savedReadings = await storage.createSuggestedReadings({
@@ -1485,23 +1509,15 @@ FEEDBACK: [explanation focusing on content accuracy]`;
     }
   });
 
-  // Podcast generation endpoint
+  // Podcast generation endpoint with authentication
   app.post("/api/generate-podcast", async (req, res) => {
     try {
-      // For demo purposes, create a mock admin user to bypass DB issues
-      let user = {
-        id: 1,
-        username: 'jmkuczynski',
-        email: 'jmkuczynski@yahoo.com',
-        credits: 999999999
-      };
-
-      console.log("Request body:", req.body); // Debug log
+      const user = await getCurrentUser(req);
       const validatedData = podcastRequestSchema.parse(req.body);
       const { selectedText, instructionType, customInstructions, model, generateAudio, voice } = validatedData;
 
-      // Generate full podcast script for admin user
-      const result = await generatePodcastScript({
+      // Generate full podcast script
+      const fullResult = await generatePodcastScript({
         selectedText,
         instructionType,
         customInstructions,
@@ -1510,8 +1526,30 @@ FEEDBACK: [explanation focusing on content accuracy]`;
         voice
       });
 
-      console.log("Podcast generation result:", result);
-      res.json(result);
+      // Check if user has access to full features
+      let result = fullResult;
+      let isPreview = false;
+      
+      if (!canAccessFeature(user)) {
+        // For podcast, provide a short preview of the script only (no audio)
+        const scriptPreview = getPreviewResponse(fullResult.podcastScript || fullResult.script || "", !user);
+        result = {
+          ...fullResult,
+          podcastScript: scriptPreview,
+          script: scriptPreview,
+          audioFilePath: null, // No audio for preview
+          audioUrl: null
+        };
+        isPreview = true;
+      } else {
+        // Deduct credits based on function complexity (highest cost due to audio generation)
+        if (!isAdmin(user)) {
+          const creditCost = calculateCreditCost('podcast', selectedText.length);
+          await storage.updateUserCredits(user!.id, user!.credits - creditCost);
+        }
+      }
+
+      res.json({ ...result, isPreview });
     } catch (error) {
       console.error("Podcast generation error:", error);
       res.status(500).json({ error: error instanceof Error ? error.message : "Failed to generate podcast" });

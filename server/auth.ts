@@ -122,3 +122,28 @@ export function getPreviewResponse(fullResponse: string, isUnregistered: boolean
     return previewText + '\n\n[PREVIEW - Purchase credits to see the complete response. Click here to buy credits.]';
   }
 }
+
+// Credit cost calculator based on function complexity and estimated token usage
+export function calculateCreditCost(functionType: string, textLength: number = 0): number {
+  const baseCosts = {
+    'chat': 1,           // Simple Q&A
+    'instruction': 1,    // Basic instruction following  
+    'rewrite': 2,        // Text rewriting
+    'quiz': 3,           // Quiz generation with answer keys
+    'study-guide': 3,    // Comprehensive study guides
+    'student-test': 3,   // Test generation with grading
+    'cognitive-map': 4,  // Complex analysis and diagramming
+    'summary-thesis': 2, // Summary with thesis extraction
+    'thesis-deep-dive': 4, // Deep analysis with comparisons
+    'suggested-readings': 2, // Academic recommendations
+    'podcast': 8,        // Most expensive - script + potential audio generation
+    'passage-discussion': 2 // Discussion responses
+  };
+  
+  const baseCost = baseCosts[functionType] || 1;
+  
+  // Add complexity factor based on text length (longer text = more processing)
+  const lengthMultiplier = Math.max(1, Math.floor(textLength / 2000)); // +1 credit per 2000 chars
+  
+  return baseCost * lengthMultiplier;
+}
