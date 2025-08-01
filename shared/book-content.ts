@@ -179,9 +179,7 @@ Although creating new interpretations of external events may sound "simple" in t
 
 According to modern neuroscience, you are constantly bombarded with sensory input from your external environment. Before the external information enters your mind, it is just data. Everything you see, hear, taste, touch, and smell is neutral, undefined information until your brain figures out what to make of it.
 
-The amount of information coming through your senses is far too much to process. So, a gatekeeper in your brain (the thalamus) acts like a filter, only
-
-passing along information it thinks is important. Since the brain is programmed to prioritize your survival above anything else, "important" information means anything relevant to survival.
+The amount of information coming through your senses is far too much to process. So, a gatekeeper in your brain (the thalamus) acts like a filter, only passing along information it thinks is important. Since the brain is programmed to prioritize your survival above anything else, "important" information means anything relevant to survival.
 
 When the information gets past the gatekeeper, certain neural systems are activated. These systems launch physical changes, from something as small as a minute facial expression, to more significant responses like your heart pounding. Certain neurochemicals are also released. At the same time, a process called associative activation takes place. Thoughts, memories, and ideas are recalled in a spreading cascade of mental activity. The information is now no longer neutral; your mind has given it meaning based on both your physical and mental reactions. These reactions together make up the subjective experience called a "feeling."
 
@@ -218,9 +216,7 @@ In contrast, when one of my daughters was behind the wheel, we accidentally miss
 
 The Question
 
-Continuing with the questions portion of the Effortless Stress Elimination Formula, when you feel stressed, ask yourself the following question to see if
-
-the stress was triggered by the meanings you are giving to your circumstances:
+Continuing with the questions portion of the Effortless Stress Elimination Formula, when you feel stressed, ask yourself the following question to see if the stress was triggered by the meanings you are giving to your circumstances:
 
 "Is there some external situation or person that I'm wanting to change?"
 
@@ -253,7 +249,6 @@ Trying to change your circumstances is a natural reaction to stress.
 Unfortunately, that generally doesn't work out very well.
 
 It's not the external circumstance but the meaning you're attaching to it
-
 that's causing you stress.
 
 Separating external circumstances from internal feelings liberates you from being controlled by outside situations or people.
@@ -270,19 +265,13 @@ SECRET 3
 
 IDENTIFY NEEDS THAT ARE REALLY JUST WANTS
 
-everal years ago, it suddenly dawned on me that my cat Princess did very few things during the day and seemed to lead a life entirely free from stress. Her daily routine consisted of sleeping, walking over to her tray to eat or drink something, playing with her cat toys, and going to the litter box. When I made this observation, I was suddenly electrified by the realization that people don't actually need all the things they think they need in their life. They exhaust themselves trying to get these things, and this creates a lot of stress. Then, when they do get them, they often don't produce the desired
-
-S
-
-result anyway.
+everal years ago, it suddenly dawned on me that my cat Princess did very few things during the day and seemed to lead a life entirely free from stress. Her daily routine consisted of sleeping, walking over to her tray to eat or drink something, playing with her cat toys, and going to the litter box. When I made this observation, I was suddenly electrified by the realization that people don't actually need all the things they think they need in their life. They exhaust themselves trying to get these things, and this creates a lot of stress. Then, when they do get them, they often don't produce the desiredresult anyway.
 
 The "aha" moment with my cat opened up my mind to an entirely new framework of thinking. As you work through this secret, I believe your "aha" moment can come as well.
 
 The key to this secret lies in noticing the two approaches for dealing with unmet needs. One is finding a way to get the things you think you need. Many personal development books follow this method. They promise if you follow their formula (be it law of attraction, positive thinking, goal-setting, or something else), you can be super rich, have the most fantastic partner, or be famous, and then you won't be stressed anymore. Unfortunately, if you are not able to master the prescribed method, your stress will actually increase because in addition to your perceived needs not being met, you have also failed to accomplish the book's teachings.
 
-The alternative, which I like a lot more, is to realize many of the things you think you need are actually just things you want. And, if something is
-
-only a want, you can certainly live without it.
+The alternative, which I like a lot more, is to realize many of the things you think you need are actually just things you want. And, if something isonly a want, you can certainly live without it.
 
 This is not to say having wants and desires is bad. Many wants bring comfort and enjoyment to life. The focus here is on wants you don't currently have that are causing you stress.
 
@@ -299,9 +288,7 @@ Though there is some debate among experts about the exact list of basic needs, I
 
 Clothing and Shelter. Depending on where you live, you need some level of clothing and shelter to physically protect your body from the elements. However, very basic clothing and accommodations can be sufficient. Many people think they need designer jeans and a fancy house in order to survive, but this simply is not true.
 
-Sleep. Scientific studies show that the brain needs time to shut down and restore itself. Without a certain amount of sleep, your psychological functioning deteriorates. However, you don't need a $3,000 bed in order to fulfill this need for your physical survival. Where you sleep might be a bed or
-
-even just a pile of blankets (like some of my daughter's college friends). You don't have to get fancy to meet this basic need.
+Sleep. Scientific studies show that the brain needs time to shut down and restore itself. Without a certain amount of sleep, your psychological functioning deteriorates. However, you don't need a $3,000 bed in order to fulfill this need for your physical survival. Where you sleep might be a bed or even just a pile of blankets (like some of my daughter's college friends). You don't have to get fancy to meet this basic need.
 
 Sanitation. Human beings have a built-in waste management system. The only requirement is to dispose of the waste in a sanitary manner. Although I have a business associate who swears by his $6,000 Toto toilet, it's definitely a luxury and not a need.
 
@@ -313,9 +300,7 @@ Identifying Needs vs. Wants: Two Examples
 
 My friend Bill lives in L.A. Like most of us, he told me he needs a car to get around. I told him my story of when I moved back to L.A. in 1990. I couldn't afford to buy a car, so I took a one-hour bus ride to work and back each day. Over the course of a year, I read over 20 books and did a lot of self- exploration. Life can definitely be less stressful in L.A. without a car.
 
-Another friend was really stressed by his search for a higher paying job. Although he liked his current job, it didn't pay enough to cover his monthly expenses. I made him a simple form with spending categories, and we went down each one and estimated what he thought he spent per month. We next took his recent bank and credit card statements and put each expense in its category. After adding them up, we compared what he actually spent to his estimate. The difference was substantial. The problem was not a lack of earnings, it was not knowing where the money was going. He was spending
-
-money on wants because he thought they were needs. We were able to cut out expenses so he could stay within his budget and keep the job he liked. His stress was gone, and he had a lot more time to pursue some fun (and inexpensive) hobbies.
+Another friend was really stressed by his search for a higher paying job. Although he liked his current job, it didn't pay enough to cover his monthly expenses. I made him a simple form with spending categories, and we went down each one and estimated what he thought he spent per month. We next took his recent bank and credit card statements and put each expense in its category. After adding them up, we compared what he actually spent to his estimate. The difference was substantial. The problem was not a lack of earnings, it was not knowing where the money was going. He was spending money on wants because he thought they were needs. We were able to cut out expenses so he could stay within his budget and keep the job he liked. His stress was gone, and he had a lot more time to pursue some fun (and inexpensive) hobbies.
 
 The Question
 
@@ -357,11 +342,7 @@ SECRET 4
 
 GIVE UP BEING RIGHT
 
-ou've now reached the fourth secret of this book: Give Up Being Right. Violating this secret, perhaps more than any other, blocks you from raising your level of conscious awareness. Clinging to your "rightness" limits your access to greater wisdom, acceptance, and that elusive sense of fulfillment. When you give up being right, you open up mental space for these gifts to effortlessly grow and develop. That's why giving up being right is one of the cornerstones of stress free living and is the central chapter of this
-
-Y
-
-book.
+ou've now reached the fourth secret of this book: Give Up Being Right. Violating this secret, perhaps more than any other, blocks you from raising your level of conscious awareness. Clinging to your "rightness" limits your access to greater wisdom, acceptance, and that elusive sense of fulfillment. When you give up being right, you open up mental space for these gifts to effortlessly grow and develop. That's why giving up being right is one of the cornerstones of stress free living and is the central chapter of this book.
 
 You may be thinking that giving up being right automatically makes you wrong. This thinking lies in the limited idea that there is only one right way or answer in every situation. In a similar way, you may think in order to give up being right, you have to "let the other person be right." However, just capitulating to someone else's position because you don't want to deal with arguing is not giving up being right. This is only avoiding conflict. If you do this, you empower the other person to be even more stuck in their "right" position and you won't get the results you want.
 
@@ -401,7 +382,6 @@ The Situation: Mary works many hours on a report for her boss, specifically incl
 Response 1: Mary thinks the boss is unreasonable. She did the report exactly the way he said. She relates her situation to her co-workers, who all agree the boss's reaction is unfair. She gets to be right with her co-workers, but inside she worries about getting fired and is stressed as she goes to work each day.
 
 Response 2: Mary understands her boss needs to be right and knows he is
-
 under a lot of pressure. Rather than spending time getting others to agree the boss is unreasonable, she goes back to her boss and thanks him for the feedback. She puts her energy into redoing the report, including the new changes he is now requesting. Her boss is pleased with the second report. He realizes she is someone he can count on to get the job done.
 
 By understanding her boss's point of view and not needing to be right about his unfair criticism, Mary improved her relationship with her boss and solidified her position as a good employee. Best of all, she isn't stressed about getting fired for writing a bad report.
@@ -426,9 +406,7 @@ Although this may sound controversial, perhaps apologize to the other person for
 
 Here are some indications you are making progress with this secret. First of all, you'll notice you are no longer trying to impose your "rightness" on another person. Instead, you understand their point of view and see why they think they are right. You aren't afraid to challenge your own belief system. Finally, you realize right or wrong is almost always just a point of view. Instead of focusing on something being "right" or "wrong," you deal with the situation directly.
 
-Even the smallest success in any of these areas will begin to eliminate your stress. That's because you've started to release the need to be right. You will find your habitual thoughts and actions changing as you continue
-
-internalizing this secret. Your interactions with other people will be less stressful, and they will leave you with positive feelings such as understanding, empathy, and compassion.
+Even the smallest success in any of these areas will begin to eliminate your stress. That's because you've started to release the need to be right. You will find your habitual thoughts and actions changing as you continue internalizing this secret. Your interactions with other people will be less stressful, and they will leave you with positive feelings such as understanding, empathy, and compassion.
 
 A few last thoughts about giving up being right:
 
@@ -454,17 +432,13 @@ Small successes will accumulate and lead to greater and greater awareness.
 Giving up being right opens your mind to be filled with wisdom, intuition, and understanding. You won't lose your power or place in your relationships. You will have more confidence, self-esteem, and security.
 
 Giving up being right will open your life to richer and more meaningful
-
 experiences.
 
 SECRET 5
 
 REALIZE YOU DON'T KNOW ANYTHING FOR CERTAIN
 
-ave you ever faced a moment when something about your belief system or life that you thought was a "given" abruptly changed? When we aren't prepared to deal with a sudden, core shift, it can create a lot of stress. The normal reaction is to get through the experience by re-adjusting our circumstances or beliefs. Often, we double down on our new reality,
-
-H
-
+Have you ever faced a moment when something about your belief system or life that you thought was a "given" abruptly changed? When we aren't prepared to deal with a sudden, core shift, it can create a lot of stress. The normal reaction is to get through the experience by re-adjusting our circumstances or beliefs. Often, we double down on our new reality,
 attempting to avoid the fear and discomfort of uncertainty.
 
 While this approach may mask stress in the moment, in the long run it can increase your stress, since you must continually protect the ideas, beliefs, and feelings you're certain about. When you face evidence that puts your beliefs in doubt, your need for certainty provokes you to defend them. This causes internal (and often external) conflict, which in turn leads to more stress. No one needs that!
@@ -496,12 +470,11 @@ The next day, the Cossacks came to get all the young men of the village to fight
 I experienced this principle first-hand in 1992. Though I'd recently purchased a car, I continued commuting by bus to downtown L.A. I would drive to the bus stop and then take the bus to work. One time, after parking, I noticed my car was under a sign that said, "No parking Tuesdays for street sweeping." It was Tuesday! I immediately stressed out, feeling certain I would get a ticket. But if I took the time to move my car, I would miss the bus.
 
 Then I had the great idea to move my car three stops down the line and pick up the bus there. I was certain that moving my car was the perfect
-
 solution; I even patted myself on the back for being so clever. Unfortunately, after riding the bus home, I discovered someone had hit my car, failed to leave a note, and caused hundreds of dollars of damage. Had I known what would happen, I would have gladly taken the ticket without feeling stressed, knowing I was avoiding an even worse outcome.
 
 Connecting these two stories was another "aha" moment in my journey to living stress free. When I saw my car had been hit and that my "clever" idea had gone horribly wrong, I suddenly understood the story of the wise man from a personal perspective. Although I had read it before in Jane Nelsen's book Understanding,4 at the time it was just a nice story. Now, it was real to me. Seeing how I had been thinking like the "villagers," I could no longer have the absolute belief that what I was certain about was actually true. Around the same time, I started noticing how my life experiences were also subject to misperception. Just because I saw or heard something, did not mean it actually happened the way I thought it did.
 
-Although these discoveries seemed radical to me at the time, I now realize they were hiding in plain sight. You might get a feel for what I'm talking about by considering the following example: There are three witnesses to a car accident. Each one gives a different version of the same scene. This happens because each person sees the world through the filter of their own past experiences, pre-existing beliefs, and current mood. When the accident takes place, the eyewitnesses notice different details based on these filters. Their brain puts together its own interpretation of the event. Each eyewitness is equally certain their perception is right, and for them, it is. However, each person's experience is only an incomplete picture of the actual reality, not the entire image. It reminds me of one of my favorite Hindu parables: "The Six Blind Men and the Elephant."5
+Although these discoveries seemed radical to me at the time, I now realize they were hiding in plain sight. You might get a feel for what I'm talking about by considering the following example: There are three witnesses to a car accident. Each one gives a different version of the same scene. This happens because each person sees the world through the filter of their own past experiences, pre-existing beliefs, and current mood. When the accident takes place, the eyewitnesses notice different details based on these filters. Their brain puts together its own interpretation of the event. Each eyewitness is equally certain their perception is right, and for them, it is. However, each person's experience is only an incomplete picture of the actual reality, not the entire image. It reminds me of one of my favorite Hindu parables: "The Six Blind Men and the Elephant."
 
 To further drive the concept of uncertainty home, think about the history of scientific knowledge. In this case, the uncertainty isn't based on the brain's misperceptions but on the fact that even commonly accepted scientific "truths" are replaced when new knowledge about the world is discovered.
 
@@ -525,7 +498,6 @@ First, I asked her to pause, take a step back, and come up with several differen
 After talking through these different scenarios, Marie became less certain this "awful" employee was to blame. She realized there was no point in staying certain about something that caused her stress when an alternative explanation was less stressful. By the time we hung up, her thinking was clear enough that she was able to create a plan for finding her missing paycheck.
 
 In the end, she found out the employee had submitted the proper
-
 paperwork, but the payments had been delayed because of a federal government shutdown. Good thing she didn't waste more time feeling stressed about a story that wasn't even true!
 
 The Question
@@ -564,10 +536,7 @@ SECRET 6
 
 IF YOU MUST SPECULATE ABOUT THE FUTURE, SPECULATE POSITIVELY
 
-n the 1960's, Ram Dass wrote his seminal book Be Here Now. This introduced the western world to the concept of living in the present moment. In recent years, this concept has had a resurgence in popularity and
-
-I
-
+In the 1960's, Ram Dass wrote his seminal book Be Here Now. This introduced the western world to the concept of living in the present moment. In recent years, this concept has had a resurgence in popularity and
 is now known as "mindfulness."
 
 This idea is appealing because staying in the present results in a richer, fuller, more peaceful moment-to-moment experience of life. If this is the case, why didn't I title this secret "Live in the Present Moment"?
@@ -576,9 +545,7 @@ The fact is, it's very difficult to live in the present. You probably remember t
 
 My secret is more realistic. While living in the now is a worthy ideal, until you get good at living that way it won't help you very much. As a path to mindfulness, I propose you begin by acknowledging that you will still think about the future sometimes. If that's the case, how can you keep those future-focused thoughts from causing stress?
 
-First, let's explore why these thoughts create stress in the first place. For some reason, it seems to be human nature to create worst case scenarios about the future. People continue doing this over and over, even though the negative future they imagine never comes to pass. This cycle is mocked in
-
-the old adage, "You can't tell me worrying doesn't help. The things I worry about never happen!" Being stuck on a rollercoaster of negative speculation creates a lot of ongoing stress.
+First, let's explore why these thoughts create stress in the first place. For some reason, it seems to be human nature to create worst case scenarios about the future. People continue doing this over and over, even though the negative future they imagine never comes to pass. This cycle is mocked in the old adage, "You can't tell me worrying doesn't help. The things I worry about never happen!" Being stuck on a rollercoaster of negative speculation creates a lot of ongoing stress.
 
 Breaking this pattern, therefore, is a major key to stress elimination. And the way you do this is by...
 
@@ -594,9 +561,7 @@ Positive Speculation: A Personal Example
 
 Around 2005, I was struggling financially. At one point, I couldn't pay my rent. The natural reaction would be to get very stressed out and think how horrible it would be to be evicted. Who wouldn't worry about that?
 
-Like most people, I started experiencing those negative feelings. However, I saw the feelings as just an indicator that my thinking was counterproductive. When I realized this, I created a positive prediction about the future. A new job was about to come my way in New York City that was
-
-going to pay a lot more money. As a bonus, moving would give me the opportunity to declutter my life by leaving behind 80% of my stuff, which I really didn't need.
+Like most people, I started experiencing those negative feelings. However, I saw the feelings as just an indicator that my thinking was counterproductive. When I realized this, I created a positive prediction about the future. A new job was about to come my way in New York City that was going to pay a lot more money. As a bonus, moving would give me the opportunity to declutter my life by leaving behind 80% of my stuff, which I really didn't need.
 
 Instantly, those negative feelings changed 180 degrees. I was now relaxed and my stress about getting evicted had disappeared. In a calm frame of mind, I was able to discuss my situation with my landlord. As it turned out, the landlord was willing to be flexible on the rent. This gave me time to find new work and I was able to catch up the rent after a few months. Of course, moving to New York for my exciting new job never happened. But so what? My positive prediction eliminated my stress and allowed me to effectively deal with a difficult situation in my life. And the added bonus in my prediction actually came true. Inspired by my positive speculation, I went ahead and got rid of a lot of my clutter!`
     },
@@ -649,11 +614,7 @@ SECRET 7
 
 LOVE YOURSELF FIRST, THEN OTHERS
 
-ove yourself first, then others" is more than just another secret for eliminating stress. It's an overarching way of experiencing life in
-
-"L
-
-which all the other secrets develop and thrive. As self-love increases, your ability to internalize all of the secrets becomes easier.
+ove yourself first, then others" is more than just another secret for eliminating stress. It's an overarching way of experiencing life in which all the other secrets develop and thrive. As self-love increases, your ability to internalize all of the secrets becomes easier.
 
 Some may argue that loving yourself first is being selfish, and people are already too self-centered. It's a fair critique. Still, I'd like you to consider this alternative. Once you truly love yourself, you will become more unselfish. Opportunities for service will then happen in an effortless, spontaneous way. That's why the secret is, "Love yourself first, then others."
 
@@ -661,9 +622,7 @@ Loving yourself means genuinely enjoying the person you are and having an intrin
 
 As you develop more and more love for yourself, your behaviors, actions, attitudes, and feelings change. Your flaws will gradually begin to diminish and be replaced by positive qualities. You will have gratitude and appreciation for life. You'll expect good things to come your way and find yourself looking forward to them.
 
-So, how do you know how much you love yourself? Here is a very simple test: when you look in the mirror, what do you see? What thoughts come to
-
-mind? Do you see someone you are excited to be? Can you look in the mirror and say "I love you" to that face looking back at you? If you can, this chapter should feel very natural and the principle will likely come easily to you. However, many people have a difficult time saying this. They don't like themselves, let alone love themselves. Despite how simple this secret sounds, increasing your self-love can be quite challenging.
+So, how do you know how much you love yourself? Here is a very simple test: when you look in the mirror, what do you see? What thoughts come to mind? Do you see someone you are excited to be? Can you look in the mirror and say "I love you" to that face looking back at you? If you can, this chapter should feel very natural and the principle will likely come easily to you. However, many people have a difficult time saying this. They don't like themselves, let alone love themselves. Despite how simple this secret sounds, increasing your self-love can be quite challenging.
 
 One of the biggest blocks to increasing your self-love is the belief that loving others should come first. This is due to a misunderstanding of a common idea most people have heard: "Love your neighbor." People focus a lot on loving their neighbor; however, the full phrase says to "love your neighbor as yourself." In other words, you can't give away something you don't possess. If you have a low level of self-love, you may find yourself serving others out of guilt or obligation. This can cause stress, overwhelm, and resentment, creating a downward spiral that makes it even more difficult to love yourself.
 
@@ -673,9 +632,7 @@ Now, how do you start increasing your self-love? I'm going to add a caveat to my
 
 Let's go back to the example of looking at yourself in the mirror. Once you've done this the first time to understand how much you love yourself, continue doing it. Take a minute, look yourself in the eye, and say out loud, "I love you." This is not meant to be a positive affirmation where you repeat "I love myself" until you start to believe it. This is about vocalizing the love you already have inside and bringing it into your conscious awareness. Speaking the words, hearing them, and seeing yourself speak them creates a powerful force that will help you internalize all the secrets.
 
-It's possible, or even likely, that this will be difficult at first. If so, the problem is not in the task itself, but rather in its scope. Research has shown that if you cannot accomplish a task, breaking it down into smaller chunks
-
-ultimately leads to success.6 For example, take it down one step and just look in the mirror and think "I love you." If this is still too difficult, then just imagine yourself looking in the mirror and saying, "I love you."
+It's possible, or even likely, that this will be difficult at first. If so, the problem is not in the task itself, but rather in its scope. Research has shown that if you cannot accomplish a task, breaking it down into smaller chunks ultimately leads to success.6 For example, take it down one step and just look in the mirror and think "I love you." If this is still too difficult, then just imagine yourself looking in the mirror and saying, "I love you."
 
 Keep shrinking the size of the task until it is something you can do. Then, after a while, go on to the next task up the sequence. If you hit a wall, just go back down again. In this way, eventually you will be able to look in the mirror and say "I love you." Even more satisfying, after a while, you will find you really mean it! It may take a week, it may take a year, and that's ok. However long it takes, you'll be amazed at the magnitude of self-love this simple exercise can produce.
 
