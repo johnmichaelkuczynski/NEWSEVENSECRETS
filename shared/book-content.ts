@@ -46,18 +46,13 @@ As you continue in Phase Three, this process of noticing beforehand will happen 
 It's important to note this process is not necessarily linear; you may be in different phases for different stressful triggers in your life. Your health and mood can also impact how you may react in any particular moment. So go easy on yourself.
 
 Don't forget, this is supposed to be effortless! Savor each small victory. Involve others who support you. Get excited as you and your observer see your progress. When you take this approach, an abundance of energy will
-
 emerge to see you through.
 
 SECRET 1
 
 TAKE TOTAL RESPONSIBILITY FOR EVERYTHING IN YOUR LIFE
 
-aking total responsibility is the first secret because it is the foundational principle for changing your life in a meaningful way. Without understanding this concept, none of the other secrets will be attainable because you'll continue believing other people are in control of how you experience life. The truth is, when you take responsibility for the results you experience in your life, you are empowered. You can make decisions to change the things that aren't working in your favor. With this new mindset, the other secrets will fall into place. You'll create the interesting,
-
-T
-
-appreciative, and fulfilling experience that comes with stress free living.
+aking total responsibility is the first secret because it is the foundational principle for changing your life in a meaningful way. Without understanding this concept, none of the other secrets will be attainable because you'll continue believing other people are in control of how you experience life. The truth is, when you take responsibility for the results you experience in your life, you are empowered. You can make decisions to change the things that aren't working in your favor. With this new mindset, the other secrets will fall into place. You'll create the interesting, appreciative, and fulfilling experience that comes with stress free living.
 
 The idea of taking total responsibility for your life may sound foreign to you. That's because you are constantly bombarded with stories and advertisements explaining why nothing is your fault. I know this title might be a bit off-putting. I'll explain now what I mean by taking total responsibility and show you how internalizing this principle can actually liberate you.
 
@@ -81,7 +76,6 @@ The Situation: You missed a meeting with an important client. The client was ver
 Avoidance. Rather than facing The Situation squarely, we often find a way to "change the subject," metaphorically speaking. We might go to any length to avoid acknowledging what happened. We might postpone contacting the client or hope our boss doesn't find out. We might find other things to think about and other tasks to work on. We use these tactics when we can't face thinking about how we missed the meeting and how to soften the resulting consequences. We decide, "I'll deal with it tomorrow."
 
 Avoidance is problematic because we haven't really escaped the situation
-
 at all. It's still there in the back of our mind, robbing us of our ability to think clearly and find creative solutions. Furthermore, when a situation is not dealt with, it just grows bigger. Eventually it will become unavoidable and have worse consequences that produce more stress.
 
 Rationalization. In this responsibility-killer, we make excuses for our part in The Situation and try to justify our behavior with logical explanations. We might look for reasons why it isn't our fault. We say something like, "I thought the meeting was at a different time." Or, "The client never responded to my confirmation email, so I thought the meeting was cancelled." Even worse, "This client isn't that important anyway. Our company will do fine without their business."
@@ -149,11 +143,7 @@ SECRET 2
 
 DISCONNECT EXTERNAL CIRCUMSTANCES FROM INTERNAL FEELINGS
 
-n the last chapter, I talked about the principle of taking total responsibility for everything in your life. A critical component of this is recognizing you are responsible for your feelings. This is essential for understanding Secret Two. As long as you blame your external circumstances for your stress, you
-
-I
-
-let your feelings be controlled by those circumstances.
+n the last chapter, I talked about the principle of taking total responsibility for everything in your life. A critical component of this is recognizing you are responsible for your feelings. This is essential for understanding Secret Two. As long as you blame your external circumstances for your stress, you let your feelings be controlled by those circumstances.
 
 Once you take responsibility for how you feel, you're liberated from the belief that you have no control over how you respond to uncontrollable events in your life. You can't control many events, some of which may generate powerful negative emotions. What you are capable of is deciding how you respond to those events. Sometimes, professional help may be required to get to this point. My hope is that you become ready to respond from within yourself. You are then capable of having the feelings you desire. As you continue practicing this secret, it will become easier and easier.
 

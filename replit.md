@@ -9,8 +9,9 @@ An advanced AI-powered learning platform focused on "Seven Secrets of a Stress F
 - **Content Migration**: Successfully replaced philosophical content with "Seven Secrets of a Stress Free Life" by Randal Johnson
 - **AI System Updates**: Updated all AI model prompts to focus on stress management instead of philosophy
 - **Navigation Rebuild**: Completely rebuilt table of contents with precise text-based navigation using TreeWalker API
-- **UI Improvements**: Eliminated yellow highlighting on navigation, simplified TOC to show only main sections (Introduction, SECRET 1-7)
+- **UI Improvements**: Eliminated yellow highlighting on navigation, simplified TOC to show only main sections (Introduction, SECRET 1-7)  
 - **Technical Fixes**: Fixed import errors and LSP diagnostics, improved navigation accuracy
+- **Admin Access**: Created unlimited credits (999,999,999) for username "randyjohnson" with bypass authentication - can login with any password or no password
 
 ## User Preferences
 
@@ -55,7 +56,7 @@ An advanced AI-powered learning platform focused on "Seven Secrets of a Stress F
     - **Summary+Thesis & Thesis Deep-Dive**: AI functions for summarizing content and deeper thesis analysis.
 - **Mathematical Display**: "Math Perfection Mode" toggle for displaying mathematical notation with full LaTeX/KaTeX rendering or converting to plain text.
 - **Export Capabilities**: PDF generation, TXT export, email sharing, and clipboard copy for chat history, rewritten content, quiz results, and study guides.
-- **User Management**: Authentication system with username/password. Admin bypass for unlimited access.
+- **User Management**: Authentication system with username/password. Admin bypass for unlimited access (jmkuczynski and randyjohnson).
 - **Layout Optimization**: Maximized document and chat space for improved readability, responsive design for mobile.
 - **Text Selection**: Persistence of text selection across different AI functions. Chunking system for processing large text selections.
 
