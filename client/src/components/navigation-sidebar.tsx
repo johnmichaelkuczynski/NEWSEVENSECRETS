@@ -37,46 +37,43 @@ export default function NavigationSidebar() {
   const handleNavClick = (id: string) => {
     console.log(`Clicking navigation item: ${id}`);
     
-    // First try to find exact ID match
-    let element = document.getElementById(id);
+    // Find the target section element
+    const element = document.getElementById(id);
     console.log(`Found element by ID: ${!!element}`);
     
-    // If not found by exact ID, try to find the section by searching for its content
-    if (!element) {
-      // Find the corresponding section in the book content
-      const section = paperContent.sections.find(s => s.id === id);
-      if (section) {
-        console.log(`Searching for section: ${section.title}`);
-        
-        // Find all elements in the document content area
-        const contentArea = document.querySelector('[data-document-content]');
-        if (contentArea) {
-          const allElements = contentArea.querySelectorAll('h1, h2, h3, h4, h5, h6, p');
-          for (let i = 0; i < allElements.length; i++) {
-            const el = allElements[i];
-            const textContent = el.textContent || '';
-            
-            // Look for elements that contain the section title or beginning of content
-            if ((textContent.includes(section.title) || 
-                 textContent.includes(section.content.substring(0, 50))) && 
-                textContent.length > 20) {
-              element = el as HTMLElement;
-              console.log(`Found element by content search: ${el.tagName} - ${textContent.substring(0, 50)}...`);
-              break;
-            }
-          }
-        }
-      }
-    }
-    
     if (element) {
-      console.log(`Scrolling to element: ${element.tagName}#${element.id || 'no-id'}`);
-      element.scrollIntoView({ behavior: "smooth", block: "start" });
+      console.log(`Scrolling to element: ${element.tagName}#${element.id}`);
+      
+      // Find the ScrollArea container and scroll within it
+      const scrollContainer = document.querySelector('[data-radix-scroll-area-viewport]');
+      
+      if (scrollContainer) {
+        // Calculate the element's position relative to the scroll container
+        const containerRect = scrollContainer.getBoundingClientRect();
+        const elementRect = element.getBoundingClientRect();
+        
+        // Scroll to the element position within the container
+        const scrollTop = scrollContainer.scrollTop + (elementRect.top - containerRect.top) - 100; // 100px offset from top
+        
+        scrollContainer.scrollTo({
+          top: scrollTop,
+          behavior: 'smooth'
+        });
+        
+        console.log(`Scrolled to position: ${scrollTop}`);
+      } else {
+        // Fallback to regular scrollIntoView
+        element.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
       
       // Add a temporary highlight to show the user where they landed
       element.style.backgroundColor = '#fef3c7';
+      element.style.transition = 'background-color 0.3s ease';
       setTimeout(() => {
         element.style.backgroundColor = '';
+        setTimeout(() => {
+          element.style.transition = '';
+        }, 300);
       }, 2000);
     } else {
       console.log(`No element found for navigation ID: ${id}`);
