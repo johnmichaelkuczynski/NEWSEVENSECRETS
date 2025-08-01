@@ -1,77 +1,63 @@
 import { ScrollArea } from "@/components/ui/scroll-area";
-import { bookContent as paperContent } from "@shared/book-content";
 
-// Create a table of contents based on the stress management content
-const createTableOfContents = () => {
-  const tableOfContents: Array<{ id: string; title: string; level: number }> = [
-    { id: "section-1", title: "Introduction & Three-Phase Process", level: 0 },
-    { id: "section-2", title: "Secret 1: Take Total Responsibility", level: 0 },
-    { id: "section-3", title: "Responsibility-Killers & Examples", level: 1 },
-    { id: "section-4", title: "Secret 2: Disconnect External from Internal", level: 0 },
-    { id: "section-5", title: "Secret 3: Identify Needs vs Wants", level: 0 },
-    { id: "section-6", title: "Secret 4: Give Up Being Right", level: 0 },
-    { id: "section-7", title: "Secret 5: You Don't Know for Certain", level: 0 },
-    { id: "section-8", title: "Secret 6: Speculate Positively", level: 0 },
-    { id: "section-9", title: "Secret 7: Love Yourself First", level: 0 },
-    { id: "section-10", title: "Putting It All Together", level: 0 },
-    { id: "section-11", title: "Advanced Applications", level: 0 },
-    { id: "section-12", title: "Conclusion & Final Wisdom", level: 0 }
-  ];
-  
-  return tableOfContents;
-};
-
-const tableOfContents = createTableOfContents();
+// Table of contents based on exact text beginnings in the document
+const tableOfContents: Array<{ searchText: string; title: string; level: number }> = [
+  { searchText: "Before you begin the journey of effortless stress elimination", title: "Introduction", level: 0 },
+  { searchText: "Phase One: Notice After the Fact", title: "Phase One: Notice After the Fact", level: 1 },
+  { searchText: "Phase Two: Notice While It's Happening", title: "Phase Two: Notice While It's Happening", level: 1 },
+  { searchText: "Phase Three: Notice Before It Happens", title: "Phase Three: Notice Before It Happens", level: 1 },
+  { searchText: "SECRET 1", title: "SECRET 1", level: 0 },
+  { searchText: "TAKE TOTAL RESPONSIBILITY FOR EVERYTHING IN YOUR LIFE", title: "Take Total Responsibility", level: 1 },
+  { searchText: "SECRET 2", title: "SECRET 2", level: 0 },
+  { searchText: "SECRET 3", title: "SECRET 3", level: 0 },
+  { searchText: "SECRET 4", title: "SECRET 4", level: 0 },
+  { searchText: "Give Up Being Right", title: "Give Up Being Right", level: 1 },
+  { searchText: "SECRET 5", title: "SECRET 5", level: 0 },
+  { searchText: "SECRET 6", title: "SECRET 6", level: 0 },
+  { searchText: "SECRET 7", title: "SECRET 7", level: 0 }
+];
 
 
 
 export default function NavigationSidebar() {
-  const handleNavClick = (id: string) => {
-    console.log(`Clicking navigation item: ${id}`);
+  const handleNavClick = (searchText: string) => {
+    console.log(`Searching for text: "${searchText}"`);
     
-    // First try to find exact ID match
-    let element = document.getElementById(id);
-    console.log(`Found element by ID: ${!!element}`);
+    // Find the document content area
+    const contentArea = document.querySelector('[data-document-content]');
+    if (!contentArea) {
+      console.log('Document content area not found');
+      return;
+    }
     
-    // If not found by exact ID, try to find the section by searching for its content
-    if (!element) {
-      // Find the corresponding section in the book content
-      const section = paperContent.sections.find(s => s.id === id);
-      if (section) {
-        console.log(`Searching for section: ${section.title}`);
-        
-        // Find all elements in the document content area
-        const contentArea = document.querySelector('[data-document-content]');
-        if (contentArea) {
-          const allElements = contentArea.querySelectorAll('h1, h2, h3, h4, h5, h6, p');
-          for (let i = 0; i < allElements.length; i++) {
-            const el = allElements[i];
-            const textContent = el.textContent || '';
-            
-            // Look for elements that contain the section title or beginning of content
-            if ((textContent.includes(section.title) || 
-                 textContent.includes(section.content.substring(0, 50))) && 
-                textContent.length > 20) {
-              element = el as HTMLElement;
-              console.log(`Found element by content search: ${el.tagName} - ${textContent.substring(0, 50)}...`);
-              break;
-            }
-          }
-        }
+    // Find all text elements in the document
+    const allElements = contentArea.querySelectorAll('h1, h2, h3, h4, h5, h6, p, div');
+    let targetElement: HTMLElement | null = null;
+    
+    for (let i = 0; i < allElements.length; i++) {
+      const el = allElements[i] as HTMLElement;
+      const textContent = el.textContent || '';
+      
+      // Look for exact text match at the beginning of the element
+      if (textContent.trim().startsWith(searchText.trim())) {
+        targetElement = el;
+        console.log(`Found exact match: ${el.tagName} - "${textContent.substring(0, 100)}..."`);
+        break;
+      }
+      
+      // Fallback: look for text that contains the search string
+      if (textContent.includes(searchText) && textContent.length > searchText.length) {
+        targetElement = el;
+        console.log(`Found containing match: ${el.tagName} - "${textContent.substring(0, 100)}..."`);
+        break;
       }
     }
     
-    if (element) {
-      console.log(`Scrolling to element: ${element.tagName}#${element.id || 'no-id'}`);
-      element.scrollIntoView({ behavior: "smooth", block: "start" });
-      
-      // Add a temporary highlight to show the user where they landed
-      element.style.backgroundColor = '#fef3c7';
-      setTimeout(() => {
-        element.style.backgroundColor = '';
-      }, 2000);
+    if (targetElement) {
+      console.log(`Scrolling to element: ${targetElement.tagName}`);
+      targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
     } else {
-      console.log(`No element found for navigation ID: ${id}`);
+      console.log(`No element found for text: "${searchText}"`);
     }
   };
 
@@ -84,10 +70,10 @@ export default function NavigationSidebar() {
         <ScrollArea className="flex-1 h-full">
           <div className="pr-2">
             <nav className="space-y-1">
-              {tableOfContents.map((entry) => (
+              {tableOfContents.map((entry, index) => (
                 <button
-                  key={entry.id}
-                  onClick={() => handleNavClick(entry.id)}
+                  key={index}
+                  onClick={() => handleNavClick(entry.searchText)}
                   className={`block w-full text-left px-2 py-1.5 text-xs hover:bg-blue-50 dark:hover:bg-blue-900/20 hover:text-blue-700 dark:hover:text-blue-300 rounded transition-colors font-normal ${
                     entry.level === 0 ? 'text-slate-800 dark:text-slate-200' : 
                     entry.level === 1 ? 'pl-4 text-slate-700 dark:text-slate-300' : 
