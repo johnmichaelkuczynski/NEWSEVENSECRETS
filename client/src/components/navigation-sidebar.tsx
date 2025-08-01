@@ -3,15 +3,10 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 // Table of contents based on exact text beginnings in the document
 const tableOfContents: Array<{ searchText: string; title: string; level: number }> = [
   { searchText: "Before you begin the journey of effortless stress elimination", title: "Introduction", level: 0 },
-  { searchText: "Phase One: Notice After the Fact", title: "Phase One: Notice After the Fact", level: 1 },
-  { searchText: "Phase Two: Notice While It's Happening", title: "Phase Two: Notice While It's Happening", level: 1 },
-  { searchText: "Phase Three: Notice Before It Happens", title: "Phase Three: Notice Before It Happens", level: 1 },
   { searchText: "SECRET 1", title: "SECRET 1", level: 0 },
-  { searchText: "TAKE TOTAL RESPONSIBILITY FOR EVERYTHING IN YOUR LIFE", title: "Take Total Responsibility", level: 1 },
   { searchText: "SECRET 2", title: "SECRET 2", level: 0 },
   { searchText: "SECRET 3", title: "SECRET 3", level: 0 },
   { searchText: "SECRET 4", title: "SECRET 4", level: 0 },
-  { searchText: "Give Up Being Right", title: "Give Up Being Right", level: 1 },
   { searchText: "SECRET 5", title: "SECRET 5", level: 0 },
   { searchText: "SECRET 6", title: "SECRET 6", level: 0 },
   { searchText: "SECRET 7", title: "SECRET 7", level: 0 }
