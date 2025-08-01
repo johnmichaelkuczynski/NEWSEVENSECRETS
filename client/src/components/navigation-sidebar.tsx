@@ -21,7 +21,7 @@ const tableOfContents: Array<{ searchText: string; title: string; level: number 
 
 export default function NavigationSidebar() {
   const handleNavClick = (searchText: string) => {
-    console.log(`Searching for text: "${searchText}"`);
+    console.log(`Searching for exact text: "${searchText}"`);
     
     // Find the document content area
     const contentArea = document.querySelector('[data-document-content]');
@@ -30,34 +30,35 @@ export default function NavigationSidebar() {
       return;
     }
     
-    // Find all text elements in the document
-    const allElements = contentArea.querySelectorAll('h1, h2, h3, h4, h5, h6, p, div');
-    let targetElement: HTMLElement | null = null;
+    // Use TreeWalker to find the exact text node
+    const walker = document.createTreeWalker(
+      contentArea,
+      NodeFilter.SHOW_TEXT,
+      null,
+      false
+    );
     
-    for (let i = 0; i < allElements.length; i++) {
-      const el = allElements[i] as HTMLElement;
-      const textContent = el.textContent || '';
+    let textNode: Text | null = null;
+    let node: Node | null;
+    
+    while (node = walker.nextNode()) {
+      const text = node.textContent || '';
+      const trimmedText = text.trim();
       
-      // Look for exact text match at the beginning of the element
-      if (textContent.trim().startsWith(searchText.trim())) {
-        targetElement = el;
-        console.log(`Found exact match: ${el.tagName} - "${textContent.substring(0, 100)}..."`);
-        break;
-      }
-      
-      // Fallback: look for text that contains the search string
-      if (textContent.includes(searchText) && textContent.length > searchText.length) {
-        targetElement = el;
-        console.log(`Found containing match: ${el.tagName} - "${textContent.substring(0, 100)}..."`);
+      // Look for exact match at the beginning of this text node
+      if (trimmedText.startsWith(searchText.trim()) && trimmedText.length >= searchText.length) {
+        textNode = node as Text;
+        console.log(`Found exact text match: "${text.substring(0, 100)}..."`);
         break;
       }
     }
     
-    if (targetElement) {
-      console.log(`Scrolling to element: ${targetElement.tagName}`);
-      targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (textNode && textNode.parentElement) {
+      const parentElement = textNode.parentElement;
+      console.log(`Scrolling to parent of text node: ${parentElement.tagName}`);
+      parentElement.scrollIntoView({ behavior: "smooth", block: "start" });
     } else {
-      console.log(`No element found for text: "${searchText}"`);
+      console.log(`No exact text match found for: "${searchText}"`);
     }
   };
 
