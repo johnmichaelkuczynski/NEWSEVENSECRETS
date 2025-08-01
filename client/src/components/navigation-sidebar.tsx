@@ -2,20 +2,28 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 import { bookContent as paperContent } from "@shared/book-content";
 
 // Create a table of contents based on the stress management content
+// Mapping based on actual SECRET locations in the content:
+// SECRET 1 starts in section-1 (line 52)
+// SECRET 2 starts in section-3 (line 148) 
+// SECRET 3 starts in section-4 (line 269)
+// SECRET 4 starts in section-5 (line 356)
+// SECRET 5 starts in section-7 (line 460)
+// SECRET 6 starts in section-8 (line 563)
+// SECRET 7 starts in section-9 (line 648)
 const createTableOfContents = () => {
   const tableOfContents: Array<{ id: string; title: string; level: number }> = [
-    { id: "section-1", title: "Introduction & Three-Phase Process", level: 0 },
-    { id: "section-2", title: "Secret 1: Take Total Responsibility", level: 0 },
-    { id: "section-3", title: "Responsibility-Killers & Examples", level: 1 },
-    { id: "section-4", title: "Secret 2: Disconnect External from Internal", level: 0 },
-    { id: "section-5", title: "Secret 3: Identify Needs vs Wants", level: 0 },
-    { id: "section-6", title: "Secret 4: Give Up Being Right", level: 0 },
+    { id: "section-1", title: "Introduction & Secret 1: Take Total Responsibility", level: 0 },
+    { id: "section-2", title: "Secret 1 Continued", level: 1 },
+    { id: "section-3", title: "Secret 2: Disconnect External from Internal", level: 0 },
+    { id: "section-4", title: "Secret 3: Identify Needs vs Wants", level: 0 },
+    { id: "section-5", title: "Secret 4: Give Up Being Right", level: 0 },
+    { id: "section-6", title: "Secret 4 Continued", level: 1 },
     { id: "section-7", title: "Secret 5: You Don't Know for Certain", level: 0 },
     { id: "section-8", title: "Secret 6: Speculate Positively", level: 0 },
     { id: "section-9", title: "Secret 7: Love Yourself First", level: 0 },
-    { id: "section-10", title: "Putting It All Together", level: 0 },
-    { id: "section-11", title: "Advanced Applications", level: 0 },
-    { id: "section-12", title: "Conclusion & Final Wisdom", level: 0 }
+    { id: "section-10", title: "Secret 7 Continued", level: 1 },
+    { id: "section-11", title: "Advanced Wisdom", level: 0 },
+    { id: "section-12", title: "Final Thoughts", level: 0 }
   ];
   
   return tableOfContents;
