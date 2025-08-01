@@ -44,26 +44,38 @@ export default function NavigationSidebar() {
     if (element) {
       console.log(`Scrolling to element: ${element.tagName}#${element.id}`);
       
-      // Find the ScrollArea container and scroll within it
+      // Find the ScrollArea container
       const scrollContainer = document.querySelector('[data-radix-scroll-area-viewport]');
       
       if (scrollContainer) {
-        // Calculate the element's position relative to the scroll container
-        const containerRect = scrollContainer.getBoundingClientRect();
-        const elementRect = element.getBoundingClientRect();
-        
-        // Scroll to the element position within the container
-        const scrollTop = scrollContainer.scrollTop + (elementRect.top - containerRect.top) - 100; // 100px offset from top
-        
-        scrollContainer.scrollTo({
-          top: scrollTop,
-          behavior: 'smooth'
-        });
-        
-        console.log(`Scrolled to position: ${scrollTop}`);
+        // Get the element's position relative to the scroll container's content
+        const scrollContent = scrollContainer.querySelector('[data-document-content]');
+        if (scrollContent) {
+          const contentRect = scrollContent.getBoundingClientRect();
+          const elementRect = element.getBoundingClientRect();
+          
+          // Calculate offset from the top of the scrollable content
+          const offsetTop = elementRect.top - contentRect.top;
+          
+          scrollContainer.scrollTo({
+            top: offsetTop + scrollContainer.scrollTop - 100, // 100px offset from top
+            behavior: 'smooth'
+          });
+          
+          console.log(`Scrolled to calculated position: ${offsetTop + scrollContainer.scrollTop - 100}`);
+        } else {
+          // Simple approach - scroll to element offset
+          const elementTop = element.offsetTop;
+          scrollContainer.scrollTo({
+            top: elementTop - 100,
+            behavior: 'smooth'
+          });
+          console.log(`Scrolled using offsetTop: ${elementTop - 100}`);
+        }
       } else {
         // Fallback to regular scrollIntoView
         element.scrollIntoView({ behavior: "smooth", block: "start" });
+        console.log('Used fallback scrollIntoView');
       }
       
       // Add a temporary highlight to show the user where they landed
