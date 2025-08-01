@@ -1,654 +1,862 @@
-import { BookContent } from "./schema";
+import type { BookContent } from './schema';
 
 export const bookContent: BookContent = {
-  title: "Empiricism and Its Limits",
-  author: "John-Michael Kuczynski",
+  title: "SEVEN SECRETS OF A STRESS FREE LIFE",
+  author: "Randal Johnson",
   sections: [
     {
       id: "section-1",
-      title: "1.0 Empiricism vs. Rationalism",
-      content: `1.0 Empiricism vs. rationalism
+      title: "Section 1",
+      content: `- Eckhart Tolle
 
-We obviously acquire a great deal of knowledge through "sense-perception" (i.e., through sight, hearing, touch, and so forth). According to a doctrine known as "empiricism," all knowledge is derived from sense-perception.
+Before you begin the journey of effortless stress elimination, let's talk about what I mean by "effortless." I've already indicated you don't have to take any specific action. The process will happen naturally as you raise your conscious awareness. As you're about to discover, you just do some thought experiments to change the way you think about life.
 
-According to a view known as "rationalism," some knowledge is acquired entirely through the use of one's ability to reason.
+The key is to enjoy the process, not to be perfect right away. When I was going through this myself, I felt like a kid building a Lego set. I turned it into a game where I celebrated each step of success, like completing the next part of the set. So keep in mind: If you aren't having fun, you're trying too hard!
 
-Rationalists almost never hold that no knowledge is acquired through sense-perception. They hold only that reason, as opposed to sense-perception, is the vehicle through which some knowledge is acquired.
+Now, let's talk about what's really causing your stress. When you face a stressful moment, you might mistakenly blame your stress on something like financial pressures, an unreasonable boss, or an argument with your partner. You may feel like you have no control over your stress and someone or something is "doing it to you."
 
-Rationalists typically hold that knowledge acquired in this way is very important-it isn't trivial.
+However, this circumstance is just the trigger of your stress. When you acknowledge this, it becomes clear that the ability to eliminate stress lies within your own mind. Once you can see it's not someone else, but you who is "doing it to you," the desire to change will organically emerge.
 
-Some hold the view that there is knowledge that is acquired neither through the senses nor through reason. I don't wish to dismiss this view. Maybe it's correct. But there is an apparent problem with it. Any case of knowledge is a case of justified true belief. Given a belief that isn't acquired through the senses or through reasoning, the question arises: what could possibly justify it? And there's no obvious answer.
+Now that you know what I mean by "Effortless" and what is the true source of your "Stress," we're on to the best part: Elimination! Here's how this works.
 
-In any case, in this chapter, it will be assumed, if only to simplify exposition, that the only viable sources of knowledge are reason and the senses and, therefore, that the only viable options for epistemologists are rationalism and empiricism. But I wish to stress that I am genuinely open on the question of whether there is non-perceptual, non-rational knowledge. (I'm inclined to think that there is.)
+The foundation of the Effortless Stress Elimination Formula rests on raising your self-awareness; what psychologists call your "observer function." Imagine a little version of yourself sitting in the back of your mind, watching everything you're doing. As your observer grows and develops, it has more and more influence over the decisions you make. Experiencing a higher level of awareness through your observer will allow you to incorporate the seven principles into your way of thinking and thus eliminate your stress. Teaming up with your observer, the two of you can win the "stress elimination" game!
 
-Those who believe that there exist non-spatiotemporal entities are necessarily rationalists. Give or take a few nuances, empiricism is the view that you don't know it if you don't see it. We see property-instances, but not properties themselves. Therefore, empiricists either deny the existence of properties themselves or they hold that properties are identical spatiotemporal entities. Those who take the latter view are forced to view properties as being composed of their own instances; so the property of being wet is identical with some object composed of all wet things, or some such. Therefore, empiricists don't believe in uninstantiated properties. Therefore, anyone who does believe in such properties, or who believes that properties are not spatiotemporal entities, is a rationalist.
+Awesome! You're now ready to embark on the journey to a stress free life. This involves three phases.
 
-Those who believe that properties are non-spatiotemporal are Platonists. Therefore Platonists are rationalists. A Platonic metaphysics requires a rationalist epistemology. Plato himself accepted a very extreme form of rationalism.
+Phase One: Notice After the Fact. In phase one, you start developing the habit of identifying stressful situations. In this phase you only become aware that you're stressed after the event has occurred. Your stress might be masked by anger or frustration, so be on the lookout for these emotions.
 
-Being one that has deep roots in common sense, empiricism is a very old doctrine. But empiricism was first rigorously developed by John Locke (1632-1704), George Berkeley (1685-1753), and David Hume (1711-1776). The doctrines put forth by these authors form the basis of modern philosophy. Hume's beliefs about causality and inductive inference are outgrowths of his empiricism. These views are thoroughly examined in Chapters 12 and 17.
+Once you identify a stressful event, you next discover which secret is associated with your stressful reaction. You do this by asking questions associated with each of the Seven Secrets in any order that feels right to you. If trying to figure out which secret to start with is creating stress, then just start with Secret One. I'm not here to stress you out, I'm here to help you get rid of stress!
 
-Berkeley's belief that objects are identical with our perceptions of them is an outgrowth of his empiricism. Berkeley's ingenious arguments for this outrageous doctrine are examined later in this chapter.
+Let's say you start with Secret One. Ask the associated question, which in this case is, "Am I avoiding, rationalizing, or blaming right now?" If the answer is yes, then start going through the Next Steps specific to that secret (the Questions and Next Steps appear in each chapter).
 
-John Locke's plausible position that universals are "the workmanship of the understanding"-that we create them, so as to make sense of the world-is a derivative of his empiricism. That doctrine is examined in the present chapter. (It is also examined in Chapter 2.)
+Don't expect to eliminate all your stress right away. The focus here is on noticing the true source of your stress and beginning to develop your observer function. As you do this, stressful reactions will occur less and less frequently. Ultimate stress elimination comes as you more fully expand your conscious awareness.
 
-The first great rationalist was Plato (428 B.C.-348 B.C.). (Plato's views are defended in Chapter 2.) Other rationalists are: Augustine (354-430), Descartes (1596-1650), Leibniz (1646-1716), and Gottlob Frege (1848-1925).
+During this period, it's especially important to notice these reactions in a non-judgmental way. Don't beat yourself up over not getting it faster. This will only make it harder to eliminate your stress. Instead, you can view these stressful reactions in a helpful way. Think of them as an indicator, a signal that tells you, "Hey, something is going on here!" As you embrace these
 
-The first great empiricist was Aristotle (384 B.C.-322 B.C.), whose views, along with Plato's, are also considered in Chapter 2. Other empiricists are J.S. Mill (1806-1873), Rudolph Carnap (1891-1970), and W.V.O. Quine (1908-2000).
+feelings as your friend, you will no longer feel afraid of them or put pressure on yourself to get rid of them. This is how the feelings begin to lose their power over you.
 
-In this chapter, we will find that empiricism is not in its strictest form a defensible doctrine and that, consequently, at least some knowledge has a non-perceptual basis.
+Phase Two: Notice While It's Happening. As you continue to practice identifying stressful situations, you will increase your self-awareness until you reach phase two. This is where you notice your stress as it's happening. Most people in the middle of a stressful reaction are not thinking about the fact that they're stressed or angry; they're too busy reacting. You, on the other hand, have your observer watching your back! In Phase Two, you're able to communicate with your observer in real time when you're having one of these stressful reactions. This is a breakthrough moment.
 
-There are, as we will see, two important corollaries. First, many commonsense-based views about the internal (psychological) and external (physical) worlds must be jettisoned. Second, sober scientific methodology actually demands an acceptance of principles that would strike common sense as decidedly unscientific. We will see that many concepts that cannot be adequately understood along strictly empiricist lines can nonetheless be correctly understood only interms of what empiricism has to say about them.
+At this point, you pause, ask the questions again and follow the next steps. This will raise your awareness even further. You will find more stress is eliminated each time you do this.
 
-2.0 The particularist nature of sense-perception and the need for universals
+Phase Three: Notice Before It Happens. As you continue this process, noticing your reactions will become second nature. In phase three, you sense you are about to react to a potentially stressful event. You see the negative reaction is not going to serve your best interest. At this point, there is no need to go through the questions, identify the relevant secret, and follow the next steps. Instead, you intuitively respond to the situation in a way that is consistent with the secrets.
 
-Sense-perception discloses only particulars to us-particular objects having particular property-instances. But we understand and describe the world in terms of categories or, as they are sometimes called, "universals." These can be thought of as natures, essences, or "ways of being," that, although exemplified by the particulars that we encounter in sense-perception, are not themselves to be sense-perceived, and, though they presumably exist, do not exist in space-time.
+As you continue in Phase Three, this process of noticing beforehand will happen more and more at a subconscious level. Eventually, you won't have to purposefully direct your thoughts and actions. You'll begin to feel that you and your observer are becoming one. At that point, you'll know you've internalized these secrets, and your stress free lifestyle will naturally flow within you. I call this "Phase Three Consciousness."
 
-Because they are non-spatiotemporal, those of an empiricist mindset regard universals with extreme suspicion. In fact, empiricism is, nearly enough, the denial that such things exist. Why? The empiricists say: what we can legitimately believe is what we can sense-perceive or know on the basis of extremely conservative inferences on the basis of what we can sense-perceive.
+It's important to note this process is not necessarily linear; you may be in different phases for different stressful triggers in your life. Your health and mood can also impact how you may react in any particular moment. So go easy on yourself.
 
-The problem is that there is no way to understand the world except in terms of universals. To understand things is to know how, in virtue of having such and such characteristics (i.e., in virtue of falling under such and such universals), they are subject to thus and such principles or laws. "Why did Max steal the money? Because Max is greedy and amoral and he believed it to be to his strategic advantage to steal the money." Max's behavior is explained by showing how, given the operative conditions, his having those characteristics makes it inevitable that he will act in that way. This explanation presupposes the existence of many different universals. (Among them are those denoted by the terms "greed," "amorality," "money," and "theft.") This explanation is not unique in this respect: all explanations presuppose the existence of universals. The very idea of an explanation that didn't do so is an incoherent one.
+Don't forget, this is supposed to be effortless! Savor each small victory. Involve others who support you. Get excited as you and your observer see your progress. When you take this approach, an abundance of energy will
 
-Universals are outside of space-time. For this reason, they cannot have effects on anything. (Causal relations hold only among spatiotemporal entities.) One cannot sense-perceive an object without being affected by it. (It is only because your ocular surfaces are disturbed by light-rays bouncing off of the page in front of you that you can see it.) It follows that universals cannot be sense-perceived. It also follows that no evidence of them can be sense-perceived. This is because x is evidence of y only if x and y are causally interconnected in such a way that, given x's existence, y's may reasonably be assumed. (Smoke is evidence of fire because smoke and fire are causally connected in such a way that, given the presence of smoke, the presence of fire may be inferred.) It is therefore impossible as a matter of logic to find any observational basis for the existence of universals. This means that, if empiricism is correct, we cannot possibly have any good reason to posit the existence of universals. Given how endemic universals are to thought, language, and explanation, the right move is to reject empiricism.
+emerge to see you through.
 
-2.1 The empiricist response to these problems
+SECRET 1
 
-Empiricists have responded by saying that, although instances of universals obviously exist, universals per se do not. (Remember that, in this context, "universal" is synonymous with "property.")
+TAKE TOTAL RESPONSIBILITY FOR EVERYTHING IN YOUR LIFE
 
-The problem with this view is that, as previously noted, every sentence and every thought demands the existence of at least one universal.`
+aking total responsibility is the first secret because it is the foundational principle for changing your life in a meaningful way. Without understanding this concept, none of the other secrets will be attainable because you'll continue believing other people are in control of how you experience life. The truth is, when you take responsibility for the results you experience in your life, you are empowered. You can make decisions to change the things that aren't working in your favor. With this new mindset, the other secrets will fall into place. You'll create the interesting,
+
+T
+
+appreciative, and fulfilling experience that comes with stress free living.
+
+The idea of taking total responsibility for your life may sound foreign to you. That's because you are constantly bombarded with stories and advertisements explaining why nothing is your fault. I know this title might be a bit off-putting. I'll explain now what I mean by taking total responsibility and show you how internalizing this principle can actually liberate you.
+
+Taking total responsibility begins when you recognize how you've gotten to where you are in your life right now. You are on some particular life path, and you have arrived on this path via a ripple effect from a series of decisions you started making a long time ago. You decided to go to a particular college or not to go to college, to study a certain major or to work at a certain job, to marry a particular person or not to get married at all, etc. The vast majority of decisions were either/or: it's not like one was really good and one was really bad. You just picked between reasonable options and continued going along`
     },
     {
       id: "section-2",
-      title: "2.0 The Need for Universals",
-      content: `Also, some basic logic shows that universals exist. Consider the following inference: "Bob and Ted are both human; therefore, there is some characteristic that they have in common." That is a valid inference; and the conclusion affirms the existence of a universal. ("Characteristic" is synonymous with "universal.")
+      title: "Section 2",
+      content: `in those directions instead of all the other possible ones.
 
-Finally, many statements straightforwardly presuppose or affirm the existence of universals; and were it not for statements of this kind, many obvious truths couldn't be expressed. Consider the following statements:
+Although many events in your life were beyond your control, you still decided how to interact with the situations and choices presented to you. For example, if your house was flooded by a hurricane, that actual event was clearly beyond your control. The way you responded to the event, however- whether you rebuilt your home or moved someplace else-was up to you. More importantly, how you reacted mentally and emotionally to that event was completely within your power.
 
-(i) Hitler and Stalin had a lot in common;
+The culmination of these decisions has created the life you're currently living. If you had made different decisions, then you would be in a different situation, one not necessarily better or worse, just different. By accepting this premise, you open the door to build the mindset that enables a stress free lifestyle.
 
-(ii) Smith has what it takes to be a great pianist, but he doesn't have what it takes to be a great composer;
+At this point, you may be regretting some past decisions and beating yourself up about the things in your life that aren't working. Don't buy into this. You've been doing the best you can and that's all any of us can hope for. Rather than criticizing your past decisions, focus instead on how you can respond to events in your life right now and going forward.
 
-(iii) Even though Smith is different from Jones, that has nothing to do with the fact that they don't like each other.
+As you start changing your responses to the events in your life, there are three emotional reactions that are so detrimental I call them "responsibility- killers." They are: Avoidance, Rationalization, and Blame. Let's discuss each of these in detail using a hypothetical situation and see why they lead us to being more stressed rather than less.
 
-The meanings of these sentences are, respectively:
+The Situation: You missed a meeting with an important client. The client was very upset, and your company lost the deal.
 
-(i) There are many properties such that, given any one of them, Hitler had it and so did Stalin;
+Avoidance. Rather than facing The Situation squarely, we often find a way to "change the subject," metaphorically speaking. We might go to any length to avoid acknowledging what happened. We might postpone contacting the client or hope our boss doesn't find out. We might find other things to think about and other tasks to work on. We use these tactics when we can't face thinking about how we missed the meeting and how to soften the resulting consequences. We decide, "I'll deal with it tomorrow."
 
-(ii) There are properties such that, if one has them, one is a great pianist and such that, moreover, Smith has them; and there are properties such that, if one lacks them, one isn't a great composer and such that, moreover, Smith lacks them;
+Avoidance is problematic because we haven't really escaped the situation
 
-(iii) There are properties such that Smith has them and Jones does not, but this fact isn't responsible for the fact that they don't like each other.
+at all. It's still there in the back of our mind, robbing us of our ability to think clearly and find creative solutions. Furthermore, when a situation is not dealt with, it just grows bigger. Eventually it will become unavoidable and have worse consequences that produce more stress.
 
-(i)-(iii) cannot be translated into statements that don't presuppose or affirm the existence of properties. So it isn't really an option to hold that properties don't exist.
+Rationalization. In this responsibility-killer, we make excuses for our part in The Situation and try to justify our behavior with logical explanations. We might look for reasons why it isn't our fault. We say something like, "I thought the meeting was at a different time." Or, "The client never responded to my confirmation email, so I thought the meeting was cancelled." Even worse, "This client isn't that important anyway. Our company will do fine without their business."
 
-As soon as one grants that anything resembles anything, one must grant that universals exist independently of thought. For two objects to be similar in some respect is for there to exist some property that they both have. For two objects to have the same shape is for there to exist some morphological property such that each object is an instance of that property. It's obviously possible for two objects to have the same shape in a world devoid of sentient beings. Therefore, there exist properties in worlds where there are no sentient beings. Therefore, properties aren't created by such beings and aren't otherwise dependent on them.
+Rationalization prevents us from addressing the situation with a solution- oriented focus. Instead, we waste energy justifying what happened. These mental gyrations put us into a negative state and use up our mental resources. We lose the emotional freedom that can help us solve the problem in a constructive and successful way. Doesn't this just feel more stressful?
 
-Properties are identical with categories. For x to fall into a given category is for x to have a given property. (For x to fall into the category of round things is for x to have the property of being round.) Given that properties exist independently of thought, the same is true of categories. Thus, contrary to what some empiricists (e.g., Locke) say, categories are not devices that human beings created in order to expedite thought.
+Blame. The third way we don't take responsibility for The Situation is choosing to believe the result is the fault of someone or something else. We remove ourselves from the equation entirely, explaining how another person, event, or situation caused whatever happened. We say something like, "The secretary never put the meeting on my calendar. It's her fault." Or, "There was a ten-car pile-up on the freeway, those irresponsible drivers made me miss the meeting." My personal favorite is, "My alarm clock didn't go off, so it's the clock's fault."
 
-It is easy to find independent corroboration for this view. Let each of x and y be a pint of pure, clean glacial water, and let z be a pint of gasoline. The chef or chemist or auto mechanic who chooses to co-categorize x and z, as opposed to x and y, is in for some very unpleasant surprises. Why? Because his categories don't cut "nature at the joints," to use Francis Bacon's expression. In other words, there is some relevant property that x and y have in common that x and z don't have in common, and this person's system of categories embodies an ignorance of that fact.
+Like its fellow responsibility-killers, blame drains a great amount of mental resources and energy. It keeps us stuck in a negative frame of mind and traps us into thinking we're not responsible for these results. When this happens, we are powerless to do anything about it. We give up our freedom unnecessarily, allowing something outside ourselves to control our emotions and mental state.
 
-3.0 Non-perceptual knowledge a prerequisite for perceptual knowledge
+In summary, the harmful consequences of avoidance, rationalization, and blame keep us stuck in a victim mentality filled with negativity. If you rely on these responsibility-killers when faced with stress, you will continue to be overwhelmed by stress. There will be no possibility for change.
 
-It's not as though tables, rocks, trees, etc., create little images of themselves that they deposit in our hitherto empty crania. Our minds have to supply the "paint," so to speak, with which our mental representations of those objects are painted.
+On the other hand, when you take total responsibility for everything in your life, you liberate yourself from the belief that other people are responsible for how your life is going. This creates greater emotional and mental freedom. As you observe your situation from a new perspective, you can ask what good has come out of it. Doing so unlocks your creative potential to take actions that will improve your life. Perhaps you missed the meeting with the client, but now, because you are able to think clearly, you can brainstorm the next steps to resolve the situation in the best possible way. This wouldn't be possible if you were paralyzed by stress.
 
-In fact, our minds must supply everything. External objects don't supply our minds with anything. All they do is tell our minds when to deploy what is already in them. External objects don't stock our minds; they activate what's already in them. A rock will never experience an image. It doesn't matter how many light beams you fire at it. There's nothing in it to be brought forth; there are, so to speak, no images in there to begin with. For similar reasons, the acoustical disturbances that, in a human, would lead to knowledge of English or of
+You may be concerned about other aspects of the situation, such as your boss being upset with you, your coworkers thinking negatively about you, or potentially losing your job. These are valid concerns, and I will address them in the next chapter. Stay with me for now as we look at two examples of how to (and how not to) take total responsibility for everything in your life.
 
-philosophical principles will have no comparable effect on a rock. Thoughts are taught by being elicited, not by being deposited. This is the most fundamental problem with empiricism.
+Taking Total Responsibility: Two Examples
 
-A precondition for sense-perceiving anything is that we be able to represent it as having a location (relative to us) in space and time, that we be able to represent it as having a certain shape, state of motion, color, etc. Although we learn a great deal through perception, what we don't learn through it are the concepts-space, time, motion, shape, color, etc.-out of which sense-perceptions are constructed. So those things, and all that having them involves, must be in the mind prior to sense-perception, as a necessary precondition for it.
+I was living in Los Angeles during the massive Northridge Earthquake of 1994. Many people whose houses were destroyed blamed the builder, the engineer, or anyone else they could think of, and expected the government to bail them out. I didn't hear a single person say, "I chose to buy a house in California. I knew it had a history of earthquakes. Now it's happened, I'm going to move on." Instead, they held onto a false belief that they were victims of both the earthquake and other people's mistakes. This attitude kept them trapped by resentment, anger and frustration, all of which created serious stress.
 
-These considerations expose what I believe to be the deepest confusion of which empiricism is guilty. Empiricists fail to distinguish between two very different roles that sense-perceptions can have: they can have a triggering role and they can also have an information-transmitting role.
+In contrast, I talked to someone whose house burned down in the La Tuna Fire in September of 2017. He said firefighters knocked on his door, telling him he had to get out immediately. Within half an hour his house burned down and he lost everything. After telling his story, the man said to me, "You know, we lived in La Tuna Canyon. Those things can happen there. Even though there was some memorabilia I can't replace, the fact is, I never looked at it. Now I am totally free to start all over and create a new life."
 
-3.1 Sense-perception as transmitter of information about the external world
+Unlike the Northridge example, he didn't blame the firemen for failing to save his house. This set his mind free to consider all the positive aspects of the situation. His feelings were not dictated by a seemingly terrible situation
 
-You see a dog. On that basis you have the belief that there is a nearby dog. Here your eyes transmitted information to you about the external world. They "told" you, so to speak, that there was a dog in a certain place. Your could not possibly have learned this fact through pure logic-chopping or conceptual analysis. You could learn it only through the senses (either by seeing the dog or by sense-perceiving some other sort of evidence of the dog). In this context, then, information about the external world is being transmitted to you through your senses. Your senses (specifically, your sense of sight) is thus functioning in what we might call an "information transmitting" capacity.
+because he took responsibility for his part in what happened to him.
 
-3.2 Sense-perception as trigger
+The Question
 
-Sense-perceptions have a triggering role when they provide the recepient with new information not by telling him something about the external world, but by activating or "triggering" some already existing cognitive faculty.
+Recalling the Effortless Stress Elimination Formula, when you feel stressed, ask yourself the following question to see if your stress was triggered by not taking total responsibility:
 
-You are in a geometry class. The teacher draws something that is supposed to represent a triangle but only vaguely looks like one. He draws various lines through it, around it, etc. And from these diagrams you learn various facts about triangles.
+"Am I avoiding, rationalizing, or blaming someone for this situation?"
 
-What did you actually see? What did your eyes show you? A triangle? No-only a few uneven lines that formed something that vaguely looked like a triangle. How did your seeing this non-triangle get you to know that, for example, the area of a triangle is 1/2 base times height? Since you didn't see any triangles, you didn't see any triangles' height, base, or area. The things you saw were symbols for things that had to be supplied to you by something other than your senses-that had to be supplied to you by your intellect.
+Next Steps
 
-This is not to say that the diagram was useless. Plainly it was not. It may be that, but for seeing it, you wouldn't have learned anything about triangles. But your seeing the diagram led to your knowing those truths about triangles not because any triangle, or any fact about triangles, was any part of the information imparted to you by your perception, but rather by triggering or activating certain conceptual faculties of yours. In this context, your senses are (to the extent that you are learning actual geometrical truths as opposed to mathematically irrelevant facts about the blackboard, chalk-marks, etc.) providing you with knowledge by getting you to acquire knowledge in some non-sensory way, viz. by getting you to grasp, and analyze relations among, concepts.
+If you answered yes to this question, ask yourself: "How did I contribute to the situation?"
 
-The proof that your visual perception of the diagram had only a triggering role, and that it did not itself contain any information relating to what you learned, is that, if you were to forget ever having seen that diagram-were to forget what it looked like, who drew it, where you saw, or even that you saw it-it would`
+"Which aspect of what's happening is within my control?" "How did my past decisions lead to this situation?"
+
+"Why am I avoiding/rationalizing/blaming? What's really going on?"
+
+Ideas will come to you. Embrace them. With these insights in mind, you can say, "Though I am in this situation right now, I have the ability to make new decisions and do something about it."`
     },
     {
       id: "section-3",
-      title: "3.0 Non-Perceptual Knowledge Prerequisites",
-      content: `have no effect on the geometrical truths that you learned that day. The reason is that those geometrical truths (e.g., area of a triangles = bh/2) were simply not part of the content of what your senses were telling you.
+      title: "Section 3",
+      content: `By taking this approach you empower yourself to make the choices that will move you forward in a stress free way. You are now entering the world of stress free living, with infinite opportunities to create a vibrant, healthy, and fun experience.
 
-By contrast, if you forget ever seeing the dog (described in the last section), you will forget the information that, on that occasion, your senses led you to have. The reason is that, in that context, your senses weren't serving the purpose of jogging your ability to acquire knowledge in some non-sensory way (viz. through rational insight) but were themselves the bearers of the information learned.
+It's also true that you don't create every circumstance in your life. You may have encountered some horrible circumstances that were fully beyond your control. However, no matter how little control you have in a situation, you can always take responsibility for your reaction to those events.
 
-3.3 An anti-empiricist consequence of the distinction between triggering and information transmitting
+Also, I want to reiterate that eliminating blame works in two directions. I've already shown why it's important not to blame others. It's equally important not to blame yourself. Don't feel guilty or beat yourself up for things in your life that have gone "wrong." Engaging in negativity and harsh self-criticism doesn't help anything. Just acknowledge those events and know you are empowered to make new choices that will create your stress free life. This is especially important when going through the "Next Steps" above.
 
-According to strict empiricists, everything that is learned, including purely logical principles, is learned through sense-perception. When this appears to happen, it's because sense-perception is simply "turning on" some non-sensory mode of knowledge acquisition. "Truths of reason," as Hume called them, aren't learned through sense-perception, even though sense-perception may awaken the non-sensory faculty through which we do become aware of them.
+Lastly, you might be thinking this secret creates more stress because of the added responsibility to be in charge of your decisions. It can seem overwhelming at first, but the overall positive feelings you will experience vastly outweigh the initial discomfort of taking total responsibility for your life. When you take total responsibility, you have a greater sense of control over your life, which relieves stress and allows you to make better decisions. It may seem counterintuitive, but once you try it, you'll be surprised to see it actually does work this way.
 
-Some empiricists are aware of this objection, and they generally deal with it by saying one of two things:
+Key Takeaways
 
-(1) Truths of reason really are truths about the irregular figures on blackboards, that truths of arithmetic realyl are truths about what happens when apples are put on top of other apples, etc.
+Taking total responsibility for everything in your life is the foundational principle for stress free living.
 
-(2) The so-called "truths of reason" are just linguistic or typographical conventions. "1+1=2" is an empty, purely definitional truth. "2" is defined as "1 + 1," and "3" is defined as "1 + 2." Every other fact about mathematics can be reduced to definitions, linguistic conventions; and all of mathematics turns out to be typographical. (As a matter of typography, you can replace "1 + 1" with "2," just as you can replace "five" with "5.") And all the so-called "truths of reason" that lie outside of mathematics are thought to be explained in the same way.
+Your own decisions led to where you are today; although some events are beyond your control, you can decide how to respond to them.
 
-3.3.1 Why (1) is wrong
+The three "responsibility-killers" are avoidance, rationalization, and blame. These habits keep you stuck in a victim mentality and allow others to control your emotions and mental state.
 
-Your knowledge that 113 + 876 = 989 isn't empirical; you didn't see 113 pears being counted, then see 876 pineapples being counted, and then see the whole lot be counted. (And even if you did have such an experience in connection with those particular numbers, there are many other pairs of numbers whose sums-not to mention quotients, products, differences, etc.-you know, or could readily figure out, but in connection with which you've never seen anything like the situation just described.) Your knowledge of arithmetical truths is based on a grasp of non-empirical principles. Even if (what I think is necessarily false) you learned that 1 + 1 = 2 from watching one thing be put on top of another, you still would not, on that basis alone, have any way of generalizing that knowledge-of inferring the other mathematical truths you know. To make the needed inferences, you'd need access to rules of inference that you couldn't possibly know about if your knowledge were strictly sense-based.
+Taking total responsibility liberates you, creating greater emotional and mental freedom.
 
-Another reason why (1) is wrong: Even one's knowledge that 1 + 1 = 2 isn't known empirically. As David Hume made clear, observation tells you how things are, not how they should be. It reveals facts, not norms. But one's knowledge that 1 + 1 = 2 has normative force. If two people enter what you thought was an empty house, and three people leave, you don't reconsider your belief that 1 + 1 = 2. You take that belief as fixed and, in light of it, reconsider your belief that the house was in fact empty. If it turned out that, according to a certain scale, rocks R and R had a collective weight of more than 2 pounds, even though you previously thought that each weight no more than 1 pound, you'd take your belief that 1 + 1 = 2 as fixed, and would revise some other belief of yours (e.g., your views concerning the rocks' individual weights or the accuracy of the scale or possibly even the laws of physics). We interpret observations in light of the principle that 1 + 1 = 2, not vice versa.
+SECRET 2
 
-3.3.2 Why (2) is wrong
+DISCONNECT EXTERNAL CIRCUMSTANCES FROM INTERNAL FEELINGS
 
-Conventions are indeed arbitrary. But whether the conventions one adopts are consistent with one another is not itself a matter of convention. It's a matter of convention that "1" denotes 1, that "+" denotes addition, and it may even be strictly a matter of convention (though I think not: see below) that "2" refers to the same number as "1 + 1." But once these conventions have been laid down-once convention has fixed what "1," "+," "=," "3," etc. mean-various facts that are not among those conventions follow. For example, given our convention of referring to "1" as 1, to "+," as plus, etc. it follows that there is no pair of whole numbers p and q such that (p/q) = 2 (in other words, 2 has no rational square root). But it's not a matter of convention that "2 has no rational square root" is true. It is a non-conventional consequence of our conventions. (Nor-to make a different point-is it a matter of convention that what is meant by that sentence is true. The fact that 2 has no rational square root isn't a consequence of our conventions; it has nothing to do with conventions, as we'll discuss in a moment.) So even though our conventions don't directly say anything about the permissibility of the following sentence-"there is a pair of whole numbers p/q such that (p/q)2"-those conventions prohibit us from adding that sentence to those same conventions. Were we to do so, our conventions would be inconsistent. In general, not all truths of reason (or any, actually, as well now see) can be conventionalized, since consistency among conventions is not itself a matter of convention.
+n the last chapter, I talked about the principle of taking total responsibility for everything in your life. A critical component of this is recognizing you are responsible for your feelings. This is essential for understanding Secret Two. As long as you blame your external circumstances for your stress, you
 
-3.3.3 Another reason why (2) is wrong
+I
 
-Also, we have to distinguish sentences from the things they express. For argument's sake, suppose that "2" is defined as "1 + 1," and suppose that "=" is defined in the normal way. In that case, the sentence "1 + 1 = 2" will indeed be a matter of definition. But that leaves it completely open which truth that sentence expresses. For suppose that, as a matter of convention, "1" referred to 8, and "1 + 1" referred to "7 + 1." Or suppose that as a matter of convention, "1 + 1" referred to Superman and "2" also referred to Superman. In each of those cases, the sentence "1 + 1 = 2" would be true by convention, but each would express a truth very different from the one actually expressed by "1 + 1 = 2." The truth actually expressed by that sentence concerns the number one-not Superman, not the number eight-and it says of it that, when added to itself, the result is two-not Superman, not eight.
+let your feelings be controlled by those circumstances.
 
-Could "1 + 1 = 2" express that very truth-the one just described-and be false? No. If a sentence affirms that one and one make two, then-because of facts about one and two and addition and equality-it's going to be true. So what makes "1 + 1 = 2" true isn't convention, and is instead non-conventional facts about numbers. To be sure, conventions are involved: it is a matter of convention that "1" refers to one, "+" refers to addition, etc. And it follows from those conventions that "1 + 1 = 2" says that one, added to itself, yields two. But it's a matter of mathematical, non-conventional fact that one plus one equals two.
+Once you take responsibility for how you feel, you're liberated from the belief that you have no control over how you respond to uncontrollable events in your life. You can't control many events, some of which may generate powerful negative emotions. What you are capable of is deciding how you respond to those events. Sometimes, professional help may be required to get to this point. My hope is that you become ready to respond from within yourself. You are then capable of having the feelings you desire. As you continue practicing this secret, it will become easier and easier.
 
-4.0 Why pre-perceptual and, therefore, non-empirical knowledge is a prerequisite for empirical knowledge`
+This secret may seem counterintuitive at first, because when something in your life is stressing you out, you automatically desire to change it. It's normal to think, "If my boss wasn't so demanding, I wouldn't be so stressed out." "If my kids didn't complain so much, I wouldn't be so stressed out." "If I had more money, I wouldn't be so stressed out." You believe your stress is caused by some other person or situation. It seems if only that thing were how you wanted it to be, your stress would go away.
+
+The fact is, this way of thinking brings you more stress because you can't
+
+control external people, places, and situations.1 You can attempt to influence them to be the way you want, but that usually doesn't work. When it fails, instead of just being stressed out by what's going on, you're now even more stressed out because you failed to control the uncontrollable.
+
+There is a better approach. You don't need to change anything about your circumstances. The secret of this chapter is that your feelings aren't caused by the circumstances themselves but by the meanings you give them. Instead of trying to change the stressful event, just change the way you think about it.
+
+To illustrate the point, consider the following thought experiment. Imagine a stranger on the street hands someone a bouquet of flowers saying, "Have a wonderful day!" Now imagine these three reactions:
+
+"What a nice person!"
+
+"He thought I needed cheering up-I must look like a disaster."
+
+"I bet this guy is going to ask me for something now-nobody does anything for free."
+
+As you can see, the same event can have many different interpretations. Each interpretation created a different emotion: appreciation, low self-esteem, or cynicism. Notice how the interpretation created the feeling, not the actual event of being given flowers.
+
+Although creating new interpretations of external events may sound "simple" in theory, in practice it's not so easy. Changing your interpretations involves re-routing some deeply ingrained mental patterns. Before diving into how you can go about this, let's look at why these changes are possible. The key is understanding what's going on inside your brain.
+
+According to modern neuroscience, you are constantly bombarded with sensory input from your external environment. Before the external information enters your mind, it is just data. Everything you see, hear, taste, touch, and smell is neutral, undefined information until your brain figures out what to make of it.
+
+The amount of information coming through your senses is far too much to process. So, a gatekeeper in your brain (the thalamus) acts like a filter, only
+
+passing along information it thinks is important. Since the brain is programmed to prioritize your survival above anything else, "important" information means anything relevant to survival.
+
+When the information gets past the gatekeeper, certain neural systems are activated. These systems launch physical changes, from something as small as a minute facial expression, to more significant responses like your heart pounding. Certain neurochemicals are also released. At the same time, a process called associative activation takes place. Thoughts, memories, and ideas are recalled in a spreading cascade of mental activity. The information is now no longer neutral; your mind has given it meaning based on both your physical and mental reactions. These reactions together make up the subjective experience called a "feeling."
+
+If these physical and mental reactions signal safety or something that promotes your survival, you experience a positive feeling, like excitement, trust, or pride. If the reactions signal a threat, you experience "negative" feelings, like stress! In either case, there is a common pattern:
+
+Event
+
+↓
+
+Mental & Physical Reactions
+
+↓
+
+A Feeling
+
+This pattern is stored in a neural pathway and reinforced the next time you encounter the same event. So, if you have previously reacted to a particular circumstance by getting stressed, you will unconsciously do so over and over again, cementing that stress reaction deeper and deeper.
+
+The good news is, contrary to long held beliefs, you can rewire your brain! By attaching new, constructive meanings to the circumstances in your life, you break the connection between the event and the mental reaction that caused stress. The new neural pathways will get stronger and stronger, and the old ones will grow weaker and weaker, until they eventually disappear. This insight confirms that you can, in fact, change your automatic stressful reactions without needing to change circumstances outside your control.`
     },
     {
       id: "section-4",
-      title: "4.0 Pre-Perceptual Knowledge Requirements",
-      content: `Innate cognitive structures are needed to have sense-perceptions and also to learn from them. Having a sense-perception means having a certain kind of mental representation of an object. Not all mental representations of objects are sense-perceptions. Mental images aren't, even though they resemble them. Concepts aren't, and they don't resemble them. It's a delicate matter exactly what kinds of representations are perceptual: a necessary condition, certainly, is that they be caused by their objects-your perception of Smith must be caused by Smith (by light bouncing off of him). It also seems necessary that (with certain qualifications) your perception "co-vary," or be capable of co-varying, in real time with the thing perceived. If you're looking at Smith, and he moves, you see him move (provided certain conditions are met; e.g., the movement isn't infinitesimally small). It's unclear whether there are other conditions that have to be met. (There probably are.)
+      title: "Section 4",
+      content: `Disconnecting external circumstances from internal feelings doesn't mean living like you've had a lobotomy. It simply means disassociating from the external event temporarily. You pause and allow yourself a space of time while you decide the most beneficial interpretation to give the situation. Once you have an idea in mind, it will automatically associate itself with the event, leaving you with a new, stress free feeling.
 
-In any case, perceptions are mental representations. And they represent their objects in four dimensions, and as having various chromatic (color-related), kinematic (movement-related), dynamic (force-related, causal) properties. Unless we take the implausible view that no intelligence is involved in the processes mediating between the somatic disturbances that lead to sense-perceptions, on the one hand, and those sense-perceptions themselves, on the other, none of this would be possible unless your mind, at some level, had some kind of pre-perceptual understanding of what it is for two things to be spatially, dynamically, etc., interrelated. So, in all likelihood, sense-perception presupposes knowledge.
+Over time, your ability to pause will improve, and your awareness of the circumstances, meanings, and feelings in your life will expand. You will soon find yourself naturally rejecting unproductive interpretations before they have a chance to stress you out. This is the magic moment when stress no longer occurs.
 
-4.1 Why non-empirical knowledge is a prerequisite for post-perceptual, inferential knowledge
+Disconnecting External Circumstances: Two Examples
 
-We couldn't do very much with the information that sense-perception gave us unless we had non-empirical knowledge. First of all, your senses operate in the present. You are not seeing, touching, etc., whatever you're not now seeing, touching, etc. At most, you are remembering it. In order to apply what you remember to a current situation, you must see how what you remember bears on your current situation. Let's take an example that, because it concerns such a pedestrian inference, shows how great the scope of this point is. You remember seeing somebody turn the key in their car and then driving away. You are now in front of a car with a key in it, and you want to drive it. Obviously you can apply what you remember to this situation. Let us suppose that you do so. So you think: "on that occasion, turning the key started the car; so the same thing will happen on this occasion. So, given that I want to start the car, I'll turn the key." Sense-perception (plus memory) has shown you that on the first occasion a certain car started after the key in it was turned. And, supposing that you turn the key in this car (the one in front of you), sense-perception will show you that another car started after the key in it was turned. But sense-perception did not show you, and could not possibly have shown you, that there was a relationship between these two situations; it could not show you that, because the car in the first situation started after the key was turned, the same would be true of the car in the second. Your senses apprise you of situations; they thus give you intra situational information. They don't give you inter situational information. You can't see or otherwise sense-perceive relations between situations-between an event you saw a week ago and one you're seeing right now. Thus, any knowledge that you have intersituational relations is partly (though obviously not entirely) non-empirical. Therefore any knowledge of dependence-relations holding between distinct situations is, at least in part, not strictly sense-based. Since it is only by virtue of knowing of such relations that one can know anything other than what one's senses are currently telling one, one can know extremely little if all knowledge is sense-based, and what one can know, one can know only for a fleeting instant.
+My friend Greg and I were going to the movies one night, and Greg was driving. As we were about to exit the freeway, another driver zoomed past him, cutting him off to get ahead of us on the off-ramp. Greg was enraged. Eventually he pulled up next to the driver and they started screaming at each other. This went on until the light turned green and the offender finally sped away. After the ordeal was over, Greg couldn't let it go. He let the road-rage driver get into his head and completely control him.
 
-4.1.2 Why non-empirical knowledge is a prerequisite for post-perceptual, inferential knowledge (continued)
+If my friend had been living Secret Two, he could have assumed the other driver was late to an important meeting or was driving poorly because he just got some bad news. These interpretations would have left him feeling calm and even compassionate, rather than being consumed with rage.
 
-Hume said that there is no legitimate inference from "that car (the one I saw two days ago) started when the key was turned" to "this car (the one I'm looking at now) will start if the key is turned" and, in general, that there is no legitimate inference from any proposition concerning the past to any proposition concerning the present or future. Hume acknowledges, of course, that past experience makes people form certain beliefs.2 But his point is precisely that those beliefs, lacking as they do any legitimate basis, are not knowledge; they're just compulsions (albeit ones that, as he grants, have thus far served us well for the most part).
+In contrast, when one of my daughters was behind the wheel, we accidentally missed a freeway transition and ended up going in the opposite direction. Even worse, the next exit to turn around was more than 3 miles away, and the entire detour cost us 20 minutes. Most people in this situation would have been stressed and frustrated, but she just said, "Whatever!" We continued on our journey, enjoying our drive together and laughing about the ridiculousness of it all.
 
-Although I believe that knowledge of the past does warrant beliefs about the present and future, there is an important truth in what Hume is saying. Hume has made it clear that f i one permits oneself to use only such knowledge as one has acquired through the use of one's senses, then one can't infer anything about anything from anything. Inferences are about bearing relations. (More precisely, if one legitimately infers Q from P, then (i) P supports Q, (ii) one knows that P supports Q, and (iii) one's acceptance of Q, given P, is driven by one's knowledge that P supports Q.) If something about situation X is inferred from something about situation
+The Question
 
-Y, that inference, if legitimate, must accord with some principle that is concerned with relations holding between distinct situations. And such relations, obviously, cannot, at least not as a rule, be sense-perceived. To sum up, all knowledge that isn't strictly sense-based-and this means all knowledge that involves any element of inference and, therefore, all theoretical knowledge (all theoretical knowledge is inferential, but not vice versa)-one must have knowledge of intersituational dependencies; and, since they can't be sense-perceived, one's knowledge of these dependences cannot be strictly sense-based.
+Continuing with the questions portion of the Effortless Stress Elimination Formula, when you feel stressed, ask yourself the following question to see if
 
-5.0 The biggest problem with empiricism: not all thoughts are pictorial
+the stress was triggered by the meanings you are giving to your circumstances:
 
-What does perception give you? Images. (Not just visual images, of course, but also acoustical images, tactile images, etc.) If empiricism is right, this means that any thought that is not itself an image, or that contains information that cannot be encoded into an image, is unwarranted. But most thoughts, if not all of them, contain just such information. In other words, most thoughts, if not all of them, contain non-iconic information. For example, there is no image such that, in virtue of experiencing that image, one is thinking:
+"Is there some external situation or person that I'm wanting to change?"
 
-(S) if Smith had fallen off the fence, he would have broken his leg.
+Next Steps
 
-What sort of image would represent S? Obviously you could have an image of Smith falling from a fence, and you can have an image of Smith breaking his leg. But S is to the effect that Smith's falling would involve his breaking his leg; it affirms the existence of a certain dependence relationship. And nothing could be an image of such a relationship. There can be images of rocks, trees, explosions, fallings, and waterfalls-but not of dependence relationships.
+If you answered yes to this question, here are some next steps:
 
-5.1 No iconic representation of dependence relations`
+If you've been trying to change your external circumstances, accept that it isn't working.
+
+Acknowledge that the only thing completely in your power to change is yourself.
+
+Start thinking about any other ways to interpret the situation in a curious, inquisitive way. Anything that comes to mind is fine.
+
+Ask yourself: "Are any of these interpretations possible? Is there one which doesn't cause me stress?"
+
+Pick the interpretation you feel best about.
+
+Remember, interpreting your external environment in a new way may not happen all at once. As I've emphasized before, go easy on yourself. Feelings of stress are a valuable indicator, giving you a heads up that a new interpretation may be needed. Make practicing the Formula into a game, and your improvement over time will become a fun process.
+
+I want to add two caveats to prevent any misunderstandings.
+
+First, reinterpreting your external circumstances does not mean remaining in emotionally or physically unsafe situations. Rather, by replacing your instantaneous emotional reactions with a new life perspective free from stress, you give yourself space to react appropriately to whatever is going on. This includes keeping yourself safe from actual threats and dangers, and may include seeking professional help.
+
+Second, even though you don't need your circumstances to change to have a satisfying life, you'll likely want them to change as you progress to a higher level of conscious functioning. As you become more emotionally advanced, situations that aren't healthy for you will no longer be appealing.
+
+Key Takeaways
+
+Trying to change your circumstances is a natural reaction to stress.
+
+Unfortunately, that generally doesn't work out very well.
+
+It's not the external circumstance but the meaning you're attaching to it
+
+that's causing you stress.
+
+Separating external circumstances from internal feelings liberates you from being controlled by outside situations or people.
+
+Attaching constructive meanings to your circumstances breaks the connection between the event and the stressful thoughts.
+
+Disconnecting doesn't mean living without emotions. It means temporarily pausing so you can look at three things:
+
+How do you want to respond to the event that triggered the feelings?
+
+How do you feel about the feelings you're experiencing? What do you want to do with these feelings?
+
+SECRET 3
+
+IDENTIFY NEEDS THAT ARE REALLY JUST WANTS
+
+everal years ago, it suddenly dawned on me that my cat Princess did very few things during the day and seemed to lead a life entirely free from stress. Her daily routine consisted of sleeping, walking over to her tray to eat or drink something, playing with her cat toys, and going to the litter box. When I made this observation, I was suddenly electrified by the realization that people don't actually need all the things they think they need in their life. They exhaust themselves trying to get these things, and this creates a lot of stress. Then, when they do get them, they often don't produce the desired
+
+S
+
+result anyway.
+
+The "aha" moment with my cat opened up my mind to an entirely new framework of thinking. As you work through this secret, I believe your "aha" moment can come as well.
+
+The key to this secret lies in noticing the two approaches for dealing with unmet needs. One is finding a way to get the things you think you need. Many personal development books follow this method. They promise if you follow their formula (be it law of attraction, positive thinking, goal-setting, or something else), you can be super rich, have the most fantastic partner, or be famous, and then you won't be stressed anymore. Unfortunately, if you are not able to master the prescribed method, your stress will actually increase because in addition to your perceived needs not being met, you have also failed to accomplish the book's teachings.
+
+The alternative, which I like a lot more, is to realize many of the things you think you need are actually just things you want. And, if something is
+
+only a want, you can certainly live without it.
+
+This is not to say having wants and desires is bad. Many wants bring comfort and enjoyment to life. The focus here is on wants you don't currently have that are causing you stress.
+
+When you can clearly differentiate between wants and needs, the stress that comes from an unmet want naturally disappears. As you learn to let go of wants you don't have, amazingly, many of them will come to you without effort.
+
+So, what are your true needs? If you listed your core needs of life, it could easily be a dozen or more items. Instead, let me suggest you have only a small number of true needs-those things necessary for physical survival. If those core needs are met, you can be free of stress.
+
+Though there is some debate among experts about the exact list of basic needs, I'd like to focus on just a few. These are food, water, clothing, shelter, sleep, and sanitation.2 This is not a definitive list of everything necessary for survival; rather, it's meant to give you a general idea of a "true need."`
     },
     {
       id: "section-5",
-      title: "5.0 Thoughts Are Not Pictorial",
-      content: `Of course, you could create a system of symbolism involving images that represented that supposed truth (e.g., you could stipulate it would be representing by putting an image of Smith falling off the fence on top of an image of Smith with a broken leg). But that wouldn't be an image of its being the case that Smith would have broken his leg if he'd fallen off the fence. It would be an image of Smith falling off the fence on top of an image of Smith having a broken leg. Relative to some convention, the one image's being on top of the other would represent that dependence relation. But it wouldn't be an image of it. Relative to certain conventions, the expression "Socrates" represents Socrates, but it isn't an image of him. It's a non-iconic representation of him. And putting one image on top of another is no more a case of producing an image of a dependence relation than saying "Socrates" is producing an image of Socrates.
+      title: "Section 5",
+      content: `Food and Water. Everyone can agree you need food and water to survive for any prolonged period, but the important question here is what type of food is a need and what is a want. I have spent time in homeless shelters where the nutrition is basic yet sufficient. In many Sikh temples, simple meals consisting of bread, lentils, and rice are offered to anyone who wishes to eat, free of charge. The point is, all you really need is a basic meal and clean water. You don't need dinner at a 5-star restaurant to survive. That is a want and not a need.
 
-But even if there could be some image of this dependence relation, there would still be no image that had S for its content. There is a difference between believing S, on the one hand, and:
+Clothing and Shelter. Depending on where you live, you need some level of clothing and shelter to physically protect your body from the elements. However, very basic clothing and accommodations can be sufficient. Many people think they need designer jeans and a fancy house in order to survive, but this simply is not true.
 
-(S) Smith broke his leg because he fell.
+Sleep. Scientific studies show that the brain needs time to shut down and restore itself. Without a certain amount of sleep, your psychological functioning deteriorates. However, you don't need a $3,000 bed in order to fulfill this need for your physical survival. Where you sleep might be a bed or
 
-S presupposes that Smith fell off the fence and that he broke his leg. S presupposes neither. In fact, it presupposes that Smith did not fall off the fence. So an image of S wouldn't be an image of S, and an image of S would have to be an image to the effect that interalia Smith did not fall off the fence. But there can't be images of negative propositions. There is no image such that, by virtue of having it, you are thinking that Smith did not fall off the fence. You could produce an image with a big X on it of Smith falling off the fence. But that wouldn't be an image of Smith not falling off the fence. It would be an image with a big X on it of Smith falling off the fence; or maybe it would be an image of Smith falling off a fence in the vicinity of a big X.
+even just a pile of blankets (like some of my daughter's college friends). You don't have to get fancy to meet this basic need.
 
-Disjunctive propositions are really conditional ones. Either P or Q is interchangeable with if not P, then Q. It follows that no disjunction can be imaged.
+Sanitation. Human beings have a built-in waste management system. The only requirement is to dispose of the waste in a sanitary manner. Although I have a business associate who swears by his $6,000 Toto toilet, it's definitely a luxury and not a need.
 
-5.2 Iconic information too specific in some respects and also too unspecific in others
+Some may argue that certain things are not necessary for physical survival but are important for emotional or mental sanity. Human contact is a common example. While this is true, the point of listing some basic needs is to get you to ask yourself this important question: "Is the thing that is stressing me out really a need or just a want?" Most of the time, it will be a want you've been tricked into thinking is a need. When you learn to identify "needs" that are really just wants, you relieve the stress from not having them.
 
-First a terminological point: By a "general" thought, I mean one that concerns some unspecified thing (e.g., somebody or other cured cancer) or that concerns all things in a certain category without considering any one of them in particular (e.g., most people have at least some decency).
+At this point, you may be noticing that you have many things in your life beyond your basic survival needs. Is this a problem? Of course not! As long as you obtain your wants comfortably, without stress, you can enjoy a much higher standard of living beyond the bare minimum. Just don't buy into the lie that something you don't have is necessary for feeling good. If something is only a want, you can choose to stop pursuing it if it produces stress.
 
-Suppose you believe that the cat is on the mat. Any image of a cat on the mat will include information not included in that thought (e.g., it will include information concerning the cat's shape or color, or concerning the mat's shape or size).
+Identifying Needs vs. Wants: Two Examples
 
-By the same token, any thought will contain information not included in any image. An image of a cat on the mat is indistinguishable from an image of a perfect cat-impostor that is on a mat. So if the thought that the cat is on the mat were identical with an image, it would be identical with the thought that a perfect cat impostor is on the mat. But those propositions are distinct.
+My friend Bill lives in L.A. Like most of us, he told me he needs a car to get around. I told him my story of when I moved back to L.A. in 1990. I couldn't afford to buy a car, so I took a one-hour bus ride to work and back each day. Over the course of a year, I read over 20 books and did a lot of self- exploration. Life can definitely be less stressful in L.A. without a car.
 
-Also, general thoughts couldn't possibly be identical with images. Suppose you think that something or other is on the mat. An image can't just be an image of something or other on the mat; it must be an image of some particular thing on the mat. So if the thought that something were on the mat were identical with an image, it would be identical with the thought that (say) Snoopy was on the mat. But those thoughts aren't identical.
+Another friend was really stressed by his search for a higher paying job. Although he liked his current job, it didn't pay enough to cover his monthly expenses. I made him a simple form with spending categories, and we went down each one and estimated what he thought he spent per month. We next took his recent bank and credit card statements and put each expense in its category. After adding them up, we compared what he actually spent to his estimate. The difference was substantial. The problem was not a lack of earnings, it was not knowing where the money was going. He was spending
 
-Similar arguments show that other general thoughts can't be identical with images. Consider the thought that all birds have feathers. An image of all birds-an image that depicted every single bird in existence-would be indistinguishable from an image of (say) 84 billion birds. But the thought 84 billion birds have feathers is different from the thought that all birds have feathers. So neither thought is image. Obvious adaptations of this argument show that no image can be identical with the thought that most birds/many birds/all possible birds have feathers.
+money on wants because he thought they were needs. We were able to cut out expenses so he could stay within his budget and keep the job he liked. His stress was gone, and he had a lot more time to pursue some fun (and inexpensive) hobbies.
 
-So, really, no thought that can be expressed by a sentence is identical with an image. This shows that many thoughts aren't images and, since sense-perceptions are images, therefore have contents very different from those of any sense-perception.
+The Question
 
-5.2.1 Berkeley's unwitting anti-empiricism
+When you feel stressed, ask yourself the following question to see if the stress was triggered by mistaking a want for a need:
 
-Ironically, it was that greatest of empiricists, George Berkeley, who made it clear that no general thought cannot be identical with images, the reason being that any image is specific in ways that any one of those thoughts won't be. (Berkeley didn't make the correlative point that thoughts are specific in ways that images are not.) Berkeley saw that if all thoughts are images, then there are certain thoughts we can't have. Berkeley also saw that, if empiricism is correct, thoughts must be images. Finally, Berkeley saw that, given these two points, empiricism is inconsistent with the presumption that we can have general thoughts. But instead of rejecting empiricism because it has this absurd consequence, Berkeley held that, indeed, we can't have general thoughts. This position, in addition to being obviously wrong, is self-defeating, since the thought that there are no general thoughts is itself a general thought.
+"Is my stress caused by something I don't have and think I need?"
 
-Berkeley qualified his position by saying that, although we couldn't directly grasp general propositions, we could grasp non-general propositions that we took to stand for general ones. But one can't take x to mean y unless one grasps y. So one can't take a non-general proposition to stand for a general proposition unless one grasps the latter. (See Sections 8-21 of Berkeley's "Principles of Human Knowledge.")
+Next Steps
 
-5.3 Knowledge never wholly identical with mental imagery
+If you answer yes, here are some next steps that you can take to start eliminating your stress:
 
-As we observed, if all knowledge is strictly sense-based, then any case of knowledge is a case of some sequence of images running through one's mind. But no sequence of mental images is knowledge. Such a sequence may serve as a partial basis for knowledge (e.g., if the image-sequence is a series of visual perceptions of a dog, then, partly on the basis of that sequence, you may know that there is a dog near you); and one can have knowl
+Ask yourself, "Do I really need this?"
 
--edge about that sequence (e.g., you can know that ony a visually gifted person could experience such high-resolution mental images). Nevertheless, knowing something always involves grasping at least one thing in some way other than through an image and, therefore, in some way that, because sense-perception gives one nothing but images, empiricism cannot account for.
+If the answer is yes, then ask, "Am I sure I really need this? Is it similar to one of the true needs listed above?"
 
-There's a difference between an image, on the one hand, and that image's being represented as true, on the other. (Philosophers use the word "veridical" to describe accurate perceptions, and they sometimes use the word "falsidical" to describe inaccurate ones. But I'll stick with "true" and "false.") Consider some painting (e.g., a painting of a woman picking flowers). There is nothing in the image itself that says: this woman really exists, and she realy is picking flowers. Images are not self-referential; so they don't say "I am true" or "I am false." Thus, the image itself leaves it open to how it is to be taken. It could be taken as something true, something false, or something that is not meant to be taken as true or as false.`
+If the answer is no, see if you can come up with other alternatives to satisfy your concern without causing stress. Take the budgeting example as a guide.
+
+Create in your mind a positive image of life without the thing you thought you needed. Think of it as anti-visualization. Doesn't that seem less stressful?
+
+Identifying needs that are really just wants may sound scary at first, but this process is actually very liberating. Adopting this secret frees you from the trap of chasing after things you don't need and getting stressed out when you don't get them. This is one of the secrets of a stress free life because there will always be something you want and don't have.
+
+As you internalize this secret, you will begin to experience a whole new perspective about what is really necessary and important in your life. You will start to appreciate the things that really matter. Watch how incredible your life will become!
+
+Key Takeaways
+
+Noticing something simple (like the life of a cat) can awaken you to the
+
+concept of stress free living.
+
+There are two approaches to getting your wants fulfilled. One is to work harder to get them, but this can compound your stress. The other is to see that they are not needed to lead a fulfilling life.
+
+Wanting more than your core needs is natural. The key is to pursue wants only if you can do so without stress.
+
+Some examples of core needs are food, clothing, shelter and sleep. Use these examples to help determine, by comparison, whether something is actually a true need.
+
+Once you realize you can live without a lot of your wants, surprisingly, you'll be able to obtain many of them.
+
+SECRET 4
+
+GIVE UP BEING RIGHT
+
+ou've now reached the fourth secret of this book: Give Up Being Right. Violating this secret, perhaps more than any other, blocks you from raising your level of conscious awareness. Clinging to your "rightness" limits your access to greater wisdom, acceptance, and that elusive sense of fulfillment. When you give up being right, you open up mental space for these gifts to effortlessly grow and develop. That's why giving up being right is one of the cornerstones of stress free living and is the central chapter of this
+
+Y
+
+book.
+
+You may be thinking that giving up being right automatically makes you wrong. This thinking lies in the limited idea that there is only one right way or answer in every situation. In a similar way, you may think in order to give up being right, you have to "let the other person be right." However, just capitulating to someone else's position because you don't want to deal with arguing is not giving up being right. This is only avoiding conflict. If you do this, you empower the other person to be even more stuck in their "right" position and you won't get the results you want.
+
+So, what do I mean when I say "give up being right"? Giving up being right means engaging with others in an open-minded way. Giving up being right is all about pausing, stepping away from your own opinions, and contemplating another person's perspective. It is allowing yourself to consider the possibility that the other person is right. Putting yourself in their shoes, understanding why they think they are right, and seeing how they might actually be right, is an extremely eye-opening experience-especially the first time you try it.`
     },
     {
       id: "section-6",
-      title: "6.0 Berkeley and Empiricism's Collapse into Idealism",
-      content: `A corollary is that there is no image such that, merely by virtue of experiencing it, one is grasping the concept of truth. To know something, one must believe it to be true. Believing something to be true thus involves grasping the concept of truth and, given what we just said, therefore involves grasping something that cannot possibly be grasped by experiencing an image. Since the senses provide us only with images, it follows that the concept of truth is one that is not be grasped through the senses. And since a grasp of that concept is a prerequisite to knowing anything, it follows that, contrary to what empiricism says, not all knowledge is strictly sense-based. In fact, it follows that, although a great deal of knowledge is obviously largely sense-based, no knowledge is strictly sense-based.
+      title: "Section 6",
+      content: `When you give up being right in this way, ideas suddenly have room to appear. You'll get insights on how to change your approach for getting what you want out of the situation. It's even possible these insights will change what you want! This will open up space in your life for new and valuable experiences. Life stops being stagnant and becomes a flowing force of power, acceptance, and satisfaction.
 
-6.0 George Berkeley and the collapse of empiricism into idealism
+If letting go of being right reduces stress and brings power and fulfillment into your life, why don't people just give up being right? The answer is, it's not that easy. People have deeply embedded thinking patterns which make this secret one of the most difficult to live. For example, you may be thinking right now, "If I give up being right, I'll never get what I want. People are going to walk all over me."
 
-George Berkeley (1685-1753) argued that "to be is to be perceived" (esse percipi est). He held, in other words, that the things we believe to be revealed to us through sense-perception (e.g., rocks, trees) are sense-perceptions-or, more exactly, are collections of sense-perceptions. So Berkeley held that book that you see before you is identical with the perceptions you (and others) have of it.
+This type of thinking comes from a combination of the survival instinct I mentioned in Chapter 2 and a society that rewards being right from a young age. The survival instinct works through fear. People are afraid that if they don't assert their will, their desires and needs won't be met, or they will lose something they hold dear and valuable. Being right may temporarily medicate that fear, but this is a false sense of security.
 
-The view that physical objects are sense-perceptions is known as "idealism." It is so named because it is the view that external objects are "ideas," not because it embodies a spirit of optimism.
+Additionally, our culture instills the need to be right beginning in childhood. School systems often reinforce the idea that there is only one right answer: the right answer is good, and the wrong answer is bad. Being wrong means being a failure, and sometimes being publicly humiliated. People raised in this system learn to avoid being wrong at all costs.
 
-Even though, if our intuitions are to be given any credence, idealism is an abomination, Berkeley had a very good reason for accepting it. Given an acceptance of empiricism, one must be an idealist if one is to avoid saying that we have no knowledge of the external world at all. Berkeley saw this; and, being an empiricist who wasn't also a skeptic, he duly accepted idealism.
+As a result, many adults equate imposing their rightness with being successful. This is more prevalent than ever on social media. Being right gives people a sense of authority over others. If they're wrong, they think no one respects them, looks up to them, or desires their wisdom. The social pecking order is largely established by whoever is right the most often.
 
-According to empiricism, if you don't know it through sense-perception, you don't know it. But what do know through sense-perception? "I know that I'm reading a book right now." No you don't. You know that, if what your senses are telling you is the truth, you're reading a book.
+The trouble is, attempting to convince someone you're right usually doesn't work, because the other person also wants to be right! Trying to force your opinion on someone makes them feel deprived of THEIR need to be right. They go into survival mode, defending their position to maintain their rightness. As an example, have you ever tried any of the following?
 
-Your senses cannot themselves give you any good reason to believe that they're truthful. Unless you already have some assurance that your senses are truthful, no attempt on their part to tell you this deserves any credence. So, supposing that you do know that you're reading a book right now, this knowledge, although largely based on sense-perception, isn't entirely so.
+Seeking to help someone adopt your way of thinking
 
-In general, even if our senses are generally telling us the truth, this fact cannot itself be known through sense-perception. This doesn't mean that it cannot be known. (I believe it can be known that our senses are telling us the truth. See Chapter 11.) But it means that, if we are to come to know that our senses are telling us the truth, it cannot be entirely on the basis of what our senses themselves tell us.
+Getting someone to do what you want them to do Imposing your will over others' plans or desires Promoting your political or religious beliefs
 
-An analogy may help. Uncorroborated testimony is close to worthless. Smith is a suspect in a crime. He gives you an alibi. (You're the detective assigned to the case.) You want to know whether Smith's alibi is correct. If you ask Smith "are you telling me the truth?," he'll obviously say yes. What you want is independent corroboration for Smith's testimony. No person can self-corroborate; and neither can anything else, including sense-perception. If we are to have any assurance that our senses are telling us the truth, that assurance must come from some non-sensory source. But empiricism says that nothing coming from any non-sensory source deserves any credit.
+Giving unsolicited advice on relationships, raising kids, education, etc.
 
-Given this fact, there are only two ways for empiricists, such as Berkeley, person to go. (i) Deny that we know anything about the external world. (ii) Redefine the concept of an external object in such a way as to validate empiricism.
+If you said yes to any of the above (which you probably did if you're reading this book), how'd that work out for you? If you're like most people, it didn't go very well. Maybe you were trying to be helpful, but these good intentions generally backfire and just create a lot of stress.
 
-(i) is self-explanatory. It's skepticism. Some philosophers accept skepticism. But for Berkeley, skepticism is not alternative. He all but takes it for granted that it's false. (We'll say why in a moment.)
+As a society, needing to be right is destroying us. Prejudice often boils down to one group thinking they are right and others are wrong. Wars are fought because both sides are so sure they are right, they're willing to use violence to impose their position on the other side. The phrase "Can we all just get along?"3 seems more out of reach than ever before.
 
-This puts Berkeley between a rock and a hard place. Berkeley refuses to stop being an empiricist. And he also refuses to accept skepticism.
+What is the solution to these problems? Give up being right! When you seek to understand why another person is right and acknowledge their position, they feel validated, listened to, and relaxed. People in this state are much more likely to respond positively to your requests and ideas. Instead of arguing about who is right, the energy of the interaction can be used to find solutions that work for both of you. By giving up being right, everyone gets more by doing less.
 
-This leaves him with only one option. He must show that the presumption that our senses give us knowledge of the external world can be accommodated within the limits set by the belief that all knowledge is strictly observational.
+Giving Up Being Right: An Example
 
-There is only one way to do this. One must reinterpret statements about the external objects as statements about one's own perceptions. In other words, one must take the view that the statement "that rock weighs five lbs" has the same content as some statement about one's own perceptions.
+The Situation: Mary works many hours on a report for her boss, specifically including several points he requested. She turns it in, very confident her boss will be impressed. Her boss returns the report, saying it isn't thorough enough and criticizes her for not doing it the way he asked.
 
-The position that statements about external objects can be translated into statements about perceptions is known as phenomenalism. Any attempt to translate a sentence about the external world into one about one's perceptions is known as a phenomenal reduction.
+Response 1: Mary thinks the boss is unreasonable. She did the report exactly the way he said. She relates her situation to her co-workers, who all agree the boss's reaction is unfair. She gets to be right with her co-workers, but inside she worries about getting fired and is stressed as she goes to work each day.
 
-Phenomenalism entails idealism. If every truth about rocks, trees, etc., is a truth about perceptions, then rocks, trees, etc., are nothing if not perceptions.
+Response 2: Mary understands her boss needs to be right and knows he is
 
-Phenomenalism is false. It simply isn't possible to translate statements about rocks (etc.) into statements about one's perceptions. We'll see why in Section 8.0.
+under a lot of pressure. Rather than spending time getting others to agree the boss is unreasonable, she goes back to her boss and thanks him for the feedback. She puts her energy into redoing the report, including the new changes he is now requesting. Her boss is pleased with the second report. He realizes she is someone he can count on to get the job done.
 
-But phenomenalism must be accepted by any true empiricist who isn't also a skeptic.
+By understanding her boss's point of view and not needing to be right about his unfair criticism, Mary improved her relationship with her boss and solidified her position as a good employee. Best of all, she isn't stressed about getting fired for writing a bad report.
 
-6.1 Berkeley's argument that to be is to be perceived
+The Question
 
-Our senses give us knowledge of the external world (or so we will assume for argument's sake). There is no non-sensory source of knowledge (same qualification).
+When you feel stressed, ask yourself the following question:
 
-Our senses give us conflicting reports. I'm near the house; my eyes tell me that it's big. I'm far away from it; my eyes tell me that it's small. The first report conflicts with the second. I leave a sauna: the room feels cool. I then go outside (where it's frigid, since it's Northern Canada in the winter), and come back in: the same room feels hot (even though, as my housemates tell me, the room hasn't changed temperature).
+"Do I need to be right about something in this situation?"
 
-In some cases where sensory-reports conflict with one another, we can throw one of them out. Somebody puts LSD in my drink. I hallucinate a nine-headed goblin. My goblin-(mis)perception can be thrown out; I know that it's wrong. Why? Because the message it gives me doesn't fit in with the other messages my senses give me. It is on this basis that we throw out dream-images on this basis. Dream-images don't fit into the narrative.
+Next Steps
 
-But I cannot throw out either of my house-perceptions. Neither is in the same category as my goblin-perception. Only a tiny fraction of the discrepancies within the reports given to us by our senses involve a (mis)perception that is in the same category as my goblin-perception. In most case, all of the mutually discrepant perceptions must be accepted. When, while I'm in an airplane, my eyes tell me that people on the ground are the size of ants, I cannot reject the testimony of senses. (I'm not dreaming or hallucinating.) Nor can I reject it when my eyes tell me that they're the same size as myself. During what follows, when we talk about "mutually discrepant perceptions," we won't be referring to discrepancies involving dream-images or hallucinations. This is a point that is likely to be forgotten and that, being crucial, will be repeated more than once.
+If your answer is yes, here are some next steps you can take to move forward toward your stress free life:
 
-Given the fact that we have mutually discrepant sense-perceptions, there are, as a matter of logic, only two paths we can take.
+Ask yourself why being right is so important in this situation. Think of reasons why it might not matter that much.
 
-Path #1: We can say that some of those perceptions are veridical while others aren't. (It must be kept firmly in mind that, in this context, we're setting aside patently deviant perceptions, e.g., my goblin-perception.)
+Make an effort to understand why the other person needs to be right.
 
-Path #2: We can say that all our perceptions are correct. Let's discuss these two paths.
+Imagine what the situation would be like if the other person were right.
 
-Path #1 evaluated: Supposing that we decide that some of our perceptions are wrong, it must be asked: on what basis are we making this determination?`
+Although this may sound controversial, perhaps apologize to the other person for imposing your position on them. Then listen attentively to their response and acknowledge their position when they are finished.
+
+Here are some indications you are making progress with this secret. First of all, you'll notice you are no longer trying to impose your "rightness" on another person. Instead, you understand their point of view and see why they think they are right. You aren't afraid to challenge your own belief system. Finally, you realize right or wrong is almost always just a point of view. Instead of focusing on something being "right" or "wrong," you deal with the situation directly.
+
+Even the smallest success in any of these areas will begin to eliminate your stress. That's because you've started to release the need to be right. You will find your habitual thoughts and actions changing as you continue
+
+internalizing this secret. Your interactions with other people will be less stressful, and they will leave you with positive feelings such as understanding, empathy, and compassion.
+
+A few last thoughts about giving up being right:
+
+Giving up being right goes hand in hand with increasing your confidence, self-esteem, and sense of security. When you can give up being right, you won't feel the need to prove yourself to anyone. Seeing how another person is right doesn't take away your worth as a person.
+
+When you understand that giving up being right does not make you "less than" or deficient in some way, you'll be less afraid of failing and more willing to take chances. Instead of limiting yourself to small "safe" successes, you'll go for big wins that will bring greater opportunities to expand and enrich your life.
+
+As you begin to live this secret, you'll find it will do more than reduce your stress. For example, by seeing another person's point of view, you will learn and grow from their knowledge and experience. You will be able to solve your most challenging problems through your deeper wisdom and creativity. What a great way to live life!
+
+Key Takeaways
+
+Needing to be right is a very low level of conscious awareness.
+
+Imposing your will or giving unsolicited advice produces a lot of stress and doesn't achieve the results you desire.`
     },
     {
       id: "section-7",
-      title: "6.1 Berkeley's Argument Analysis",
-      content: `If we do it on the basis of some principle known to us in some non-sensory manner, we're not empiricists any more. So, given that we're empiricists, it cannot be on the basis of such a principle.
+      title: "Section 7",
+      content: `Giving up being right means expanding your worldview to include other alternatives, being open-minded to another person's perspective, and seeing how they may be right.
 
-So it must be on the basis of some principle known to us through observation-supposing that it's made on the basis of any principle at all. But all of the perceptions we're talking about are equally credible. Remember that we're setting aside dream-images, hallucinations, etc. We're focusing only on garden-variety perceptions-those that, unless our senses are constantly deceiving us, must be correct.
+Small successes will accumulate and lead to greater and greater awareness.
 
-This entails, tautologically, that there is no observational-basis for deciding that some of the perceptions in question are to be thrown out while others are to be kept on. In other words, there is no observation-based principle on the basis of which we can decide which perceptions to keep on. And, since we're empiricists, this means that there is no principle at all on the basis of which we decide which perceptions to keep on.
+Giving up being right opens your mind to be filled with wisdom, intuition, and understanding. You won't lose your power or place in your relationships. You will have more confidence, self-esteem, and security.
 
-So, given that we're following Path #1, we must arbitrarily choose to throw out certain perceptions while keeping others. This means that, even if we made the right choices, we wouldn't know it, since those choices weren't justified. Which in turn means that nothing we believed on the basis of sense-perception would be justified. Which, in its turn, means that we wouldn't know anything on the basis of observation. (And, since, by assumption, we're skeptics, we can't say this.)
+Giving up being right will open your life to richer and more meaningful
 
-Plus, that procedure, if adopted, would have the consequence that our senses tell us little, if anything, about the external world. Since any given perception is discrepant with many others, many of our perceptions, perhaps all of them, would get the axe.
+experiences.
 
-Thus, Path #1 isn't viable. So we must take Path #2. In other words, we must say that (setting aside patently deviate (mis)perceptions), our perceptions are correct.
+SECRET 5
 
-Path 2 Evaluated: Assuming Path #2 the right one, we are stuck with a serious problem. When I look at it from one angle, the table appears square-shaped. (Let P1 be this perception.) When I look at it from another angle, the table appears diamond-shaped. (Let P2 be this perception.) P1 and P2 cannot both be accurate if they're both taken to concern some trans-perceptual object. A given object cannot simultaneously be, and fail to be, equiangular. (Given any property F, nothing x can, at a given time, both have and not have x.) But even though, when taken to concern some transperceptual object, P1 and P2 are inconsistent with each other, P1 per se is perfectly capable of co-existing with P2 per se. They do co-exist. So they can co-exist. (Two conflicting statements can co-exist.) So instead of saying that P1 and P2 describe some trans-perceptual object, let's say that they are the object that, so we wrongly thought, they describe. (Let's say, in other words, that they're constituents of that object.) Let's say, in general, that our perceptions are their objects (i.e., that any given perception is a constituent of its object and that any given perception is wholly constituted by some multiplicity of perceptions).
+REALIZE YOU DON'T KNOW ANYTHING FOR CERTAIN
 
-By taking this position, we accommodate the fact that we acquire knowledge through sense-perception. We know our perceptions. (Even Cartesian skeptics concede this.) If we identify our perceptions with their objects, then we know those objects-and we know them by virtue of having sense-perceptions. So this solution accommodates the presumption that we learn about objects through sense-perception. And it also makes it unnecessary to posit surds, such as equiangular objects that aren't equiangular.
+ave you ever faced a moment when something about your belief system or life that you thought was a "given" abruptly changed? When we aren't prepared to deal with a sudden, core shift, it can create a lot of stress. The normal reaction is to get through the experience by re-adjusting our circumstances or beliefs. Often, we double down on our new reality,
 
-6.1.1 A systematic presentation of Berkeley's argument
+H
 
-Step 1: If our senses are to be trusted, properties are observer dependent. (If you're an elephant, people appear small. If you're an ant, they appear big. If you just came out of a sauna, room temp seems cold. If you just got out of an ice bath, it seems hot.)
+attempting to avoid the fear and discomfort of uncertainty.
 
-Step 2: The external world is totally unknowable unless we suppose that, typically, things are as they appear.
+While this approach may mask stress in the moment, in the long run it can increase your stress, since you must continually protect the ideas, beliefs, and feelings you're certain about. When you face evidence that puts your beliefs in doubt, your need for certainty provokes you to defend them. This causes internal (and often external) conflict, which in turn leads to more stress. No one needs that!
 
-Commentary on Step 2: This is a corollary of empiricism. Empiricism says: what we know, we know strictly on the basis of our senses. So if our senses tell us that x is big, then we're entitled to believe x is big-period.
+This secret, "Realize you don't know anything for certain," sounds pretty extreme. However, my goal with this chapter is not to fill you with doubt about everything in your life. There are many aspects of life that, for all practical purposes, are certain. Trusting in those certainties frees your mind to pursue other avenues to enhance your life.
 
-One cannot, in general, legitimately second-guess what one's senses are telling one (at least not if one is an empiricist). One can throw out patently deviant perceptions (e.g., perceptions of suddenly appearing pink elephants). But this covers only an infinitesimal minority of our sensory experience.
+My hope is, rather, that when you encounter a stressful situation, you'll take a step back and give yourself the space and freedom to challenge your own certainty. Embracing some uncertainty in your life can free you from the conflict discussed above. Discovering different ideologies, alternative opinions, and new ways of thinking can be an interesting journey, rather than a threat.
 
-Step 3: Things are knowable. It would be absurd to say that we don't know anything about rocks, trees, etc.
+The perspective of the wise man in the story below demonstrates the concept of embracing uncertainty:
 
-Step 4: Things can't have incompatible properties. A number can't be both even and odd. A thing can't be both big and small. A body of water can't be both hot and cold.
+Many years ago, a wise man lived in an old mountain village. One day a beautiful, wild stallion ran into his corral. When the villagers heard the news, they came to his farm and marveled, "What a wonderful thing! You are so fortunate!"
 
-Step 5: Suppose, if only for argument's sake, that things exist independently of our perceptions of them. Suppose that, whether or not somebody perceives it, the vase exists (the same being true of the rock, the tree, etc.). In that case, things will have incompatible properties.
+The wise man replied, "Maybe so, maybe not."
 
-Explanation of Step 5: Remember Step 3-we do know about external objects. They are not unknown. So they are as they appear. Well, they appear to have incompatible properties. One and the same thing appears both big and small, hot and cold, fast and slow, etc.
+A few days later, the stallion broke the corral fence and ran away. When the villagers heard the news, they came to his farm and said, "What a terrible thing! What bad luck!"
 
-Step 6 (this step is crucial to understanding Step 7, so bear with me): There's nothing incoherent in the idea that one and the same thing should appear both big and small, hot and cold.
+The wise man replied, "Maybe so, maybe not."
 
-Clarification: Suppose I say "Bill is in Virginia right now" and I then say "Bill is not in Virginia right now." Obviously there cannot be some one thing of which both statements are correct representations. But there's nothing incoherent in the idea that both statements should be made. While it is incoherent to hold there is some one thing which they both correctly describe, it's obviously perfectly ok to hold that both statements (however badly they may fit together) were affirmed. Similarly, there is nothing incoherent in the idea that, at the same time, there should occur a perception to the effect that x has one temperature and also a perception to the effect that x has some other temperature. What is incoherent is the idea that there should be some thing of which both perceptions are correct representations.
+The next day the stallion returned bringing a whole herd of mares. When the villagers heard the news, they came and exclaimed, "Now you are the richest man in the village, and surely the luckiest!"
 
-Step 7: If we say that our perceptions are representations of objects that lie on the other side of them, then (assuming, as we are, that our perceptions are accurate) things have incompatible properties. But if we say that our perceptions are not representations of such objects-if, instead, we say that perceptions are those objects-then things don't have incompatible properties.
+The wise man replied, "Maybe so, maybe not."
 
-Clarification: Remember Step 6. It isn't possible for there to be two correct but incompatible representations of some one thing, even though it's obviously possible for two such representations to exist. Our perceptions give us incompatible messages (they say that one and the same thing is both big and small, is moving both quickly and slowly, etc.). So it isn't possible for our perceptions to be correct representations of things. But it is possible for our perceptions to exist. It is irrelevant that they are incoherent if taken to be representations of trans-perceptual entities.
+The wise man's son tried to break one of the mares but was thrown and broke his leg. When the villagers heard the news, they came and sympathized, "What a tragedy! Who will help you now with the harvest? This is such a misfortune!"
 
-Step 8: It follows from Step 7 that our perceptions can't be representations of anything.
+The wise man replied, "Maybe so, maybe not."
 
-Step 9: But remember Step 2-we do know about things. We do know their sizes, temperatures, etc. The way to make this all work is to say: things are our perceptions of them. We know our perceptions obviously. (So if we say that rocks, trees, etc., are our perceptions, then we can explain how we can know them.) And we also know that perceptions can't be representations of things. So we say that perceptions don't represent reality: they are reality.`
+The next day, the Cossacks came to get all the young men of the village to fight in their wars. They did not take the wise man's son because of his broken leg.
+
+I experienced this principle first-hand in 1992. Though I'd recently purchased a car, I continued commuting by bus to downtown L.A. I would drive to the bus stop and then take the bus to work. One time, after parking, I noticed my car was under a sign that said, "No parking Tuesdays for street sweeping." It was Tuesday! I immediately stressed out, feeling certain I would get a ticket. But if I took the time to move my car, I would miss the bus.
+
+Then I had the great idea to move my car three stops down the line and pick up the bus there. I was certain that moving my car was the perfect
+
+solution; I even patted myself on the back for being so clever. Unfortunately, after riding the bus home, I discovered someone had hit my car, failed to leave a note, and caused hundreds of dollars of damage. Had I known what would happen, I would have gladly taken the ticket without feeling stressed, knowing I was avoiding an even worse outcome.
+
+Connecting these two stories was another "aha" moment in my journey to living stress free. When I saw my car had been hit and that my "clever" idea had gone horribly wrong, I suddenly understood the story of the wise man from a personal perspective. Although I had read it before in Jane Nelsen's book Understanding,4 at the time it was just a nice story. Now, it was real to me. Seeing how I had been thinking like the "villagers," I could no longer have the absolute belief that what I was certain about was actually true. Around the same time, I started noticing how my life experiences were also subject to misperception. Just because I saw or heard something, did not mean it actually happened the way I thought it did.
+
+Although these discoveries seemed radical to me at the time, I now realize they were hiding in plain sight. You might get a feel for what I'm talking about by considering the following example: There are three witnesses to a car accident. Each one gives a different version of the same scene. This happens because each person sees the world through the filter of their own past experiences, pre-existing beliefs, and current mood. When the accident takes place, the eyewitnesses notice different details based on these filters. Their brain puts together its own interpretation of the event. Each eyewitness is equally certain their perception is right, and for them, it is. However, each person's experience is only an incomplete picture of the actual reality, not the entire image. It reminds me of one of my favorite Hindu parables: "The Six Blind Men and the Elephant."5
+
+To further drive the concept of uncertainty home, think about the history of scientific knowledge. In this case, the uncertainty isn't based on the brain's misperceptions but on the fact that even commonly accepted scientific "truths" are replaced when new knowledge about the world is discovered.
+
+Five hundred years ago, everyone believed the sun revolved around the earth. Copernicus is famous for having shown it was actually the other way around. I wonder what kind of "truths" are taken for granted today that might be proved totally wrong in the future?
+
+For all you know, your own existence and the world around you is a computer simulation run by programmer "gods" who are centuries ahead in scientific knowledge. In 2016, the participants of the Isaac Asimov Memorial Debate, moderated by Neil deGrasse Tyson, considered this theory. It's now made its way into the broader academic world. If similar radical ideas are waiting to be discovered, how certain can you really be about the nature of our reality?
+
+I've brought up these examples-the story of the wise man, my hit-and- run experience, eyewitnesses to accidents, controversies of science, conspiracy theories about existence itself-to chip away at your certainty and open your mind. While being certain isn't inherently "bad," it can cause a lot of stress when your certainty is shown to be wrong. When this happens, you can either stay rigid in your certainty and become stressed and frustrated, or you can be flexible, relax, and embrace the uncertainty.
+
+Realize You Don't Know Anything For Certain: An Example
+
+One of my coaching clients, Marie, experienced the power of this secret when she faced the unpleasant situation of not getting paid on time. After finishing a project, she was supposed to receive her paycheck within a couple of weeks. When several weeks went by with no paycheck, she looked into it and found out which administrative assistant was in charge of processing payments.`
     },
     {
       id: "section-8",
-      title: "6.2 Problems with Berkeley's Argument",
-      content: `Conclusion: For something to exist s i for it to be perceived. The perception doesn't represent the thing. The perception constitutes the thing.
+      title: "Section 8",
+      content: `Marie had heard nasty things about this person, including how she had severely delayed paychecks for other people. Putting two and two together, Marie was certain this employee had somehow messed things up for her too. She became frustrated and angry. She called me in a haze of stress, and we started to sort out the situation.
 
-6.2 The problem with Berkeley's argument: its failure to take into account the relational nature of perceptual information
+First, I asked her to pause, take a step back, and come up with several different scenarios to explain what was going on. This was difficult at first, but eventually she came up with some good ideas: the employee might have been sick or had a family emergency that week; she may have submitted the paperwork and something on the other end had delayed it; the person Marie talked to might have been mistaken and someone else was in charge of the payments.
 
-Berkeley's argument fails. But the reason why it does must be understood in terms of a rather subtle point about sense-perception-a point that will initially be hard to understand but that, after being stated abstractly, will be made clear with some examples.
+After talking through these different scenarios, Marie became less certain this "awful" employee was to blame. She realized there was no point in staying certain about something that caused her stress when an alternative explanation was less stressful. By the time we hung up, her thinking was clear enough that she was able to create a plan for finding her missing paycheck.
 
-Our senses give us relational information. They tell us how things are in relation to one another and in relation to ourselves. They apprise us, not of absolute, but of relative heights, distances, velocities, temperatures, and masses; our eyes tell us, not that the car is going 35 mph, but that it is going faster than that other car; our muscles, when we exert ourselves, tell us not that the barbell weighs 215 pounds, but that it weighs more than the barbells we tried to move a moment ago. Our senses tell us, not that Smith is 7-feet tall, but that he is much taller than Jones. And our senses tell us where things are, not in relation to some absolute coordinate system, but in relation to us. So the information given to us by our senses is relational in two senses: objects are related to one another; and they are also related to an egocentric, as opposed to universal, coordinate system.
+In the end, she found out the employee had submitted the proper
 
-Once this is taken into account, it is clear why Berkeley's argument crumbles. Consider a situation where X is walking at a rate of 1 mph, Y is sprinting at a rate of 30 mph, and Z is driving at a rate of 90 mph. (X, Y, and Z can see each other; they have good vision and normal cognitive capacities. So they know, at least approximately, what their relative velocities are.) According to Berkeley, X's perception of Y is simply this: Y IS MOVING SLOWLY. And, according to Berkeley, Z's perception of Y is simply: Y IS MOVING SLOWLY. And, on this basis, Berkeley concludes that Y's state of motion (his velocity and, by similar arguments, his trajectory) exists only in the mind (or, more accurately, in the minds of X and Z and any other observers of Y). But Berkeley has misreported what the relevant individuals are being told by their own eyes. X's eyes don't tell him: Y IS MOVING FAST. They tell him: Y IS MOVING FASTER THAN I AM. And Z's eyes don't tell him: Y IS MOVING SLOWLY. They tell him: Y IS MOVING MORE SLOWLY THAN I AM.
+paperwork, but the payments had been delayed because of a federal government shutdown. Good thing she didn't waste more time feeling stressed about a story that wasn't even true!
 
-So when we consider what Y's eyes are telling him, and put it together with what Z's are telling him (Z), what we get is this:
+The Question
 
-(i) Z is moving fast then Y, and Y is moving faster than X.
+When you feel stressed, ask yourself the following question to see if the stress was triggered by thinking something has to be a certain way:
 
-But there is nothing incoherent about (i). It does indeed attribute two properties to Y (namely, the property of moving slower than Z and the property of moving faster than X). But there is no reason why a thing can't simultaneously have both properties; for those properties are not incompatible-they aren't like the properties "square" and "circle." (i) describes a state of affairs that can, without any incoherence or self-contradiction, be attributed to the external world.
+"Am I holding on to an assumption or belief in the face of negative consequences?"
 
-This reasoning is easily extended to undermine Berkeley's argument in its entirety, as another story will help make clear. X is a tiny person-he's 1-inch tall (but otherwise like us: good vision, good reasoning skills, etc.) Y is 1-foot tall (same qualification). And Z is 6-feet tall (same qualification). They can all see one another. According to Berkeley, here's what's going on: Z's eyes tell him: Y IS TINY. X's eyes tell him (X): Y IS HUGE. Berkeley concludes Y is both tiny and huge and that, since nothing can be both tiny and huge, size must be in the mind of the observer and not in the thing observed. But Berkeley is wrong about what X and Z are told by their senses. X's eyes tell him: Y IS MUCH LARGER THAN I AM. Z's senses tell him (Z): Y is much smaller than I am. So when we put together what X and Z are told by their senses, what we get is:
+Next Steps
 
-(ii) X is smaller than Y, and Y is smaller than Z.
+If you answer yes, here are some steps you can take to continue eliminating your stress:
 
-And there is nothing incoherent about (ii). It doesn't ascribe incompatible properties to Y, and it doesn't therefore require that we abandon the view that size is in things themselves, as opposed to the minds of their observers.
+First, imagine several different versions of the reality of the situation you're in.
 
-Some additional illustrations of these principles may be in order. X is super-strong and moves barbell B easily. Y is not so strong and can barely get B to budge. According to Berkeley, X's kinesthetic sensations (i.e.,
+Ask yourself, "Is it possible I am mistaken?"
 
-the feelings of resistance that he has when moving B) tell him: B IS LIGHT. And, according to Berkeley, Y's kinesthetic sensations tell him: B IS HEAVY. But, contrary to what Berkeley holds, X's sensations don't give him a message of the form: B's MASS IS SUCH AND SUCH. They give him relational message. They tell him what the relation is between (a) X's making a certain degree of effort and (b) B's moving by a certain amount. So X's sensations tell him how B's resistance to motion compares with his own ability to overcome such resistance. By similar reasoning, Y's sensations tell him (Y) how B's resistance to motion compares with his (B's) ability to overcome such resistance. So when we put what X's sensations are telling him together with what Y's sensations are telling him, what we get is:
+If other people are involved, ask them to describe their version of the situation.
 
-(iii) The ratio of X's ability to move things to B's resistance to being moved is higher than the ratio of Y's ability to move things to B's resistance to being moved.
+Now ask yourself, "Is there a scenario in which being open to a different belief would work to my advantage and alleviate my stress?"
 
-(iii) is a perfectly consistent message. In fact, it's consistent with, and confirms, what we already knew. We knew that X was strong, and that Y was not so strong; and, given that information, it was to be expected that X would have an easier time moving B than Y and, also, that this would be borne out by the kinesthetic sensations experienced by these individuals. To sum up, once it is made clear that our sensations and perceptions give us relational information, it turns out that, although our senses are obviously wrong some of the time, they don't, contrary to Berkeley argued, systematically give us contradictory reports.
+If you find this challenging, that's a great sign! This means you are engaging in the process of transforming your neural pathways to a new, unfamiliar way of thinking. Although this may be uncomfortable at first, those feelings will soon disappear as you develop your new stress free mindset.
 
-Here is one example to drive these points home. X is a hand that has just been immersed in ice-cold water. Y is a hand that is been soaking in water that is very hot (but not so hot that it damages Y). B is a bucket of room-temperature water. Here is what Berkeley says (this is a paraphrase, not a quotation):
+The experience of questioning yourself may be frightening, but it is extremely liberating. Realizing you don't know anything for certain frees you from a stressful pattern of thinking. You start embracing life's uncertainty as the source of an intriguing, curious, fulfilling adventure!
 
-"When X is immersed in B, his hand says: THIS WATER IS HOT. And when Y is immersed in B, his hand says: THIS WATER IS COLD. So X and Y say opposed things about the water in B. Therefore, B's temperature isn't in B; it's in the observer's mind."
+Key Takeaways
 
-But Berkeley is wrong about what X and Y say. Remember that perceptual information is relational. When immersed in B, X doesn't say: THIS WATER IS HOT. It says: THIS WATER IS MUCH HOTTER THAN THE WATER I WAS JUST IN. And, when immersed in B, Y doesn't say: THIS WATER IS COLD. It says: THIS WATER IS MUCH COLDER THAN THE WATER I WAS JUST IN.
+Life is inherently full of uncertainty.
 
-So when we put together the messages that X and Y present to their own, we get:
+Being certain requires you to continually protect your current beliefs, feelings, and ideas, even when this causes stress.
 
-(iv) The water in the bucket is warmer than the water that my left hand was in prior to being in the bucket, and the water in the bucket is colder than the water that my right hand was in prior to being in the bucket.
+The story of the wise man teaches that when you think you are certain about something, you're often wrong.
 
-There is nothing incoherent about (iv); it doesn't attribute incompatible properties to anything; nor, therefore, does it require us to deny the mind-independence of any aspect of reality.
+Challenging your certainty allows you to discover new perspectives and alternative opinions that bring variety and growth to your life and help eliminate your stress.
 
-6.3 How we actually learn what properties things have`
+SECRET 6
+
+IF YOU MUST SPECULATE ABOUT THE FUTURE, SPECULATE POSITIVELY
+
+n the 1960's, Ram Dass wrote his seminal book Be Here Now. This introduced the western world to the concept of living in the present moment. In recent years, this concept has had a resurgence in popularity and
+
+I
+
+is now known as "mindfulness."
+
+This idea is appealing because staying in the present results in a richer, fuller, more peaceful moment-to-moment experience of life. If this is the case, why didn't I title this secret "Live in the Present Moment"?
+
+The fact is, it's very difficult to live in the present. You probably remember this maxim by now: if you try to do the suggested approach and fail, your stress actually increases. Since the purpose of this book is to help you eliminate stress, "be here now," mindfulness and other similar ideas are not part of my seven secrets.
+
+My secret is more realistic. While living in the now is a worthy ideal, until you get good at living that way it won't help you very much. As a path to mindfulness, I propose you begin by acknowledging that you will still think about the future sometimes. If that's the case, how can you keep those future-focused thoughts from causing stress?
+
+First, let's explore why these thoughts create stress in the first place. For some reason, it seems to be human nature to create worst case scenarios about the future. People continue doing this over and over, even though the negative future they imagine never comes to pass. This cycle is mocked in
+
+the old adage, "You can't tell me worrying doesn't help. The things I worry about never happen!" Being stuck on a rollercoaster of negative speculation creates a lot of ongoing stress.
+
+Breaking this pattern, therefore, is a major key to stress elimination. And the way you do this is by...
+
+SPECULATING POSITIVELY!
+
+Speculating positively means creating a positive prediction, even something outlandish and crazy, so you have something to look forward to. It doesn't matter how unrealistic and improbable it is. Sure, this prediction seems unlikely to happen, but so what? As you learned in the previous chapter, you never know for certain how things will turn out. Whether your prediction comes true or not doesn't matter. You aren't stressed out like when you speculate negatively, and you're having more fun with life.
+
+To be clear, this is not the same as "the power of positive thinking." This isn't "the glass is half full and not half empty." It isn't saying, "Good things are going to start happening for me now!" or other such affirmations you hope will come true. It's not about creating a vision of riches and celebrity. People I've met who believe thoughts can attract good things to their life are some of the most stressed out people I know, because the good stuff isn't happening on their timetable.
+
+The difference is that you're not trying to make your positive prediction come true. With this secret, there is no attachment to the outcome. You simply notice when you're stressing out about the future and then reformulate your thoughts to reflect something you'd like to see happen. The distinction is subtle but significant, so read this paragraph over again if it's not clear.
+
+Positive Speculation: A Personal Example
+
+Around 2005, I was struggling financially. At one point, I couldn't pay my rent. The natural reaction would be to get very stressed out and think how horrible it would be to be evicted. Who wouldn't worry about that?
+
+Like most people, I started experiencing those negative feelings. However, I saw the feelings as just an indicator that my thinking was counterproductive. When I realized this, I created a positive prediction about the future. A new job was about to come my way in New York City that was
+
+going to pay a lot more money. As a bonus, moving would give me the opportunity to declutter my life by leaving behind 80% of my stuff, which I really didn't need.
+
+Instantly, those negative feelings changed 180 degrees. I was now relaxed and my stress about getting evicted had disappeared. In a calm frame of mind, I was able to discuss my situation with my landlord. As it turned out, the landlord was willing to be flexible on the rent. This gave me time to find new work and I was able to catch up the rent after a few months. Of course, moving to New York for my exciting new job never happened. But so what? My positive prediction eliminated my stress and allowed me to effectively deal with a difficult situation in my life. And the added bonus in my prediction actually came true. Inspired by my positive speculation, I went ahead and got rid of a lot of my clutter!`
     },
     {
       id: "section-9",
-      title: "6.3 How We Learn Properties",
-      content: `As we've noted, our senses give us only relational information; they tell us, not that the object x weighs 80 pounds, but that it weighs more than object y; not that object x is moving at a rate of 50 mph, but that it is moving faster than y; not that x has a temperature of 78°, but that x is warmer than y; and so on. At the same time, we're obviously capable of learning objects' actual masses, temperatures, and such. But how is this possible if our senses give us only relational information?
+      title: "Section 9",
+      content: `As you can see from this example, after making my positive prediction, I didn't just sit around waiting excitedly for a Wall Street firm to call me up. Instead, I tapped into my intuition (which I wasn't able to do while full of stress), which gave me ideas about where to look for a new job.
 
-To answer this question, we must take a brief detour through the philosophy of science. Suppose you decide to measure time in terms of your own heart rate. You'll find that, when you do vigorous exercise, everything in the universe (other than your heart rate itself) slows down. (Your heart rate does not itself slow down; for, being the standard of comparison, its rate is by definition constant.) And you'll find that, when you are calm and relaxed, everything in the universe speeds up.
+I hope you see it's all a matter of how you speculate about the future. And the future is never certain. When you aren't sure about something and it's causing you stress, creating a positive prediction will clear your mind, and solutions to your problem will naturally become available to you. If you can be open-minded about this secret, you'll be amazed at the difference it will make.
 
-Here you can say one of two things. (i) Because of some strange law, your exercising causes the entire universe (except for your heart itself) to slow down (and your ceasing to exercise causes it to speed up). (ii) You shouldn't measure rates of change with respect to your heart rate, since doing so creates otherwise absent causal anomalies and demands that relatively simple physical laws be replaced with exceedingly complicated ones.
+The Question
 
-Obviously (ii) is the right choice. You shouldn't regard your heart rate as a periodic process. You should say that it's your heart rate that's changing, not the entire universe.
+When you feel stressed out, ask yourself the following question to see if the stress was triggered by negative speculation:
 
-Comparable points hold with respect to all degree properties. (By a "degree property," I mean one that can be had to varying degrees. So coldness is a degree property, since one thing can be colder than another. But the property of being divisible by two is not, since a number either has that property or it doesn't.) Suppose a consequence of taking object L to have a constant length is that, when L is put in a freezer, everything in the universe (except for L itself) expands and that, when x is put in boiling water, everything in the universe shrinks. In that case, obviously, you shouldn't take L to have an unchanging length; you shouldn't take it as your standard of comparison. The principle implicit in all this is that, if one learns that there has been a change in the difference between x and y in respect of how much they have degree property phi, one should regard the extent to which x has phi as having changed less than the degree to which y has phi if and only if doing so is less costly, from an explanatory viewpoint, than it would be to regard y as having undergone less change (in that respect) than y or to regard x and y as having undergone equal amounts of change (same qualification). So, if fewer causal anomalies are created by regarding y as having undergone less phi-change than x than are created by regarding x as having undergone more phi-change than y, then one should not regard x as approximating, to a higher degree than y, to a condition of phi-uniformity. And if fewer causal anomalies are created by regarding x and y as having undergone equal amounts of phi-change than are created by supposing one of them to have undergone more phi-change than the other, then one should regard neither x nor y as approximating a condition of phi-uniformity to a higher degree than the other. Otherwise one should regard x as approximating to a condition of phi-uniformity to a higher degree than x.
+"Am I feeling worry, anxiety, or fear about the future?"
 
-6.3.1 How this last point relates to sense-perception
+Next Steps
 
-Our senses constantly give us information about comparative rates of change. One's eyes might tell one, for example, that the apparent size of the man is changing faster than the apparent size of the tree. The man's apparent size, so one's eyes tell one, is shrinking faster than the tree's apparent size, even though the apparent size of each one is shrinking. Given this raw, pre-inferential, visual information, one holds any one of the following:
+If you answered yes to this question, here are some next steps you can take to start reducing your stress:
 
-(i) One's distance from the man and the tree remains constant; but the man and the tree are both shrinking, and the man is shrinking faster than the tree.
+Identify the source of your worry, anxiety, or fear.
 
-(ii) One is moving away from both the man and the tree (and, therefore, one's distance from the man and the tree is not constant), but the distance between the man and the tree remains constant; and, whereas the man is shrinking, the tree's size remains constant.
+Create a new, positive prediction to replace your stressful thoughts
 
-(iii) One is moving away from both the man and the tree, but the distance between the man and the tree remains constant; and, even though both the man and the tree are shrinking, the man is doing so at a faster rate than the tree.
+about the future.
 
-(iv) The tree's size remains constant, and so does the man's; the man is moving away from the tree in one direction, and you are moving away from the tree in the opposite direction.
+Appreciate that this new prediction may come true. If it does, great!
 
-Each of (i)-(iv) is consistent with the raw information contained in the previously described perception. But a world where any one of (i)-(iii) was correct would ceteris paribus be a world that was replete with causal anomalies absent from a world where (iv) was correct. This means that, if one were to countenance any one of (i)-(iii), one's understanding of the world and the forces that govern it would undergo a weakening that it would not undergo were one instead to countenance (iv). It is for this reason, then, that ceteris paribus one
+Don't be attached to the prediction-if it doesn't happen, create another one.
 
-countenances (iv), and not any one of (i)-(iii). It is for this reason, that, after exercising vigorously, one believes that one's heart rate sped up and not that the rest of the world slowed down; that, after lifting weights for a year, one became stronger and not that everything became lighter; that, on leaving a steam room, one's body that has become warmer and not that the world that has become colder; and so on.
+In your stress free mindset, allow ideas to come to you about how to approach your situation and solve your problem.
 
-So although it is obviously through sense-perception that we learn objects' masses, speeds, temperatures, and so on, we don't sense-perceive them, at least not directly. Although it is through sense-perception that one learns that the water is 78°, one doesn't sense-perceive that the water has that temperature. What one sense-perceives is that the water is warmer than x and colder than y. Given this information, one is justified in believing that the water's temperature is 78° just in case, in doing so, one is undermining the integrity of one's understanding of physical reality less than one would be in not doing so. Basically, objects' actual properties are inferred from sense-perceptions and not directly sense-perceived; and the relevant rule of inference is: "of the various ways of accommodating the raw, sensory data that you've been given (and there will always be several such ways), the right one is the one that is the least ad hoc (that posits the fewest causal anomalies, that has the most explanatory fertility, etc.)."
+At first, like with the prior secrets, this isn't going to work very well. You won't be able to really believe your new story could happen. Don't beat yourself up. Your neural pathways have been programmed with years of negative speculation. Just keep at it. You might start laughing at how you can't do it. Make it a game.
 
-6.4 Primary vs. Secondary properties
+As you keep doing this process, you will get better and better at it. Eventually, you won't need to create predictions because you'll actually be able to live in the present.
 
-Like John Locke, Berkeley distinguishes between primary properties and secondary properties. Examples of primary properties are shape, size, density, liquidity, solidity, gaseousness, and state of motion. Examples of secondary properties are sweetness, smell, color, and timbre.
+Key Takeaways
 
-For a thing to have a given secondary property-e.g., for it to have the taste of Snicker's bar-is for that thing to be prone to induce sensations of a certain kind in creatures of a given kind.
+Living in the now is a worthy ideal. While you progress towards greater mindfulness, begin by changing the way you think about the future.
 
-For a thing to have a given primary property is for it to have an effect of a given kind on the conditions that objects must meet to occupy a certain region of space-time. By virtue of being round (or gaseous), a thing has certain effects on would-be occupants of its current location that, other things being equal, it wouldn't have were it square-shaped (or solid) instead.
+It's human nature to speculate negatively about the future. Breaking this pattern is a major key to eliminating stress.
 
-According to some, the essence of Berkeley's argument for idealism is that primary properties are really secondary properties. Thus interpreted, Berkeley's argument is as follows:`
+Speculating positively means creating a positive prediction-it doesn't matter how unrealistic it is.
+
+Creating positive predictions is different from positive thinking because you aren't trying to "attract" the positive outcome into your life. It doesn't matter whether it happens or not.
+
+Don't sweat it if you can't believe your predictions at first. As what you fear continues to not happen, you'll get better at it.
+
+SECRET 7
+
+LOVE YOURSELF FIRST, THEN OTHERS
+
+ove yourself first, then others" is more than just another secret for eliminating stress. It's an overarching way of experiencing life in
+
+"L
+
+which all the other secrets develop and thrive. As self-love increases, your ability to internalize all of the secrets becomes easier.
+
+Some may argue that loving yourself first is being selfish, and people are already too self-centered. It's a fair critique. Still, I'd like you to consider this alternative. Once you truly love yourself, you will become more unselfish. Opportunities for service will then happen in an effortless, spontaneous way. That's why the secret is, "Love yourself first, then others."
+
+Loving yourself means genuinely enjoying the person you are and having an intrinsic sense of your worth as a human being. You take care of your emotional and physical needs. You accept yourself, even with all your character flaws. This involves not engaging in negative self-talk in all its varieties. Loving yourself embraces kindness, compassion, and empathy toward yourself.
+
+As you develop more and more love for yourself, your behaviors, actions, attitudes, and feelings change. Your flaws will gradually begin to diminish and be replaced by positive qualities. You will have gratitude and appreciation for life. You'll expect good things to come your way and find yourself looking forward to them.
+
+So, how do you know how much you love yourself? Here is a very simple test: when you look in the mirror, what do you see? What thoughts come to
+
+mind? Do you see someone you are excited to be? Can you look in the mirror and say "I love you" to that face looking back at you? If you can, this chapter should feel very natural and the principle will likely come easily to you. However, many people have a difficult time saying this. They don't like themselves, let alone love themselves. Despite how simple this secret sounds, increasing your self-love can be quite challenging.
+
+One of the biggest blocks to increasing your self-love is the belief that loving others should come first. This is due to a misunderstanding of a common idea most people have heard: "Love your neighbor." People focus a lot on loving their neighbor; however, the full phrase says to "love your neighbor as yourself." In other words, you can't give away something you don't possess. If you have a low level of self-love, you may find yourself serving others out of guilt or obligation. This can cause stress, overwhelm, and resentment, creating a downward spiral that makes it even more difficult to love yourself.
+
+The way to break the spiral is to focus on loving yourself first. As you do this, your love for others will automatically increase. When your desire for service arises out of your own self-love, serving others comes naturally and doesn't cause stress.
+
+Now, how do you start increasing your self-love? I'm going to add a caveat to my claim that you don't need to DO anything in order to live stress free. Although some people can adopt this principle by just desiring to do so, a simple exercise can really accelerate the process.
+
+Let's go back to the example of looking at yourself in the mirror. Once you've done this the first time to understand how much you love yourself, continue doing it. Take a minute, look yourself in the eye, and say out loud, "I love you." This is not meant to be a positive affirmation where you repeat "I love myself" until you start to believe it. This is about vocalizing the love you already have inside and bringing it into your conscious awareness. Speaking the words, hearing them, and seeing yourself speak them creates a powerful force that will help you internalize all the secrets.
+
+It's possible, or even likely, that this will be difficult at first. If so, the problem is not in the task itself, but rather in its scope. Research has shown that if you cannot accomplish a task, breaking it down into smaller chunks
+
+ultimately leads to success.6 For example, take it down one step and just look in the mirror and think "I love you." If this is still too difficult, then just imagine yourself looking in the mirror and saying, "I love you."
+
+Keep shrinking the size of the task until it is something you can do. Then, after a while, go on to the next task up the sequence. If you hit a wall, just go back down again. In this way, eventually you will be able to look in the mirror and say "I love you." Even more satisfying, after a while, you will find you really mean it! It may take a week, it may take a year, and that's ok. However long it takes, you'll be amazed at the magnitude of self-love this simple exercise can produce.
+
+Loving Yourself First: An Example
+
+My friend Mark was stuck in a stressful situation when he came to me for help. He did not like his job and consequently his performance was poor, which only compounded the problem with his boss. He was also struggling in his marriage. No matter how hard he tried to please his wife, she was unhappy with him. He was both stressed and unhappy, a horrible combination!`
     },
     {
       id: "section-10",
-      title: "6.4 Primary vs. Secondary Properties",
-      content: `Berkeley's argument (BA): For a thing to have a given secondary property is for it to taste, smell, feel, etc., a certain way. Some philosophers hold that, in this respect, shape, size, and other so-called primary properties are fundamentally different from secondary properties. But they're wrong. Shape, size, etc., are quite as observer-dependent as taste, color, etc. When you're near the house, it looks big (we're assuming that your perception is accurate); and when you're far from the house, it looks small (same qualification). Of course, we could say that the size an object seems to have is different from the size it actually has. But in that case, we'd be stuck saying that our senses tell us nothing, or next to nothing, about the external world, which is absurd. It follows (for the reasons given in 6.1) that the objects of sense-perception are identical with our perceptions of them.
+      title: "Section 10",
+      content: `At our first meeting, he spent 30 minutes laying out all his problems.7 When he was finished, rather than discussing those issues, I asked him how he felt about himself. This surprised him because he hoped I would give him strategies to solve his problems. Instead, we did the mirror exercise using his reflection in his smartphone. When he had a difficult time saying "I love you" to himself, he saw that his lack of self-love was the real problem. Over the next couple of months, he continued the mirror process until he could look in the mirror and like the person he saw. This helped him make changes in how he interacted with his boss and wife, because he was coming from a place of abundance rather than people-pleasing to get approval.
 
-The problem with BA is that, contrary to what it says, your first house-perception is consistent with your second house-perception. The first perception doesn't say that the house is big. It tells you how its size compares with those of various objects. It tells you that it's shorter than the telephone pole next to it, but taller than the cactus in front of it, etc. The comparative information given to you by your second perception is consistent with it. The relative apparent sizes of the cactus, house, and telephone pole are the same.
+The Question
 
-In the second perception, the house appears the way that small things appear when looked at from up close. And that is the one and only sense in which the house "looks small." But you're not looking at the house from up close. You're looking at it from far away. And your perception isn't telling you that the house is close by and looks that way. It's telling you that you're far away from the house and it looks that way. So it isn't telling you that the house is small. It's actually telling you that it's quite big.
+When you're feeling stressed, ask yourself the following question to see if the stress was triggered by doing too much for others:
 
-When you're near the house, your house-image hogs up your entire field of vision. It occupies more space on your visual map. When you're far from the house, your field of vision has to include a great many objects other than the house. So it doesn't eat up very much map-space. Thus, measured in terms of how much map-space they eat up, the first house-image is larger than the second house- image.
+"Am I feeling stressed or resentful because of helping others?"
 
-But that doesn't mean that those perceptions make different statements concerning the size of the house. On a map the size of a postage stamp, the discoloration that represents Denmark will be miniscule. On a map the size of the side of a big house, the corresponding discoloration will be much bigger. But that doesn't mean that Denmark is small according to the small map and big according to the big one. Each of those maps tells you that Denmark's actual size corresponds to the relative, not the absolute, size of the picture of Denmark on that map. The bigger that discoloration is in relation to the other nation-representations on that map, the bigger the size thereby attributed to Denmark. Thus, the size attributed to Denmark by the small map might be twice that attributed to it by the big map.
+Next Steps
 
-The same thing mutatis mutandis is true of visual images. A big house no more "looks small" when looked at from far away is identical than Denmark "looks small" on the tiny map. When the house is looked at from far away, the corresponding house-image is small (i.e., it eats up a comparatively small amount of visual space). But that's consistent with that very perception's representing that very house as being huge.
+If you answered yes to this question, here are some next steps to help you internalize this secret:
 
-6.4.1 BA embodies a spurious understanding of what secondary properties are
+Earlier in this chapter I suggested the "look in the mirror" method to increase your self-love. Review this again and give it a try.
 
-The health effects of eating a foul smelling cut of meat are very different from the health-effects of eating a wholesome smelling cut of meat that is otherwise observationally just like the first. The way a piece of meat smells is an indication of its ability to nourish. For this reason, otherwise hard to obtain causal knowledge is easily obtained and otherwise hard to make predictions are easily made.
+Notice various changes in how you are experiencing life. Your self- love is likely expanding if you notice any of the following:
 
-Differences secondary properties always correlate with causal differences. In many cases, day-to-day experience makes it clear what causal properties are associated with possession of a given secondary property. (Day-to-day experience makes it clear that things with certain tastes and smells are not fit to drink.) In other case, day-to-day experience doesn't do this. (Day-to-day experience doesn't make it clear how an object that is red differs in respect of its causal properties from one that is green but is otherwise identical.) But if a given object has a given secondary property, it ipso facto has some causal property that it wouldn't otherwise have.
+Your self-respect grows and you are more self-confident.
 
-For this reason, secondary properties are not in any relevant sense "subjective." The term "subjective," as John Searle (1992) points out, has two very different meanings. To say that such and such is "subjective" can mean that
+You are able to set boundaries with other people when needed and serve when you can.
 
-(i) its existence presupposes that of some subject,
+You handle your emotions in a healthier way.
 
-or it can mean that
+You don't beat yourself up or get consumed by self-judgment. Feelings of self-pity and a victim mentality diminish.
 
-(ii) it embodies prejudices or other subject-specific idiosycracies that tend to inhibit the acquisition of knowledge.
+You are kind to yourself.
 
-My belief that 2 + 2 = 4 is subjective in sense (i). That belief presupposes the existence of a subject. There can't be disembodied beliefs floating about. But that belief isn't subjective in sense (ii). It is (so we will assume) based on rational consideration of the relevant information. By contrast, my intense fear of people who wear plaid shirts (which is based, not on rational consideration of the relevant data, but on childhood traumas that we needn't discuss) is subjective in sense (ii). In other words, it is rooted in peculiarities of my own person that make it harder for me than it would otherwise be to see things as they are. My olfactory perception that the maggot-infested meat in front of me smells awful is subjective in sense (i) but not in sense (ii). It is subjective only in the trivial and irrelevant sense in which any mental entity, even a coolly made judgment, is subject
+You aren't afraid to let yourself fail.
 
-tive: it is subjective in the same way as my rational and informed belief that 2+2=4 is subjective. But it isn't subjective in the same way as my prejudice-driven fear of people who wear plaid shirts.
+You have the capacity to pursue new opportunities.
 
-Bearing this in mind, suppose that, all of a sudden, the way things smelled was no indication as to whether they were rotten or not. So, for example, a putrid-smelling cut of meat might or might not be good to eat-its smell would give you no information as to its fitness as a source of nourishment-the same being true of a wholesome-smelling cut of meat. In general, we wouldn't know anything about an object's causal properties from the way it smelled. But we often know a lot about a thing's causal properties from the way it smells. Smells correlate extremely reliably with certain causal features of objects-sometimes much more reliably than other properties. Sometimes the way thing smells is the only indication (short of eating it or sending it to a toxicology lab) that it's laced with poison or that it's completely rotten.
+Remember to not be discouraged if you don't see these results immediately. This process works differently for different people. To quote the most trite phrase of all time, "It's about the journey, not the destination." Although this is very much overused, there is truth in it. Enjoy the small steps of progress you make each day and eventually you will find yourself in a place you never imagined.
 
-Smells track primary properties; they track facts about microstructure that would otherwise be hard to detect. If a police-detective suspects that X is pure cocaine, he can verify his hypothesis by (i) snorting X, which would have various adverse consequences, (ii) sending X to a forensics laboratory, which would be extremely slow, or (iii) tasting it, which would be quick and easy.
+A few more words about this secret. Loving yourself first, then others involves more than just a lot of people individually loving themselves. An important aspect of life is experiencing connection and community with others. As your individual self-love grows, so will the strength and vitality of the communities you are a part of. As you internalize this secret, you'll be able to connect with others in a more satisfying, fulfilling, and meaningful way.
 
-A relevant fact about method (ii) is that many scientific techniques would have been impossible to develop had there not been reliable correlations between microstructure and odor. This is true of secondary properties generally.`
+Key Takeaways
+
+Secret Seven encompasses all the other secrets and enables you to internalize them more easily and completely.
+
+This secret is not about being selfish at other people's expense. You can meet your needs without taking advantage of others.
+
+As your self-love grows, not only will your stress be reduced, you will also experience other benefits. For example, your character flaws will gradually diminish and be replaced by positive qualities.
+
+Doing the mirror exercise can help you make progress towards greater self-love and a stress free life.
+
+If you're feeling overwhelmed by helping others, the way to eliminate stress is not to give more service, but to politely decline requests from others and focus on yourself first.
+
+When your desire for service arises out of your own self-love, your capacity to serve others effortlessly expands.
+
+As each person within a community loves themselves more, stronger connections are formed, which benefit the entire group.
+
+CONCLUSION
+
+he Seven Secrets were distilled through my struggle to survive six of the darkest, most difficult years of my life. At first, I worked on fixing whatever problem was the most pressing at the moment. This would rotate between keeping my marriage together, paying my bills, and restoring my physical health. However, this approach was like the Whack-A-Mole game; as soon as I focused on one problem, the others just returned. This left me in
+
+T
+
+a state of constant stress.
+
+I finally got smart. Instead of chasing these problems, I started looking directly at why I was stressed out. In shifting my focus from external problems to dealing directly with my stress, my life changed. I realized that the true source of my stress was internal. As I started researching and trying out various strategies to alter my internal mindset, I discovered some core principles which eventually coalesced into the Seven Secrets.
+
+Internalizing these principles helped me completely eliminate stress and develop greater clarity of mind, more creativity, and a deeper love of life. With these qualities, I was also able to more effectively resolve those Whack- A-Mole problems I described earlier. As an added bonus, a lot of the negative emotions I was experiencing (such as guilt, regret, worry, and fear) also started working themselves out. Today, twelve years later, I'm still living stress free. It's an effortless, fun, spontaneous, and fulfilling life. You can't get any better than that!
+
+Does this mean you won't face any challenges once you are living a stress free life? Yes and no. You will still face many of the same situations that stressed you out in the past; however, you will now see them as curious, interesting problems to be solved. Life becomes a puzzle-the fun is in solving the challenge. With your new clarity of mind, you will harness strength and creativity to discover solutions that would have eluded you in the past.
+
+Remember, you might face some internal resistance because many of
+
+these secrets are new and unfamiliar. That's to be expected. The key is to stay open minded as you get used to these ideas, and most importantly, to go easy on yourself. If you get frustrated or discouraged, step back and take a break. As I discussed earlier, the Effortless Stress Elimination Formula will go easier, move faster, and be more fun if you make it into a game. Be creative. Put on your gamer's headset and go win the Stress Elimination Game!
+
+As you journey down this path, you will build hope and confidence that a stress free life is possible, in fact, even inevitable. Your greater self- awareness will allow you to see your life with a whole new perspective. With a mind free of stress, the Seven Secrets will open the door for you to discover your true self-a self you love and want to be.
+
+I've written this book because I love people and want there to be more connection and community in the world. I truly believe the principles contained in this book can alleviate human suffering and change the way we all experience life. My wish for you is to have a stress free life that is satisfying, fun, rich, and full of unexpected surprises. I look forward to hearing about your experiences along the way and wish you all the best. I know you can do it!
+
+OPTIONAL TOOLS
+
+hroughout this book, I've emphasized that you don't need to do anything besides thinking to eliminate your stress. However, there are some situations when taking action might be helpful. In my coaching, for example, I've found when people get stuck and aren't making progress, there are some tools that can help them get going again. Some just want to accelerate the
+
+T
+
+process. Others I've worked with simply go crazy if they can't take action!
+
+If you fall into any of these categories, keep on reading. This chapter contains three action-oriented tools you might find helpful. As I mentioned in the introduction, I tried dozens of programs to solve my stress problem in my earlier days. The three tools listed below are among the few that I have found to be helpful. They're also the ones I've found most beneficial for people I've worked with. Note that I receive no remuneration from these products.`
     },
     {
       id: "section-11",
-      title: "6.5 Second Berkeleyan Argument",
-      content: `There are some apparent counterexamples to our contention that secondary properties track microstructure. For example, a thing's color doesn't correlate reliably with its microstructure. From far away, the ocean water looks black; from up close it's transparent. Locke concluded from this that secondary properties are subjective.
+      title: "Section 11",
+      content: `Once again, I want to emphasize these tools are optional. You can use the Effortless Stress Elimination Formula without any of them. If you do give these tools a try and find them helpful, that's great! On the other hand, if trying to use a tool creates a struggle, let it go. Forcing yourself to use tools when they aren't working will only backfire and create more stress.
 
-But this is not the only conclusion to draw. An object's apparent color is a function both of that object's microstructure and of the relevant observer's physical relation to that object. But so does an object's apparent shape, apparent size, smell, etc. So the variability of apparent color no more entails the subjectivity of color than does the variability of apparent shape. And so long as the conditions of observation are held constant, an object's apparent color does reliably correlate with its microstructure, just like its apparent shape (though not, it must be admitted, to as high a degree).
+Let's look at three tools that may be helpful in the situations I've described above.
 
-Our perceptions of primary properties are very different from our perceptions of secondary properties. When one sees a porcupine, one's visual image has a structural similarity to that of the porcupine; given any two features of the porcupine that are distinguished by image, there are corresponding differentiations in that image. Perceptions of secondary properties are very different; they aren't internally differentiated, at least not in a way that at all corresponds to the objective facts to which they are hewed.
+The Holosync Program by Centerpointe Research (www.centerpointe.com)
 
-This, presumably, is at least part of the reason why it's widely held that an object's secondary properties are really properties of the subject's experiences of that object, and not of that object itself. (It's also why it seems more natural to speak of "sensations" of taste, smell, etc. than of "perceptions" of them.) But, I will now argue, an object's secondary properties belong to it no less than its primary properties. I must warn that the forthcoming argument is quite intricate and that, for the first few paragraphs, it will seem as though I'm arguing for the contention that an object's secondary properties don't really belong to it. I must ask for a certain amount of patience on the reader's part.
+In 1990, Bill Harris pioneered the use of binaural audio frequencies to accelerate the positive effects of meditation. Simply put, you wear some earbuds and listen to the audio. The effect is to progressively overstimulate the brain's nervous system to increase its capacity to handle complex sensory information.
 
-Let S be the smell that, in actuality, is had by extremely putrid meat; and let S be the extremely pleasant fragrance that, in actuality, is given off by eucalyptus trees. There is no inherent reason why eucalyptus trees couldn't have S and there is no inherent reason why rotten meat couldn't have S. In other words, if there occurred a smell-exchange between eucalyptus trees and rotten meat, we would not, at least not for that reason alone, forfeit the causal knowledge that we now have by virtue of knowing that a cut of meat has S or that a eucalyptus tree has S.
+I've been using the Holosync program since 1993. This program helped me to make the mental paradigm shift I've described in this book. I still use it today. Do I "need" to use it? No. I do it because it's enjoyable, easy to do,
 
-Of course, there would initially be a loss of knowledge. One would mistakenly think that the pleasant-smelling cut of meat one was about to eat was not rotten. But given some time to adjust to the new smell-situation, one would cease to make such mistakes.
+and continues to raise my level of conscious awareness. Go to the website link above for more information and a demo track. Bill Harris also wrote the definitive book on self-awareness, The New Science of Super Awareness. Highly recommended.
 
-There is another reason why, even though it wouldn't have any lasting affect in our ability to acquire knowledge through olfaction, that smell-exchange would initially compromise our ability to do so. This fact
+Tapping (http://www.thetappingsolution.com/)
 
-initially suggests that olfaction doesn't give us knowledge of the causal structure of the world. But, duly scrutinized, it turns out to entail that olfaction is, like vision and audition, does give us such knowledge.
+The "tapping" technique, popularized by Nick Ortner, combines Chinese acupressure with modern psychology to accelerate the neural reprogramming process. It involves tapping on your body's energy meridians while repeating certain phrases. While doing the technique as Nick Ortner describes can be beneficial on its own, using it in combination with the Effortless Stress Elimination Formula during the question-answer process is even more powerful.
 
-Much of the knowledge that we acquire through the sense of smell is based on the comparative properties of our olfactory sensations. Other things being equal, the more rotten a cut of meat is, the worse it smells. Other things being equal, the more pungent the fragrance of a eucalyptus tree is, the richer that tree is in the chemical responsible for that smell.
+Although there is no scientific research to prove tapping can change the brain's physiology, in my personal experience I feel a physical energy while engaging in this process. Like with Holosync, I find tapping to be enjoyable, easy, and effective.
 
-Bearing this in mind, suppose that S is the exact smell had (under a given set of circumstances) by a cut of meet that was rotten to degree n, and that S is the fragrance (same qualification) of a eucalyptus having amount m of the relevant chemical. Because the previously described exchange hasn't occurred, given a cut of meat having S and some other, otherwise observationally identical cut of meat, with a much stronger (weaker) version of S, I know on that basis that ceteris paribus the latter cut of meat is more (less) rotten than the former. For this reason, if the exchanged in question occurred but that other, compensatory changes didn't occur alongside t i , our ability to acquire comparative knowledge of this kind would be diminished.
+Writing
 
-But there's no reason why any given set of causal properties should be associated with any given type of olfactory sensation. What is necessary is that, once the assignments are made, their mutual relations parallel the mutual relations of their objects.
+Free-Flow Writing. During my most difficult years, my 12-step sponsor suggested I write out my feelings in a stream of consciousness style when I was stressed out. I still find this technique helpful today, not to eliminate stress (though it can provide temporary relief) but to discover what's going on inside my head. The idea with this form of writing is NOT to craft a well- written document. Instead, just put your pen to paper and let your thoughts flow out in real time. The writing probably won't make sense, and that's okay. No one will read it, so don't edit anything, no matter how mean, offensive, or embarrassing. When I first started doing this, I was so stressed and angry there were more expletives than not. If this is your situation, roll with it. The more honest you are, the faster you'll see results in eliminating your stress.
 
-(SA) So you admit that its having this as opposed to that odor does not, in and of itself, diminish our ability to learn about the world through the sense of smell. You admit, in other words, that rotten meat doesn't have to have the smell it does. But in admitting this, you're admitting that it doesn't really have that smell.
+Remember, feelings don't have any intrinsic power, only the power you give them. The key is, when you've put your feelings on paper, you can see them more clearly and gain perspective on how they are affecting your thinking. By writing your feelings down, you strip them of their power to drive actions that would harm you or others.
 
-There are two problems with SA.
+Free-flow writing can also help you develop the "observer" function I discussed in earlier chapters. It's hard to understand how your observer function works before you've experienced it. Seeing your writing on the paper helps you know what it feels like to be "observing" yourself and can trigger that "aha" moment where it all comes together.
 
-Problem #1: When we say that a given cut of meat has a bad smell, we're talking about the cut of meat. If the word "smell" referred to sensations, then sentences like "that meat has an awful smell" wouldn't be about the meat. By the same token, so far as that sentence is about the meat, it isn't about sensations. Thus, to the extent that it really is about the meat, whether or not that sentence makes a true statement has nothing to do with anyone's sensations. And to the extent that it isn't about our sensations, "that meat has an awful smell" is about the meat's causal properties or, in any case, is about some other (probably related) mind-independent fact.
+Gratitude Writing. Another form of writing is an opposite form that requires conscious thinking. Writing about what you are grateful for is an effective way to get unstuck. It can help you develop a deeper connection with your inner self and the world around you. You simply think of things you are grateful for and write them down.
 
-Problem #2: SA establishes that smell is mind-dependent only to the extent that it establishes the obviously, or at least presumably, false conclusion that size and shape are mind-dependent.
+At first you might have a difficult time coming up with even a few things. If you can't think of anything, I encourage you to go to friends and family, or even Google for inspiration. All of these sources of information can help you create your gratitude list. No matter how you create the list, this process will help you internalize the seven secrets more easily.
 
-Look at the book in front of you. Let V be the visual sensation you are having. Under otherwise unchanged circumstances, you could have a visual sensation that, although very different from V, gave you either the very same information or that gave you much more information. In human beings, the set of sight isn't nearly as acute as it is where certain other species are concerned. Were they to look at the book in front of you, under conditions just like the ones that actually obtain, they'd have sensations very different from V that contained all the information contained in V, and then some. You could have visual sensations very different from the ones you actually have without, for that reason, failing to know anything that you do know.
+Over time, you will find yourself able to write a list that has no end. In addition, if it's inconvenient to write your list down, a verbal expression can also be effective.
 
-But this doesn't entail that the facts of which vision apprises us are mind-dependent. V gives you a lot of information about the book's location, its shape, and its size. And V's shape, size, etc., are quite definitely mind- independent.
+Here is an example of a recent experience I had. I was sitting at the dinner table before a meal and offered to give thanks before digging in. My thanks went something like this, "I give thanks for this meal. For those who prepared it; for those who purchased the ingredients, for those who stocked the shelves and worked the cash register; for the company that built and runs the grocery store; for the truckers that brought the food to the store; for the farmers who grew the food and for all the other things that occurred to make this meal possible." I could have listed many more events, almost ad infinitum.
 
-"But aren't you begging the question against Berkeley in saying this?," it will be asked. "Wasn't Berkeley arguing that, since (as you just pointed out) secondary properties are relevantly similar primary properties, to be is to be perceived?"
+So be creative. Just about everything of a positive nature in this world has some direct or indirect influence in your life and deserves your acknowledgement.
 
-Berkeley does indeed argue that. But he also takes it for granted that secondary properties are mind-dependent. In other words, his argument has the form: (i) secondary properties are mind-dependent; (ii) secondary properties are relevantly similar to primary properties; (iii) therefore, primary properties are mind-dependent; (iv) it follows from (iii) that objects are mind-dependent-are creatures of the mind.
+The tools listed above can help you get unstuck and accelerate your progress as you practice the Effortless Stress Elimination Formula. Remember, the main point of the Formula is asking and answering questions to help you
 
-But I argued that secondary properties aren't mind-dependent. I reject step (i), and provided an independently plausible reason for doing so. Therefore, what I've said doesn't beg any questions against Berkeley.
+replace your stress producing way of thinking with the stress free mindset of the Seven Secrets. The ultimate key to stress elimination is internalizing these secrets, and these optional tools can support that process.
 
-6.4.2 Is temperature a primary or a secondary property?`
+One other resource in your toolkit, if you choose to use it, is our community of people committed to learning and internalizing the Seven Secrets. Members will suggest ideas and share personal experiences to assist you on your journey to a stress free life. Go to eliminatemystress.com to learn more about this. I hope to see you there!
+
+WOULD YOU LIKE RANDAL JOHNSON TO SPEAK AT YOUR ORGANIZATION?
+
+Book RJ Now!
+
+Randal Johnson accepts a limited number of speaking, coaching, and training engagements each year. To learn how you can bring his message to your organization, email info@randaljohnson.com or call 307.622.4700.
+
+ABOUT THE AUTHOR
+
+andal "RJ" Johnson is currently a student at Claremont Graduate University, working toward a Ph.D. in philosophy of religion and theology. His academic research interests include the intersection of human
+
+consciousness with neuroscience and quantum physics.
+
+R
+
+For RJ, stress free living is not just a theory. These principles were developed out of his need to overcome stress in his own life. After receiving an MBA in finance from UCLA in the early 80's, he found success on Wall Street, developing quantitative models for trading derivatives, eventually becoming Chief Investment Officer and head trader of a $15 billion dollar derivatives portfolio. Unfortunately, under incredible pressure and stress, he turned first to prescriptions, and then to more serious drugs to cope. He ultimately succumbed to a massive drug addiction and lost everything- millions of dollars, his health, and was even arrested and spent a month in jail. Worst of all, he was separated from his wife and three young daughters for almost two years.
+
+Over the next six years, in an intense search to rebuild his life, he discovered certain key principles that permanently eliminated his stress and other negative emotions. He created a process to help others completely and permanently eliminate stress in their lives as well. Best of all, this unique method, The Effortless Stress Elimination Formula, does not require any external effort such as meditation, diet or exercise.`
     },
     {
       id: "section-12",
-      title: "7.0 The Phenomenal Reduction",
-      content: `Some properties that seem to be secondary turn out to be primary. A brief examination of one such property will clarify some of the points just made.
+      title: "Section 12",
+      content: `This book is the culmination of over 20 years of research and personal experience. Together with his academic studies, RJ hopes to establish this powerful, new paradigm of thought and purpose throughout the world.
 
-For an object to have a certain temperature is for the particles composing it to have a certain mean kinetic energy. (Basically, it's for those particles to move around in a certain way. The faster the movements, the greater the temperature.) But it's initially tempting to categorize temperature with sweetness and, thus, to see it as secondary property.
+RJ can be reached at randaljohnson.com.
 
-There are a couple of reasons for this. First, secondary properties are modality-specific. Sweetness can be tasted, but not heard, seen, touched.
+END NOTES
 
-By contrast, primary properties are transmodal. Squareness can be seen or touched. In fact, creatures with very good hearing (e.g. bats) can hear shapes, just as we can see them; bats can detect an object's shape through sonar. And creatures with a very olfactory sense (e.g., moles) can smell shape.
+Although you may be able to exert power or authority over another person or situation, it is debatable whether that truly eliminates stress and is outside the scope of this book.
 
-According to some, including Locke and Berkeley himself, temperature can be known only through touch. But this isn't true, of course. Given what temperature is (namely, molecular motion), it is just as capable of being known through sight or audition as it is of being known through touch. But it's obvious why someone would think otherwise.
+There are other core needs such as oxygen, breathing, heart rate, and managing body temperature which are necessary to survival. I'm excluding them here because they are managed by your limbic system as autonomic responses. They need no attention from your conscious mind and so are outside the scope of this book. Additionally, I recognize some people require serious medical attention for physical survival and this chapter may not reflect their situation. If you consider yourself in this category, please know that I fully support getting medical attention. That is certainly a true need.
 
-There's another reason why temperature is often falsely regarded as a secondary property. There isn't anything inherently pleasant or unpleasant about seeing a square-shaped object or a fast-moving object. Under certain circumstances, it may be very unpleasant to see something move with a certain speed. But the connection is circumstance-specific. There is, however, something inherently unpleasant about certain odors, tastes, and timbres. In general, primary properties are not inherently associated with aesthetic properties-any such association is circumstantial-whereas secondary properties are non-circumstantially associated with such properties. Very high and very low temperatures are non-circumstantially associated with unpleasant sensations, and moderate temperatures are non-circumstantially associated with pleasant ones.
+Rodney King, https://en.wikiquote.org/wiki/Rodney_King
 
-Nonetheless, temperature is a primary property, since an instance of temperature is identical with various instances of motion.
+It was later re-published under the title Understanding Serenity
 
-6.5 A second Berkeleyan argument-"to be is to be conceived"
+Source: Himmelfarb et al 2002: 1526 (artist: G. Renee Guzlas). All rights reserved ©. Reproduced by permission of J. Himmelfarb, P. Stenvinkel, T.A. Ikizler and R. M. Hakim.
 
-At one point, Berkeley argues that to be is to be conceived ("esse concipi ist"). In other words, things are the awarenesses that we, or other thinking beings, have of them.
+The creator of this idea is Stanford professor BJ Fogg. More details can be found at www.foggmethod.com.
 
-Here's his argument. Try to conceive of something that exists but isn't conceived. You can't do it. Why not? Because you just conceived of it. If you try to conceive of some chicken that isn't conceived of, then you just conceived of it, and it isn't unconceived. Thus, nothing unconceived can be conceived to exist. Therefore, to exist is to be conceived.
-
-The problem with this argument is that, contrary to what Berkeley assumes, propositions, not objects, are the objects of conception. When one "conceives of a 50-pound chicken," what one is doing is considering a proposition, viz: there exists a chicken that weighs 50 pounds, which (see Chapter 1, Sections 2.0-2.4) is equivalent with the property of being a 50-pound chicken is instantiated. There isn't some specific chicken x such that x weighs 50 pounds and one is thinking about x. When one conceives of an unconceived chicken, there isn't some specific chicken x that one is thinking about but that, at the same time, no one is thinking about. What's going is that one is considering the proposition: there exists some chicken or other that nobody is thinking of, which is equivalent with the proposition: the property of being a 50-pound chicken that nobody is thinking of is instantiated. And that proposition is clearly not an absurd one. So Berkeley's argument fails.
-
-7.0 The phenomenal reduction-some preliminaries
-
-First some terminological points. An object-statement is one that concerns mind-independent entities, e.g., "that statue is over ten feet tall" is an object statement. A perception-statement is one that concerns one's own
-
-perceptions (e.g "I am having an experience that, if it were veridical, would be of a statue that is over ten feet tall"). Two statements are observationally equivalent if there is no observation that (dis)confirms the one either more or less than it (dis)confirms the other. (All analytically equivalent sentences are observationally equivalent-but not vice versa, as we're about to see.) Finally, a property or relation is observationally inert if no instance of it could possibly affect what anyone observes.
-
-7.1 The phenomenal reduction
-
-For the reasons given earlier, strict empiricism leads to either skepticism or to idealism. Skepticism and idealism are both deeply at odds with commonsense. Berkeley agreed that skepticism was at odds with commonsense. But he denied that idealism had this defect. He held, in fact, that idealism is the commonsense view.
-
-In an effort to vindicate this obviously false claim, Berkeley argued that any object-statement that we could have any good reason to believe correct can be reinterpreted as a perception-statement.
-
-Here is a modernized presentation of Berkeley's reasoning:
-
-(BR) A statement about the external world is meaningful only to the extent that, were it true, we'd have observations that we wouldn't otherwise have.
-
-This entails that such a statement is meaningful only to the extent that it concerns observations. When the possible observations run out, so does the meaning. Thus, "Smith has a car" is without meaning to the extent Smith's having a car is observationally inert, the same thing mutatis mutandis obviously being true of "Brown has a car." And
-
-(1) "Smith's car weighs twice as much as Brown's car"
-
-is meaningful only to the extent that, for any objects x and y, if x weighs twice as much as y, there would ipso facto occur observations that would not otherwise occur.
-
-If we replace all of the constants in (1) with variables, what results is the sentence-form:
-
-(2) A bears R to B.
-
-A true sentence results if the variables in (2) are replaced with constants referring to classes of perceptions. Let K1 be the class of perceptions that one has in virtue of the fact that Smith's car exists. (K1 might include a perception of Smith pulling out of his garage.) Let K2 be the class of perceptions that one has when, and only when, there are objects x and y such that x weighs twice as much as y. And let K3 be the class of perceptions that one has in virtue of the fact that Brown's car exists.
-
-If a given observation O confirms (1) to a degree, it confirms
-
-(3) K1 bears K2 to K3
-
-to that same degree. (In this context, "confirms" is to be taken to refer to positive or negative confirmation.) If a given observation O (dis)confirms any one of these three claims, it is ipso facto (not) a member of one of K1-K3. So there can't be an observation that (dis)confirms (1) more or less than it (dis)confirms (3).
-
-There is therefore no observation-based reason to prefer (1) to (3). So assuming, as we are, that empiricism is correct, and that all good reasons are observation-based, it follows that there is no reason at all.
-
-But the very fact that there is no such reason is itself a reason to prefer (3) to (1). (3) doesn't posit anything for which there is no observational evidence. (We'll henceforth use the word "trans-observational" to describe entities for whose existence there is no observational evidence.) But (1), at least as many philosophers interpret it, does posit trans-observational entities. And to the extent that a sentence demands the existence of trans-observational entities, it is meaningless. Why? Because
-
-sentences are meaningful only to the extent that, if true, they make a difference; and, given the truth of empiricism, a sentence makes a difference only if it makes an observational difference.
-
-7.2 The viability and significance of the phenomenal reduction`
-    },
-    {
-      id: "section-13",
-      title: "7.1 Perceptions as Evidence",
-      content: `In this context, I'll use the word "perception" to denote any mental state that, if veridical, is an accurate sensory observation but that needn't be veridical. Thus, hallucinations are perceptions, as we'll be using that word, and so are veridical perceptions.
-
-You have a perception of Smith driving a car. Let P be that perception. P is obviously evidence, albeit defeasible evidence, that Smith is driving a car. Berkeley admits this. In other words, Berkeley admits-as he surely must-that, other things being equal, your having a perception of Smith driving a car gives some weight to the contention that Smith is driving a car.
-
-But how is P evidence of Smith's driving a car? It's evidence of it because it says that Smith is driving a car. If your mother, who you trust, calls you up and says "Smith is driving a car (which he shouldn't being doing, since he's blind drunk)," you're likely to believe that Smith is driving a car, even if you didn't previously have any reason to believe it. The reason is that you regard your mother's testimony as evidence to the effect. You also regard your visual perception of Smith driving as (extremely strong) evidence to that effect. You do this because your eyes are telling you-much as your mother might, but much more convincingly-that Smith (or, at any rate, somebody who looks a lot like him) is driving a car.
-
-Part of what your eyes are telling you is that some spatially remote object (namely, Smith) bears a certain relation (namely, that of driving) with respect to some other spatially remote object (namely, the car Smith is driving). And in telling you that Smith and his car are spatially remote from you, your eyes are saying, or at least implying, that Smith isn't a part of you or, therefore, of your mind.
-
-It may be that P is wrong. It may be that you're hallucinating and that, when you come down from your acid trip, it will turn out that Smith wasn't driving at the time in question. But P still said that he was driving, and it still said that there exists some spatially remote object bearing a certain relation to some other such object.
-
-Any given perception is to the effect that objects that aren't a part of you bear certain relations to one another and/or individually have certain properties. So to the extent that our sense-perceptions are evidence of anything, they are evidence of trans-perceptual objects.
-
-And that is why statements about perceptions cannot possibly be equivalent with statements about perceptions.
-
-8.0 Two insights of Berkeley's
-
-Berkeley's argument for idealism does not go through, and neither does his attempt to reduce statements about objects to statements about perceptions. But, in the process of trying to establish idealism, Berkeley had two extremely profound and original insights, whose philosophical consequences are still being fathomed, to wit:
-
-(A) many of the "statements" we make aren't really statements at all, and are instead statement-forms,
-
-and
-
-(B) a statement's grammatical form may not coincide with its logical form-that, in other words, a statement must be reparsed if its meaning is to be made clear.
-
-(A) explained: "The number five is odd" is a statement. It attributes a definite property to a definite object. The expression 'x is odd' isn't a statement. It would be a statement if the variable were replaced with a constant. A given statement form may be true 'under some interpretations of it' and false under others. This means that replacing the variables with constants may yield truths or falsehoods.
-
-An "interpretation" of a statement-form is simply an assignment of constants to the variables. To model a statement-form is to identify an interpretation of it that yields a true statement. Here is a trivial example:
-
-(1) A bears relationship R to B.
-
-(2) If x bears R to y, y bears R to x.
-
-(3) Nothing bears R to itself. In other words, ‹x bears R to x› is false, for all objects x.
-
-Let R be the relationship that one bears to somebody else in virtue of being that person's next-door neighbor. Since (setting aside the odd person who owns adjacent houses) nobody is one's own next-door neighbor, (3) comes out true. So does (2), since x must be y's next-door neighbor if y is x's next-door neighbor. Thus, supposing for argument's sake that Smith and Jones are next-door neighbors, (1) comes out true if "A" refers to Smith and "B" refers to Jones. We have thus modeled (1)-(3).
-
-In conjecturing that (so-called) statements such as 'that rock weighs five lbs' can be reinterpreted as statements about perceptions, Berkeley was in effect saying that such statements aren't statements at all-they're statement forms. Though he didn't himself put it this way, he was saying (i) that the terms in them (e.g., 'rock,' 'weighs five lbs') are really variables, and (ii) that true statements would result if those variables were replaced with constants referring to perceptions.
-
-He was wrong about (ii), as we saw a few pages ago. But he was right about (i). There is no one microstructure that Rover must have if my current perception of him is to be accurate. There is, as we will now see, no one way anything must be if any given perception is to be correct.
-
-We've seen that our knowledge of the world is strictly comparative. We know how fast a given thing is traveling only to the extent that we know how much faster it is traveling than some other thing. We know how heavy/hot/big/etc., a thing is only to the extent that we know how much heavier/hotter/bigger/etc., that thing is than some other thing. Spatiotemporal knowledge is comparative knowledge.
-
-That means that anything-no matter what it's parts are 'made of'-whose parts are appropriately interrelated is no more, and no less, consistent with what our sense-perceptions tell us than is any other thing whose parts are thus interrelated. This means that perception apprises us only of structure.
-
-Our perceptions (if correct) tell us the structure of the world, and our physical theories (if correct) apprise us of microstructure. Given any two things having the requisite structure, there cannot possibly be any observational basis for holding that it, and not the other thing, is what is really out there.
-
-This means that, if x and y both have the requisite structure but are qualitatively different in some non-structural respect, the supposition that x is what is really out there models the data exactly as well-no better, no worse-than the supposition that y is what is really out there.
-
-This doesn't mean that there is no fact as to what is out there. There obviously is. Given any set of possible objects, each having the structure of the external world but each differing in some non-structural respect from the others, at most one of those objects can be the external world. But the supposition that any given one of them is what is actual does exactly as good a job of modeling the observational data as the supposition that any other given one of them is what is actual. And one of the claims embodied in Berkeley's argument(s) for idealism is precisely that, to the extent that the probability of a hypothesis is a function of its congruence with observational data, anything that models the observational data ipso facto no less likely to be what's really out there than anything else that does so. Berkeley was therefore (so far as I know) the first model-theorist.
-
-(B) explained: To my knowledge, Berkeley was the first to recognize the distinction grammatical structure (surface structure) and logical form (deep structure). To avoid getting caught up in technicalities, let's also suppose Smith is the only percipient being in existence. Berkeley's idealism seems to entail that, if Smith closes his eyes (and is otherwise not in sensory contact with the world), the whole world disappears; and it also seems to entail that the whole world springs back into existence when Smith opens his eyes. This is deeply implausible.`
-    },
-    {
-      id: "section-14",
-      title: "8.0 Berkeley's Two Insights",
-      content: `It also seems to undermine Berkeley's claim that any object-statement that is presumed correct (e.g. 'the world doesn't' disappear when I close my eyes') is equivalent with a statement stating the observational evidence for that claim. When I close my eyes, the observational evidence seems to suggest that the world has van
-
-ished. And it's only, so it is thought (or so I personally think), because one knows that one's observations aren't the one and only relevant yardstick that one knows that the world hasn't disappeared.
-
-Berkeley's response to this is brilliant. He says that the real meaning of
-
-(1) "the world doesn't go out of existence when Smith (who, for argument's sake, we'll assume to be the only sentient being in existence) closes his eyes"
-
-is perspicuously represented by a sentence whose surface-structure bears no resemblance to (1)'s. That other sentence is one along the lines of:
-
-(2) "if Smith closes his eyes for x minutes and then reopens them, the things he sees are where one would expect them to be, given that they are subject to the usual forces."
-
-Berkeley's own illustration of this principle is a bit more crisp than this one. The stars are moving, Berkeley points out. A more precise way of putting it, as Berkeley himself makes clear, is that we are moving relative to the stars, and the stars are therefore moving relative to us. But, Berkeley points out, we don't see the stars move. The blips in the sky that we see on a given night aren't in the same relative positions as the blips in the sky that we see on other nights.
-
-For this reason, we do a kind of "regression analysis" on the blips that we see over the years. We try to connect the blips seen on night 1 with those seen on night 2, and we try to connect the latter with those seen on night 3, and so on. So if N1...Nn are nights in question, and n is some high number (e.g., 500), we identify curves such that, if it is assumed that those curves are the trajectories of those blips, it follows that those blips obey well-defined, relative simple laws. So the logical form of:
-
-(A) "the stars are moving even when nobody is looking at them"
-
-is perspicuously given by the grammatically very different sentence:
-
-(B) "if it is assumed that, when we're not looking at them, the stars obey certain laws and, therefore, have certain trajectories, we can make observationally accurate predictions that we couldn't otherwise make, and arrive at observationally correct explanations that we couldn't otherwise arrive at.
-
-Berkeley said, as clearly as it can be said, that what sentences really mean isn't what, given their overt forms, they seem to mean. So setting aside some petty and insubstantial objections relating to the exact meanings of "grammatical" and "logical," Berkeley was, to my knowledge, the first person to recognize the distinction between grammatical and logical form.`
+We first discussed if his problems were serious enough to warrant seeing a therapist. I suggested he make an appointment with his doctor to see if this was the case. Please do the same if you are facing serious problems.`
     }
   ]
 };
 
 export function getFullDocumentContent(): string {
-  return bookContent.sections
-    .map(section => section.content)
-    .join('\n\n');
+  return bookContent.sections.map(section => section.content).join('\n\n');
 }

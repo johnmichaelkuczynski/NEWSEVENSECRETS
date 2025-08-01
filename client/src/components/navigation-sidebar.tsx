@@ -1,15 +1,21 @@
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { bookContent as paperContent } from "@shared/book-content";
 
-// Create a table of contents based on the empiricism content
+// Create a table of contents based on the stress management content
 const createTableOfContents = () => {
   const tableOfContents: Array<{ id: string; title: string; level: number }> = [
-    // Use the actual section IDs and titles from the book content
-    ...paperContent.sections.map((section: any) => ({
-      id: section.id,
-      title: section.title,
-      level: 0
-    }))
+    { id: "section-1", title: "Introduction & Three-Phase Process", level: 0 },
+    { id: "section-2", title: "Secret 1: Take Total Responsibility", level: 0 },
+    { id: "section-3", title: "Responsibility-Killers & Examples", level: 1 },
+    { id: "section-4", title: "Secret 2: Disconnect External from Internal", level: 0 },
+    { id: "section-5", title: "Secret 3: Identify Needs vs Wants", level: 0 },
+    { id: "section-6", title: "Secret 4: Give Up Being Right", level: 0 },
+    { id: "section-7", title: "Secret 5: You Don't Know for Certain", level: 0 },
+    { id: "section-8", title: "Secret 6: Speculate Positively", level: 0 },
+    { id: "section-9", title: "Secret 7: Love Yourself First", level: 0 },
+    { id: "section-10", title: "Putting It All Together", level: 0 },
+    { id: "section-11", title: "Advanced Applications", level: 0 },
+    { id: "section-12", title: "Conclusion & Final Wisdom", level: 0 }
   ];
   
   return tableOfContents;
